@@ -3,7 +3,7 @@
   "h1": "Pets: feeding, walks, the vet and the costs, in one place per pet",
   "seoTitle": "Share Pet Care as a Couple: Walks, Vet and Costs",
   "description": "Add your dog, cat or other pet to EvenUS: feeding and walks become shared chores, the vet gets reminders for both of you, and costs land in a Pets budget.",
-  "updated": "2026-10-15",
+  "updated": "2026-12-12",
   "answer": "Pets in EvenUS gives each pet in your home its own page. The jobs they need, such as feeding, walks or the litter tray, become ordinary chores with an owner or either of you. Vet visits and yearly vaccinations become reminders for both partners, and what the pet costs is recorded as a shared expense in the Pets budget.",
   "what": {
     "h2": "What does Pets do in EvenUS?",
@@ -11,7 +11,7 @@
   },
   "who": {
     "h2": "Who is Pets for?",
-    "html": "<p>Any household with a dog, a cat or anyone else who needs looking after every day: a bird, fish, a rabbit, a small pet or a reptile. It is most useful where one of you has quietly become the default walker or feeder and neither of you has said so out loud.</p>"
+    "html": "<p>Any household with a dog, a cat or anyone else who needs looking after every day: a bird, fish, a rabbit, a small pet or a reptile. It earns its keep in homes where one person has drifted into being the permanent walker or feeder without anyone ever deciding that.</p>"
   },
   "steps": {
     "h2": "How do you add a pet in EvenUS?",
@@ -40,17 +40,18 @@
     ]
   },
   "partner": {
-    "h2": "What does your partner see?",
-    "html": "<p><strong>Your partner sees the same pets and the same chores.</strong> Vet and vaccination reminders go to both of you, the day before and on the day, so neither of you has to be the one who remembers. Costs land in the Pets budget like any other expense and are split the way your shared costs usually are.</p><p>Either of you can check a pet chore off when you do it, and the minutes count for whoever did it.</p>"
+    "h2": "What does the other person see about the pets?",
+    "html": "<p><strong>The pets list and its chores look identical on both phones.</strong> Vet and vaccination alerts reach both phones the day before and on the day, so remembering stops being one person's job. Costs land in the Pets budget like any other expense and are split the way your shared costs usually are.</p><p>Whoever walks, feeds or cleans taps it off, and the minutes are credited to that person.</p>"
   },
   "tips": {
     "h2": "Tips for sharing pet care",
     "items": [
       "Each job is an ordinary chore on the Chores tab, so you can change its time, days or owner there.",
       "Vaccinations come round every year, so that reminder repeats yearly. Book the vet visit and set it in the same sitting.",
-      "Use Either of you for a walk you genuinely alternate, and a name for one that is really one person’s, so the plan matches the week.",
+      "Choose Either of you for a walk you truly trade off, and a name when it is really one person's, so the plan reflects your real week.",
       "For a big vet bill, tap “Add a cost” from the pet’s page. The category and the pet are filled in, and it splits like any shared cost.",
-      "Put a time on the morning walk with a <a href=\"/features/chore-reminders/\">chore reminder</a>. Only the chore’s owner gets it, so nobody has to ask."
+      "Put a time on the morning walk with a <a href=\"/features/chore-reminders/\">chore reminder</a>. Only the chore’s owner gets it, so nobody has to ask.",
+      "Name the pet's chores by task, such as “Evening walk”, so the daily list reads clearly next to the rest of your chores."
     ]
   },
   "extra": [
@@ -74,13 +75,17 @@
     },
     {
       "q": "What happens if we remove a pet?",
-      "a": "Their chores are archived and their vet reminders removed. Past expenses and logs stay, so the weeks and months before still count as they were."
+      "a": "Their chores are archived and their vet reminders removed. Earlier spending and logged time remain, so previous weeks keep the numbers they had."
+    },
+    {
+      "q": "Can I add more than one pet?",
+      "a": "Yes. Each pet gets its own entry with its own needs, vet reminders and costs, so a dog and a cat do not share one list."
     }
   ],
   "relatedPosts": [
-    "how-to-add-chores",
     "invisible-labor-checklist",
-    "gentle-reminders",
-    "budgeting-for-couples"
+    "the-chore-wars",
+    "the-digital-co-ceo",
+    "shared-to-do-lists-for-couples"
   ]
 }

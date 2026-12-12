@@ -3,11 +3,11 @@
   "h1": "Chore reminders: let the app hold the remembering, not either of you",
   "seoTitle": "Chore Reminders for Couples Without Nagging: EvenUS",
   "description": "Put a time on a chore and EvenUS reminds whoever owns it, without saying who set it. How chore reminders work, quiet hours, and what your partner sees.",
-  "updated": "2026-11-03",
+  "updated": "2026-12-12",
   "answer": "Chore reminders in EvenUS put a time on a chore so the app does the remembering. Either of you can set one, but only the chore’s owner is reminded, and the reminder never says who set it. It only arrives when the chore is about due, never after 9:30 pm or before 8 am, and the owner can switch it off whenever they like.",
   "what": {
     "h2": "What do chore reminders do?",
-    "html": "<p><strong>They move the job of remembering a chore from a person to the app.</strong> Some chores slip not because anyone minds doing them but because nobody is holding the schedule: the trash on a Tuesday night, the plants on a Sunday. In many homes, one partner ends up remembering for both, which is its own quiet piece of work.</p><p>In EvenUS, a reminder lives on the chore, not on either of you. You choose a time and, if you like, the days, and the chore’s owner gets a notification when it is about due. Because it comes from the app rather than from a partner, it reads as information rather than a request.</p><p>Reminders are deliberately limited. A daily chore reminds at most once a day, a weekly one at most once a week, and nobody gets more than two chore reminders a day across everything. There is no “remind them now” button.</p>"
+    "html": "<p><strong>They move the job of remembering a chore from a person to the app.</strong> Some chores slip not because anyone minds doing them but because nobody is holding the schedule: the trash on a Tuesday night, the plants on a Sunday. In many homes, one partner ends up remembering for both, which is its own quiet piece of work.</p><p>In EvenUS, a reminder lives on the chore, not on either of you. You choose a time and, if you like, the days, and the chore’s owner gets a notification when it is about due. Because it comes from the app rather than from a partner, it reads as information rather than a request.</p><p>Reminders are deliberately limited. Pacing is built in: a daily chore pings once a day at most, a weekly chore once a week at most, and across all chores one person never receives more than two a day. There is no “remind them now” button.</p>"
   },
   "who": {
     "h2": "Who are chore reminders for?",
@@ -35,13 +35,13 @@
       },
       {
         "name": "Tap Done on the reminder",
-        "text": "When the reminder arrives, tap its “Done” button. It opens that chore’s “Done, about N min” sheet, so you can save the time in one tap. Nothing is saved until you tap Save there."
+        "text": "When the reminder arrives, tap its “Done” button. It opens that chore’s “Done, about N min” sheet, so you can save the time in one tap. The reminder only exists after Save."
       }
     ]
   },
   "partner": {
-    "h2": "What does your partner see?",
-    "html": "<p><strong>Only the chore’s owner gets the reminder, and it never says who set it.</strong> If you set a reminder on a chore you own, it is a note to yourself, not a message. If you set one on your partner’s chore, the screen tells you plainly that they can switch it off whenever they like.</p><p>The owner can turn a reminder off at any time, and nobody is told. Both of you see the reminder time on the chore, so there are no hidden schedules. What EvenUS will not do is let one partner send the other a nudge, or mark a chore as late. See <a href=\"/blog/gentle-reminders/\">why reminders from a partner feel like nagging</a>.</p>"
+    "h2": "Who gets the reminder, and what does it say?",
+    "html": "<p><strong>The reminder goes to whoever owns the chore, with no mention of who created it.</strong> Setting one on your own chore simply gives you a nudge from yourself. If you set one on your partner’s chore, the screen tells you plainly that they can switch it off whenever they like.</p><p>Owners can mute a reminder whenever they wish, silently. Both of you see the reminder time on the chore, so there are no hidden schedules. What EvenUS will not do is let one partner send the other a nudge, or mark a chore as late. See <a href=\"/blog/gentle-reminders/\">why reminders from a partner feel like nagging</a>.</p>"
   },
   "tips": {
     "h2": "Tips for chore reminders that help",
@@ -62,7 +62,7 @@
   "faqs": [
     {
       "q": "Can I set a chore reminder for my partner?",
-      "a": "Yes, on a chore they own. Only they get the reminder, it never says who set it, and they can switch it off whenever they like without you being told. Both of you see the reminder time on the chore itself."
+      "a": "Yes, on a chore they own. The reminder lands on their phone only, stays anonymous about its author, and they can mute it freely; you will not be notified if they do. Both of you see the reminder time on the chore itself."
     },
     {
       "q": "Will EvenUS send reminders late at night?",
@@ -70,7 +70,7 @@
     },
     {
       "q": "Why can’t I add a reminder to a chore?",
-      "a": "The chore needs an owner first, because a reminder goes to the person who owns it. If nobody owns the chore yet, open it on the Chores tab and choose an owner, then tap Add a reminder."
+      "a": "The chore needs an owner first, because a reminder goes to the person who owns it. A chore without an owner has nobody to remind, so assign one first on the Chores tab, then add the reminder."
     },
     {
       "q": "Does EvenUS tell my partner if I turn a reminder off?",
@@ -78,7 +78,7 @@
     },
     {
       "q": "What does the Done button on a chore reminder do?",
-      "a": "It opens the “Done” sheet for that chore, so you can log it without hunting for it in the app. Nothing is saved until you check the minutes and tap Save, and the reminder never says who set it."
+      "a": "It opens the “Done” sheet for that chore, so you can log it without hunting for it in the app. Check the minutes and tap Save to finish; the reminder itself carries no name."
     }
   ],
   "relatedPosts": [

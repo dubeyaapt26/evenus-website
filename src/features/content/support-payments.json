@@ -3,7 +3,7 @@
   "h1": "Money that’s already promised: support and commitments counted first",
   "seoTitle": "Child Support and Shared Bills: Fair Splits in EvenUS",
   "description": "Record child support, spousal support, family transfers or loan repayments, and EvenUS works out fair shares on the income you actually have left.",
-  "updated": "2026-10-15",
+  "updated": "2026-12-12",
   "answer": "Money that’s already promised is where each partner in EvenUS records money that leaves before the household sees it: child or spousal support, money sent to family, loan and card repayments or a student loan. Support received is recorded too. EvenUS takes these off income before shares are worked out, so a split by income reflects what each of you actually has to share.",
   "what": {
     "h2": "What does Money that’s already promised do?",
@@ -27,7 +27,7 @@
       },
       {
         "name": "Enter how much and how often",
-        "text": "Type How much, as it is usually paid, and choose Weekly, Fortnightly, Monthly or Yearly. EvenUS shows it as a monthly figure. For child support, you can name the child it is for."
+        "text": "Type How much, as it is usually paid, and choose Weekly, Biweekly, Monthly or Yearly. EvenUS shows it as a monthly figure. For child support, you can name the child it is for."
       },
       {
         "name": "Mark it if a court set it",

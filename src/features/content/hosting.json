@@ -3,7 +3,7 @@
   "h1": "Hosting: plan an occasion together, from the guest list to the dishes",
   "seoTitle": "Holiday Hosting Planner for Couples: Hosting in EvenUS",
   "description": "Plan Thanksgiving, Diwali, Christmas or a birthday party together: date, guests, tasks, menu and budget in one shared plan, with the work visible.",
-  "updated": "2026-10-15",
+  "updated": "2026-12-12",
   "answer": "Hosting in EvenUS is a shared plan for an occasion a couple is hosting, such as Thanksgiving, Christmas, Diwali, Eid or a birthday party. It holds the date, the number of guests, a budget, who is doing which task, and the menu, which goes on the shared shopping list. Tasks count as household work for whoever does them, and nobody is shown as doing the most.",
   "what": {
     "h2": "What does Hosting do?",
@@ -44,8 +44,8 @@
     ]
   },
   "partner": {
-    "h2": "What does your partner see?",
-    "html": "<p><strong>Your partner sees the same plan, with each person’s list side by side and the “Either of you” tasks after them.</strong> Under Who’s doing what, there is no count beside a list and nothing ranks one against the other, so nobody is shown as doing the most.</p><p>The budget only adds up shared spending tagged to the plan. Anything just for one of you, or the personal part of a mixed purchase, is left out.</p><p>A task marked Done is logged like any <a href=\"/features/chores-effort/\">chore</a>, with the time you put in, and counts as household work for whoever did it in the <a href=\"/features/fairness-score/\">household balance</a>.</p>"
+    "h2": "How does your partner see the hosting plan?",
+    "html": "<p><strong>Both phones open the same plan: one list per person next to each other, then the “Either of you” tasks.</strong> Under Who’s doing what, there is no count beside a list and nothing ranks one against the other, so nobody is shown as doing the most.</p><p>The budget only adds up shared spending tagged to the plan. Purchases meant for one person only, and the private slice of a mixed receipt, are excluded.</p><p>A task marked Done is logged like any <a href=\"/features/chores-effort/\">chore</a>, with the time you put in, and counts as household work for whoever did it in the <a href=\"/features/fairness-score/\">household balance</a>.</p>"
   },
   "tips": {
     "h2": "Tips for hosting together",
@@ -53,7 +53,8 @@
       "Every task and menu item from the template can be changed or removed. Trim it to what your household actually does.",
       "Hand over whole parts rather than single jobs: one of you takes the food from menu to shopping to cooking, the other the house and the guests. <a href=\"/blog/sharing-cognitive-labor/\">Sharing cognitive labor</a> explains why.",
       "Put the planning on the list too, such as “Plan the menu” and “Send the invitations”. They are real work and count once done.",
-      "A shopping trip made only of this plan’s menu items is tagged to the plan when you tap Done shopping, so the budget includes it."
+      "A shopping trip made only of this plan’s menu items is tagged to the plan once you tap Done shopping, which brings it into the budget.",
+      "Plan the occasion a couple of weeks ahead, then split the tasks by who enjoys them rather than who is free, so hosting does not become one person's project."
     ]
   },
   "extra": [
@@ -73,17 +74,21 @@
     },
     {
       "q": "Does the hosting budget include personal spending?",
-      "a": "No. The budget adds up only shared spending tagged to the plan. Anything marked as just for one of you, or the personal part of a purchase, is left out of the total."
+      "a": "No. The budget adds up only shared spending tagged to the plan. Items marked as just for one person, and the personal share of a mixed purchase, do not count toward the total."
     },
     {
       "q": "Does the menu go on our shopping list?",
       "a": "Yes. Items under Menu and shopping are added to the shared shopping list, tagged with the occasion, so either of you can buy them and mark them bought."
+    },
+    {
+      "q": "Can I change the tasks that come with a template?",
+      "a": "Yes. Every task and menu item from the template can be changed or removed, and you can start without the template if you prefer a blank plan."
     }
   ],
   "relatedPosts": [
     "christmas-mental-load",
     "cross-cultural-couples",
     "sharing-cognitive-labor",
-    "invisible-labor-checklist"
+    "the-architecture-of-equality"
   ]
 }

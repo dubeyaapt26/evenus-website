@@ -3,11 +3,11 @@
   "h1": "Scan a receipt: the total, store and date read on your phone",
   "seoTitle": "Scan Receipts Into Shared Expenses: EvenUS",
   "description": "Photograph a receipt and EvenUS reads the total, the store and the date on your phone. You check it before saving, and the photo is never uploaded.",
-  "updated": "2026-11-03",
-  "answer": "Scan a receipt is how EvenUS turns a photo of a till slip into a shared expense. You take or choose a photo, and the phone itself reads the total, the store and the date into the expense form. A note says where the amount came from. You check it, choose the split and tap Save expense. The photo stays on that phone and is never uploaded.",
+  "updated": "2026-12-12",
+  "answer": "Scan a receipt is how EvenUS turns a photo of a store receipt into a shared expense. You take or choose a photo, and the phone itself reads the total, the store and the date into the expense form. A note says where the amount came from. You check it, choose the split and tap Save expense. The photo stays on that phone and is never uploaded.",
   "what": {
     "h2": "What does Scan a receipt do?",
-    "html": "<p><strong>It reads the total, the store and the date off a receipt photo and fills them into a new expense for you to check.</strong> A long grocery receipt has a dozen numbers on it, and typing the right one while packing bags is where mistakes creep in.</p><p>EvenUS looks for the line that is the total, in the wording shops actually use, such as “Grand Total”, “Amount Due”, “Summe” or “Total TTC”. It never takes the subtotal, the tax, the cash tendered or the change. If there is a tip, the amount includes it, because that is what left the account. A short note under the amount tells you how it was found, for example “Filled in from the receipt. Check the amount before saving.”</p><p>The reading happens on the phone, using the text recognition built into iOS and Android. Then it becomes an ordinary <a href=\"/features/shared-expenses/\">shared expense</a>, split the way you choose.</p>"
+    "html": "<p><strong>It lifts the three facts you need from a paper slip, the total, the store and the date, and drops them into a new expense.</strong> A grocery receipt carries a dozen numbers, and picking the right one out at the car is exactly where slips happen.</p><p>EvenUS looks for the line that is the total, in the wording shops actually use, such as “Grand Total”, “Amount Due”, “Summe” or “Total TTC”. It never takes the subtotal, the tax, the cash tendered or the change. If there is a tip, the amount includes it, because that is what left the account. A short note under the amount tells you how it was found, for example “Filled in from the receipt. Check the amount before saving.”</p><p>The reading happens on the phone, using the text recognition built into iOS and Android. Then it becomes an ordinary <a href=\"/features/shared-expenses/\">shared expense</a>, split the way you choose.</p>"
   },
   "who": {
     "h2": "Who is Scan a receipt for?",
@@ -19,7 +19,7 @@
     "items": [
       {
         "name": "Open the expense form",
-        "text": "Tap the round + button in the middle of the tab bar and choose “Scan a receipt”. Or open Money and tap “Add an expense”, or use the camera button in the Tell EvenUS field."
+        "text": "Tap the round + in the bar at the bottom and choose “Scan a receipt”. Or open Money and tap “Add an expense”, or use the camera button in the Tell EvenUS field."
       },
       {
         "name": "Take or choose the photo",
@@ -36,8 +36,8 @@
     ]
   },
   "partner": {
-    "h2": "What does your partner see?",
-    "html": "<p><strong>Your partner sees the expense once you save it, like any other, and nothing of the receipt itself.</strong> The photo and the text read from it stay in EvenUS on the phone that took it. Nothing is uploaded.</p><p>If the receipt has personal items on it, mark them with “Part of this was just for me” before saving, so only the rest is shared. With <a href=\"/features/personal-spending-privacy/\">Hide my personal spending detail</a> switched on, anything marked as just yours shows to your partner by amount only.</p>"
+    "h2": "Does the receipt itself reach your partner?",
+    "html": "<p><strong>No. Your partner gets the saved expense, never the slip.</strong> The photo and the words read from it stay in EvenUS on the phone that took the picture.</p><p>Bought something just for yourself in the same shop? Tick “Part of this was just for me” before saving so only the rest is shared. If <a href=\"/features/personal-spending-privacy/\">Hide my personal spending detail</a> is on, your partner sees a personal line by amount alone.</p>"
   },
   "tips": {
     "h2": "Tips for a clean read",
@@ -47,23 +47,28 @@
       "To see the photo again, open the expense on the same phone and tap “Receipt saved on this phone”.",
       "No receipt to hand? Type one line into <a href=\"/features/quick-add/\">Tell EvenUS</a>, like “dinner 64”, and check the draft.",
       "Name the store on the receipt and EvenUS guesses the category from it, like DMart or Tesco for groceries. A note says it is a guess, so you can change it.",
-      "A receipt photo shared from another app is read the same way. See <a href=\"/features/share-to-evenus/\">Share to EvenUS</a>."
+      "A receipt photo shared from another app is read the same way. See <a href=\"/features/share-to-evenus/\">Share to EvenUS</a>.",
+      "When EvenUS can read the receipt’s individual lines, open More options after the scan and tap “Some of this was just mine”. Check the lines that were only yours, and their share of the tax and tip is added for you."
     ]
   },
   "country": {
     "h2": "Which countries’ receipts can it read?",
-    "html": "<p><strong>Receipts from the US, the UK and Europe, India, Canada and Australia.</strong> That covers US sales tax, tips and month-first dates; VAT, MwSt, TVA, IVA and BTW, with comma decimals like 1.234,56 €; GST, CGST and SGST with ₹ or Rs; Canadian GST, HST, PST and QST; and Australian “GST incl.” slips.</p><p>If a receipt looks like it is in a currency other than your household’s, the note says so. Nothing is converted, so change the amount if it needs it.</p>"
+    "html": "<p><strong>Receipts from the US, the UK and Europe, India, Canada and Australia.</strong> That covers US sales tax, tips and month-first dates; VAT, MwSt, TVA, IVA and BTW, with comma decimals like 1.234,56 €; GST, CGST and SGST with ₹ or Rs; Canadian GST, HST, PST and QST; and Australian “GST incl.” slips.</p><p>A slip that appears to be in a different currency from your household’s gets a note saying so. No conversion happens, so correct the amount yourself if needed.</p>"
   },
   "extra": [
     {
       "h2": "Why doesn’t it save the expense straight away?",
-      "html": "<p>A wrongly read total, saved without a look, would move both partners’ shared numbers for weeks, including the money half of the <a href=\"/features/fairness-score/\">household balance</a> (the fairness score). So the scan only fills in the form, and when the reading is less certain, the note says so plainly. You stay the one who decides what is saved.</p>"
+      "html": "<p>If a misread total were stored without a look, it would skew both partners’ shared numbers for weeks, the money half of the <a href=\"/features/fairness-score/\">household balance</a> included. For that reason the scan only fills in the form, and when the reading is shaky, the note under the amount says so. What gets saved is always your call.</p>"
+    },
+    {
+      "h2": "A scan from start to finish",
+      "html": "<p>Alex finishes an $86.40 grocery run and lays the receipt flat on the counter for a photo. “Reading the receipt…” appears for a moment, then the form shows 86.40, the store name and today’s date, with a note under the amount about where it came from. Alex confirms the split, and taps Save expense. The photo stays behind on that phone, available later through “Receipt saved on this phone”.</p>"
     }
   ],
   "faqs": [
     {
       "q": "Is my receipt photo uploaded anywhere?",
-      "a": "No. The photo is read on your phone and stays in EvenUS on that phone. Neither the photo nor the text read from it is uploaded, and your partner’s phone never receives it. Only the expense you save is shared."
+      "a": "No. The photo is read on your phone and kept in EvenUS on that phone. Neither the picture nor the words read from it are uploaded, so your partner’s phone never gets them. Only the expense you save is shared."
     },
     {
       "q": "Can I scan a receipt with a tip on it?",
@@ -78,13 +83,13 @@
       "a": "You see “Nothing readable on that one”, and you can type the amount in by hand. If it finds no total, the photo is still kept on your phone with the expense, so you can look at it later."
     },
     {
-      "q": "Do I need EvenUS Pro to scan receipts?",
-      "a": "No. Scanning receipts and adding expenses keep working after the 7-day free week, with or without a subscription, because they are part of recording what you spend."
+      "q": "Is receipt scanning locked behind a subscription?",
+      "a": "No. Scanning, like adding any expense, carries on after the 7-day free week, subscribed or not, since it is part of simply recording what you spend."
     }
   ],
   "relatedPosts": [
-    "tracking-shared-expenses",
     "building-a-family-ledger",
-    "how-to-split-bills"
+    "how-to-talk-about-money-without-fighting",
+    "how-to-automate-your-household-spending"
   ]
 }

@@ -1,79 +1,80 @@
 {
   "id": "where-money-goes",
-  "h1": "Where the money goes: shares of what you earn, shared costs and what’s left over",
+  "h1": "Where the money goes: a month on two incomes, laid out as a short sum",
   "seoTitle": "See How Your Split Lands on Two Incomes: EvenUS",
-  "description": "One month, both of you: each share of what you earn together, each share of shared costs, and how what’s left over divides. See your split land.",
-  "updated": "2026-10-15",
-  "answer": "Where the money goes is a screen in EvenUS that shows one month for both partners side by side: each share of what you earn together, each share of shared costs, and how what’s left over divides. Your own Income after commitments and what you keep show in full; your partner’s show only as shares. You can see how your chosen split lands, and try another if it no longer fits.",
+  "description": "A one-month screen for both partners: shares of combined earnings, shares of shared costs and how the remainder divides. Check how your split really lands.",
+  "updated": "2026-12-12",
+  "answer": "Where the money goes is a page under Fairness that walks through one month for both of you as a sum: your shares of combined earnings, your income after commitments, your shares of shared costs, then what remains. You read your own numbers in full and your partner’s as shares only. It shows how the split you chose behaves and offers a path to try another.",
   "what": {
-    "h2": "What does Where the money goes show?",
-    "html": "<p><strong>It shows what your way of splitting costs actually leaves each of you with, as a short sum you can check line by line.</strong> Most conversations about splitting bills stop at the percentages.</p><p>The screen has two columns, one for each of you. It starts with each share of what you earn together, then Income after commitments (your income after tax, less money already promised such as child support or loan repayments), then each share of this month’s shared costs, and ends with what’s left over. In your own column every figure shows in full; in your partner’s, the amounts read “Not shown”. A line below says how what’s left over divides, as two percentages, and what yours comes to a month, with a scale that is never a score.</p><p>If you have a <a href=\"/features/money-agreement/\">Money agreement</a> or a <a href=\"/features/joint-account/\">Joint account</a>, a short section explains how each one shaped this month’s figures.</p>"
+    "h2": "What is on the Where the money goes screen?",
+    "html": "<p><strong>A column for each of you, running from earnings to leftover, so the split can be checked row by row.</strong> Talk about dividing bills usually ends at a percentage; this screen carries on and shows what the percentage leaves in each pocket.</p><p>The rows run in order. First comes each person’s share of what you earn together. Next is Income after commitments, meaning take-home pay minus money already promised, such as child support or a loan repayment. Then each share of this month’s shared costs, and finally what is left. Your column shows figures in full, while your partner’s amounts read “Not shown”. Below the sum, one line states how the leftover divides as two percentages, and what yours comes to in a month, without ranking anyone.</p><p>When a <a href=\"/features/money-agreement/\">Money agreement</a> or a <a href=\"/features/joint-account/\">Joint account</a> exists, a brief section describes how each affected this month.</p>"
   },
   "who": {
-    "h2": "Who is Where the money goes for?",
-    "html": "<p>Couples who want to see how the split lands on two incomes, line by line. It is most useful when your incomes differ, when one of you has changed jobs or hours, or when a new cost such as childcare has arrived.</p>"
+    "h2": "When does this view help?",
+    "html": "<p>It earns its keep when one paycheck is clearly larger, when someone moved to fewer hours or a new employer, or when a cost like childcare landed in the budget. Couples with near-identical pay can still use it as a quick sanity check on how a single month looked.</p>"
   },
   "steps": {
-    "h2": "How do you use Where the money goes?",
-    "intro": "Open Fairness, tap Money, and read down from each share of what you earn together to what’s left over.",
+    "h2": "How do you read the screen?",
+    "intro": "Go to Fairness, tap Money, and follow the rows from combined earnings down to what remains.",
     "items": [
       {
-        "name": "Open the screen",
-        "text": "Open the Fairness tab and tap Money."
+        "name": "Get to the page",
+        "text": "Open the Fairness tab, then tap Money."
       },
       {
-        "name": "Read the sum",
-        "text": "Read down the rows: Share of what you earn together, Income after commitments, Share of shared costs, then What’s left over. Your own figures show in full, your partner’s as shares."
+        "name": "Follow the rows",
+        "text": "Work down Share of what you earn together, Income after commitments, Share of shared costs and What’s left over. Your amounts appear complete; your partner’s appear as shares."
       },
       {
-        "name": "Check how what’s left over divides",
-        "text": "Read what shared costs came to and how they were split, then how what’s left over divides between you, and what yours comes to."
+        "name": "Look at the leftover line",
+        "text": "Check what shared costs totaled, how they were divided, and how what’s left splits between you, with what your portion comes to."
       },
       {
-        "name": "Try a different split",
-        "text": "To compare another way of splitting, tap “Change how shared costs split”. It opens How costs split, where you can see what each option would do first."
+        "name": "Compare another rule",
+        "text": "Tap “Change how shared costs split” to jump to How costs split, where each option previews its effect before you decide."
       }
     ]
   },
   "partner": {
-    "h2": "What does your partner see?",
-    "html": "<p><strong>Your partner sees the same screen from their side: their own Income after commitments and what they keep in full, and yours only as a share, never the amount.</strong> Both phones use both incomes to work out the split, so with their own figures the shares let them work out yours exactly, and you theirs, and the app says so.</p><p>If one of you has very little left that is not already accounted for, a calm note says so about the arrangement, not about either person. It never names who.</p>"
+    "h2": "What appears on your partner’s phone?",
+    "html": "<p><strong>The same layout, mirrored: their own figures in full and yours as a share, never an amount.</strong> The app is upfront that this has a limit. The split is computed from both incomes, so a person who knows their own income can back out the other’s from the shares.</p><p>Should one of you be left with very little that is not already spoken for, a measured note says so about the arrangement. It does not name a person and carries no blame.</p>"
   },
   "tips": {
-    "h2": "Tips for reading Where the money goes",
+    "h2": "Getting the most from it",
     "items": [
-      "It needs both of you, and a month of shared costs to work from. Until then the screen explains what it is waiting for.",
-      "The last card lists what one month can’t see, like retirement accounts and anything held before you lived together.",
-      "Money that leaves before the household sees it, such as child support or loan repayments, comes off income first when you record it in <a href=\"/features/support-payments/\">Money that’s already promised</a>.",
-      "Pair it with the money side of the <a href=\"/features/fairness-score/\">household balance</a>, which measures how costs were shared against the split you chose."
+      "It waits for two things: both partners in the household and a month of shared costs. Before that, the screen tells you what it is waiting on.",
+      "A closing card names what a month cannot show, such as retirement savings and assets either of you held before moving in together.",
+      "Commitments that leave before the household sees the money, like child support, come off income first once entered under <a href=\"/features/support-payments/\">Money that’s already promised</a>.",
+      "Read it beside the <a href=\"/features/fairness-score/\">household balance</a>, which compares how costs were actually shared with the split you picked.",
+      "Open it right after a pay change. A raise, a drop in hours or a new job shifts the first row, and every row below it follows."
     ]
   },
   "extra": [
     {
-      "h2": "What does one month not show?",
-      "html": "<p>The screen ends with three things a single month cannot see. Anything held before you lived together, like savings, property or loans you brought in. Retirement accounts and long-term saving: time out of paid work costs money that shows up decades later. And whether the spare money is really spent on yourself, because free on paper is not always free in practice. These are left as plain words, as prompts for a conversation.</p>"
+      "h2": "What a single month leaves out",
+      "html": "<p>Three blind spots are printed at the bottom as plain sentences. First, anything held before you lived together: savings, a property, debts. Second, retirement and long-run saving, where time out of paid work can cost a lot decades later. Third, whether the leftover is really free for either person, since spare on paper can already be earmarked. They are meant to start a conversation, not close one.</p>"
     },
     {
-      "h2": "A worked example",
-      "html": "<p>Say Alex has 3,000 a month income after tax and Sam 2,000, with no other commitments, and shared costs come to 2,000. Each share of what you earn together is 60% and 40%. Split evenly, each puts in 1,000, so what’s left over divides 67% to Alex and 33% to Sam. Split by income, Alex puts in 1,200 and Sam 800, and what’s left over divides 60% and 40%. Alex sees “Yours comes to 1,800 a month”; Sam sees 1,200. The <a href=\"/blog/how-to-split-finances-when-incomes-differ/\">worked examples for unequal incomes</a> go further.</p>"
+      "h2": "A sample month",
+      "html": "<p>Mina takes home 5,000 and Theo 3,000, and shared costs total 2,400. Their shares of combined earnings are 62.5% and 37.5%. Under Split evenly, each pays 1,200, leaving Mina 3,800 and Theo 1,800, which is a leftover split of about 68% and 32%. Under Split by income, Mina pays 1,500 and Theo 900, leaving 3,500 and 2,100, a split of 62.5% and 37.5%. Mina’s line then reads about 3,500 a month and Theo’s about 2,100. The <a href=\"/blog/how-to-split-finances-when-incomes-differ/\">worked examples for unequal incomes</a> go further.</p><p>Notice what the example shows: the same shared bill leaves the two people in very different places depending on the rule, and the screen makes that visible before it becomes an argument.</p>"
     }
   ],
   "faqs": [
     {
-      "q": "Can my partner see my income on Where the money goes?",
-      "a": "Not as an amount. Your partner sees your share of what you earn together as a percentage, and your Income after commitments and what you keep read “Not shown” on their phone. Both incomes are used to work out the split, so with their own income, your share lets them work out yours exactly, as theirs lets you work out theirs."
+      "q": "Will the page reveal my pay to my partner?",
+      "a": "Only as a share. They see a percentage of what you earn together, and your Income after commitments and what you keep show as “Not shown”. Since both incomes drive the split, anyone who knows their own pay can work out the other from the shares."
     },
     {
-      "q": "Why does Where the money goes say there is not enough yet?",
-      "a": "It needs both of you in the household and a month of shared costs to work from. Invite your partner if they have not joined, and keep adding shared expenses. The screen fills in once there is a month to show."
+      "q": "The page says it needs more. What is missing?",
+      "a": "Usually your partner has not joined yet, or there are no shared costs for the month. Invite them and add expenses; the page fills in once a month exists to display."
     },
     {
-      "q": "Does this screen change how our costs are split?",
-      "a": "No. It only shows how your current split lands. To change it, tap Change how shared costs split, which opens How costs split. Nothing changes until you choose a new option there."
+      "q": "Does opening this page alter our split?",
+      "a": "No, it is read-only. Tapping “Change how shared costs split” takes you to How costs split, and nothing changes until you select a new option there."
     },
     {
-      "q": "Is Where the money goes part of EvenUS Pro?",
-      "a": "No. Where the money goes keeps working after the 7-day free week, with or without EvenUS Pro. The household balance itself is part of EvenUS Pro after the free week."
+      "q": "Which parts need Pro?",
+      "a": "The page itself sits outside the paywall, so you can keep reading it after the free week. The household balance beside it is a Pro view, which is a separate screen with its own subscription."
     }
   ],
   "relatedPosts": [

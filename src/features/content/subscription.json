@@ -3,7 +3,7 @@
   "h1": "Subscription: your free week, EvenUS Pro, restoring and canceling",
   "seoTitle": "EvenUS Subscription: Free Week, Pro and Canceling",
   "description": "See how many free days are left, when EvenUS Pro renews, how to restore a purchase or cancel, and why one subscription covers both of you.",
-  "updated": "2026-10-15",
+  "updated": "2026-12-12",
   "answer": "Subscription is the screen in EvenUS that shows where your household stands: days left in the 7-day free week, your plan and when EvenUS Pro renews or ends, or a plan from the EvenUS team. From it you can see the monthly and yearly plans, restore a purchase, or open your App Store or Google Play account to change plan or cancel. One subscription covers both partners.",
   "what": {
     "h2": "What does the Subscription screen show?",
@@ -40,15 +40,15 @@
     ]
   },
   "partner": {
-    "h2": "What does your partner see about the subscription?",
-    "html": "<p><strong>Your partner sees the same status you do, because one subscription covers the household.</strong></p><p>Your partner never sees your store account, your card or how you paid. If you subscribed, their screen names you as the person who did, so they know only you can change or cancel it. Both of you use everything in Pro equally.</p><p>If one of you leaves or deletes their account, the subscription stays with whoever bought it. If the person who left paid, the person who stays keeps Pro until that paid period ends or someone new joins, whichever is first. <a href=\"/features/when-someone-leaves/\">When someone leaves</a> has the details.</p>"
+    "h2": "What does your partner see about the plan?",
+    "html": "<p><strong>The status on their screen matches yours, since a single subscription covers the household.</strong></p><p>Your partner never sees your store account, your card or how you paid. If you subscribed, their screen names you as the person who did, so they know only you can change or cancel it. Both of you use everything in Pro equally.</p><p>If one of you leaves or deletes their account, the subscription stays with whoever bought it. When the departing person was the payer, the one who stays keeps Pro through the end of the paid period, or until someone new joins if that comes first. <a href=\"/features/when-someone-leaves/\">When someone leaves</a> has the details.</p>"
   },
   "tips": {
     "h2": "Tips for managing your subscription",
     "items": [
       "The free week runs inside the app with no card, so nothing is charged when it ends. <a href=\"/features/trial-tips/\">Tips during your free week</a> can show you the useful parts while it lasts.",
-      "Subscribing during the free week ends the free days, and billing starts that day. The paywall says so: “Your free days end when you subscribe.”",
-      "Canceling happens in your App Store or Google Play account. Deleting the app does not cancel a subscription, and neither does <a href=\"/features/delete-account/\">deleting your account</a>.",
+      "If you subscribe mid-week, the free days stop and billing begins that day. The paywall spells it out: “Your free days end when you subscribe.”",
+      "Canceling is done in your App Store or Google Play account. Removing the app does not stop billing, and neither does <a href=\"/features/delete-account/\">deleting your account</a>.",
       "Purchase from another phone missing? Tap “Restore purchases”, then if needed use <a href=\"/features/help-feedback/\">Help and feedback</a> and choose “Billing or subscription”."
     ]
   },
@@ -61,7 +61,7 @@
   "faqs": [
     {
       "q": "How much does EvenUS Pro cost?",
-      "a": "EvenUS Pro is $9.99 a month or $79.99 a year in US dollars. The App Store and Google Play show a local price in your currency, set for each country rather than converted. One subscription covers both partners."
+      "a": "The site-wide reference is $9.99 a month or $79.99 a year in US dollars. The App Store and Google Play show a price for your country, set per region rather than converted, and one subscription covers both partners."
     },
     {
       "q": "Will I be charged when the free week ends?",
@@ -77,8 +77,8 @@
     }
   ],
   "relatedPosts": [
-    "your-first-30-days-with-evenus",
     "complete-step-by-step",
-    "digital-minimalism-for-couples"
+    "digital-minimalism-for-couples",
+    "familywall-alternatives"
   ]
 }

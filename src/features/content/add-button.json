@@ -1,17 +1,17 @@
 {
   "id": "add-button",
-  "h1": "The Add button: say it, scan it or type it from any tab",
+  "h1": "The Add button: one + for expenses, chores and reminders, on every tab",
   "seoTitle": "The EvenUS Add Button: Speak, Scan or Type It",
-  "description": "One round + button in the middle of the EvenUS tab bar, on every tab. Say it, scan a receipt or type one line, then check the draft before it is saved.",
-  "updated": "2026-11-03",
+  "description": "The round + in the middle of the EvenUS tab bar opens one sheet to speak, scan a receipt or type, plus full forms for an expense, a chore or a reminder.",
+  "updated": "2026-12-12",
   "answer": "The Add button is the round + in the middle of the EvenUS tab bar, on every tab. It opens a sheet with Speak, Scan a receipt (on phones that can read receipts) and Type it as the big choices, and Expense, Chore I did and Reminder for the full forms. Whatever you use, you check the draft before anything is saved.",
   "what": {
     "h2": "What does the Add button do?",
-    "html": "<p><strong>It puts every way of adding something one tap away, wherever you are in the app.</strong> You do not have to go back to a particular tab to find the typing box or the receipt scanner. The round + sits in the middle of the tab bar, and it is there on every tab.</p><p>Tapping it opens an Add sheet. The first row has three big choices: <strong>Speak</strong>, <strong>Scan a receipt</strong> and <strong>Type it</strong>. The first and third open <a href=\"/features/quick-add/\">Tell EvenUS</a>, where one line like “groceries 30” or “dishes 20 min” becomes a draft. The second opens the <a href=\"/features/receipt-scan/\">receipt scanner</a>, which reads the amount, the date and the shop on your phone. Below them are the full forms: <strong>Expense</strong>, <strong>Chore I did</strong> and <strong>Reminder</strong>.</p><p>Nothing is added by tapping a button alone. The sheet that follows shows what EvenUS understood, and nothing is saved until you tap Save.</p>"
+    "html": "<p><strong>It is the single doorway for adding anything, so you never have to remember which tab owns which form.</strong> Say you are looking at Chores when you remember you paid the vet an hour ago. You do not leave the screen to hunt for Money. You tap the + and add it from where you are.</p><p>The sheet that opens is split in two. The top row holds three quick routes: <strong>Speak</strong> and <strong>Type it</strong> both lead to <a href=\"/features/quick-add/\">Tell EvenUS</a>, where a single sentence becomes a draft, and <strong>Scan a receipt</strong> opens the <a href=\"/features/receipt-scan/\">receipt scanner</a>. The rows beneath are the long-form versions: <strong>Expense</strong>, <strong>Chore I did</strong> and <strong>Reminder</strong>, each with every field laid out.</p><p>Tapping a route never records anything. You are shown a draft, with the parts EvenUS had to guess marked, and the entry exists only once you press Save.</p>"
   },
   "who": {
-    "h2": "Who is the Add button for?",
-    "html": "<p>For the moment you have just paid for something, done something around the home or remembered something, wherever you happen to be in the app. It suits the partner who would rather say a few words than open a form, and anyone who keeps meaning to log the shop and forgets by the evening.</p>"
+    "h2": "Who gets the most out of the Add button?",
+    "html": "<p>Two kinds of people. The first is the person whose purchases and chores happen away from any screen, and who needs the + to be in the same spot no matter where they are in the app. The second is the person who prefers a structured form for bigger entries, such as a rent payment with a custom split, and likes having both styles behind one button.</p>"
   },
   "steps": {
     "h2": "How do you add something with the Add button?",
@@ -27,7 +27,7 @@
       },
       {
         "name": "Or scan a receipt",
-        "text": "Tap “Scan a receipt” to take a photo of a receipt. It is read on this phone, and the amount, the date and the shop are filled in for you."
+        "text": "Tap “Scan a receipt” to take a photo of a receipt. It is read on this phone, and the amount, the date and the store are filled in for you."
       },
       {
         "name": "Check, then save",
@@ -37,53 +37,59 @@
         "name": "Or use a full form",
         "text": "For the full forms, tap “Expense”, “Chore I did” or “Reminder” instead."
       }
-    ]
+    ],
+    "after": "The Speak and Type it routes both land in Tell EvenUS, so the draft you check looks the same whichever you pick."
   },
   "partner": {
-    "h2": "What does your partner see?",
-    "html": "<p><strong>Your partner sees what you save, the same as from any form.</strong> They hear about it the way they chose in their <a href=\"/features/partner-activity/\">partner activity</a> setting, or not at all.</p><p>They never see what you said or typed, your recent saves on your phone, or anything you cancelled. A draft you close without saving simply disappears.</p>"
+    "h2": "What reaches your partner from the + sheet?",
+    "html": "<p><strong>Only the saved entry.</strong> If you add a $64 grocery run on Tuesday evening, Sam sees a $64 grocery expense with its split, just as if it had come from the long form. How Sam is told is up to Sam, through the <a href=\"/features/partner-activity/\">partner activity</a> choice.</p><p>Everything around the entry stays yours: the sentence you spoke, the shortcuts waiting under the typing box, and any draft you backed out of.</p>"
   },
   "tips": {
-    "h2": "Tips for using the Add button",
+    "h2": "Tips for using the + sheet well",
     "items": [
-      "Under the typing box, your last few saves wait as small buttons under “Again today”. Tap one to add the same thing again for today, still with a check first.",
-      "Name the shop and EvenUS guesses the category, like DMart or Tesco for groceries and Uber or Shell for transport. The sheet says it is a guess, so you can change it.",
-      "Speaking uses your phone’s own speech recognition, on the phone itself where it offers that. The first time, your phone asks before EvenUS can use the microphone.",
-      "If speech is not available, you can always type the same line instead. You can also use the mic inside the Tell EvenUS box on This week.",
-      "On an iPhone you can also reach Speak and Scan from the <a href=\"/features/lock-screen/\">Lock Screen and Control Center</a>, and on Android from the <a href=\"/features/home-widget/\">home-screen widget</a>."
+      "Look for the small buttons under the typing box. They are your last few saves, grouped as “Again today”, and one tap opens the same thing for today. You still get a check before it counts.",
+      "Name the store and EvenUS suggests a category, such as DMart or Tesco for groceries and Uber or Shell for transport. The sheet labels it a guess, so correct it if it is off.",
+      "Speech recognition comes from your phone, and on the phone itself where that is offered. The first tap on Speak triggers a permission request for the microphone.",
+      "No mic, or a noisy room? Type it takes the very same line.",
+      "Reach for a full form when the entry is unusual, such as a split that is not your usual one. The quick routes are for the everyday case.",
+      "The same two quick moves live outside the app too: the <a href=\"/features/lock-screen/\">Lock Screen and Control Center</a> on iPhone, and the <a href=\"/features/home-widget/\">home-screen widget</a> on Android."
     ]
   },
   "extra": [
     {
-      "h2": "Why does everything still ask you to check first?",
-      "html": "<p>A wrongly read amount or category would quietly move both partners’ numbers, including the money half of the <a href=\"/features/fairness-score/\">household balance</a>. So whichever way you add something, a sheet shows what EvenUS understood and marks anything it guessed. Saying a line, typing it or scanning a receipt only makes the draft quicker to produce. You still decide what is saved.</p>"
+      "h2": "Why does a quick route still stop at a draft?",
+      "html": "<p>Speed is the point of the + button, but a wrong figure is expensive. A misread amount or a wrong category would shift both people’s numbers, including the money half of the <a href=\"/features/fairness-score/\">household balance</a>, and nobody would know why. So every route ends at a draft with the guessed fields flagged. Faster entry is the benefit, and the final say stays with you.</p>"
+    },
+    {
+      "h2": "When is a full form better than Speak?",
+      "html": "<p>Think of Speak as the shorthand and the forms as the long hand. A one-liner such as “gas 40” fits Speak. A rent payment that you split sixty-forty, or a chore you did on Saturday for ninety minutes, may be quicker to enter with the field-by-field form, because every box is visible and nothing needs to be guessed.</p><p>You are not locked in either way. From a draft you can open the full form with Edit details, so starting quick never costs you the detailed view.</p>"
     }
   ],
   "faqs": [
     {
-      "q": "Where is the Add button in EvenUS?",
-      "a": "It is the round + button in the middle of the tab bar. It is on every tab, so you can reach it from This week, Money, Chores, Fairness or Us without going back to a particular screen first."
+      "q": "Where do I find the Add button?",
+      "a": "In the middle of the tab bar at the bottom, as a round +. It appears on This week, Money, Chores, Fairness and Us alike, so there is no screen you need to return to first."
     },
     {
-      "q": "Does the Add button save things straight away?",
-      "a": "No. Speak, Type it and Scan a receipt all open a sheet that shows what EvenUS understood. Nothing is saved until you check it and tap Save, and a draft you close is simply discarded."
+      "q": "Does the first tap record anything?",
+      "a": "No. Speak, Type it and Scan a receipt each lead to a draft. Only Save makes it real, and closing the draft throws it away."
     },
     {
-      "q": "Can my partner see what I said or typed into the Add button?",
-      "a": "No. Your partner sees only the expense, chore or reminder you save, the same as one made with a form. The words you said or typed, your recent saves on this phone and anything you cancelled stay with you."
+      "q": "Will my partner read the sentence I spoke?",
+      "a": "No. The sentence, the recent-saves buttons and any canceled draft belong to your phone alone. Your partner gets the finished expense, chore or reminder, the same as from a form."
     },
     {
-      "q": "Do I have to allow the microphone to use the Add button?",
-      "a": "Only to speak. The first time you tap Speak, your phone asks before EvenUS can use the microphone and speech recognition. If you decline, you can type the same line with Type it instead."
+      "q": "I tapped Speak and nothing was heard. What now?",
+      "a": "On the first use your phone asks for microphone and speech permission, and EvenUS cannot listen until you allow it. If you would rather not, use Type it with the same words."
     },
     {
-      "q": "What are the small buttons under the typing box?",
-      "a": "They are your last few saves, shown as quick repeats under “Again today”. Tapping one opens the same expense or chore for today, with a check first, so a daily coffee or a regular chore takes one tap."
+      "q": "What are the buttons under the typing box?",
+      "a": "They repeat your latest saves under “Again today”. Tap one and the same expense or chore is drafted for today, ready for your check, which suits a daily coffee or a regular chore."
     }
   ],
   "relatedPosts": [
     "how-to-add-chores",
-    "tracking-shared-expenses",
-    "how-to-offload-your-mental-to-do-list-for-the-week"
+    "evenus-vs-traditional-spreadsheets",
+    "outsourcing-the-argument"
   ]
 }

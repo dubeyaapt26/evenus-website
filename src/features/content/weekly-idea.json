@@ -3,7 +3,7 @@
   "h1": "This week's idea: one thing to move between you, tried for two weeks",
   "seoTitle": "Share Chores Fairly: This Week's Idea in EvenUS",
   "description": "Each week EvenUS suggests one chore or planning job to move between you, explains why, and lets you both try it for two weeks before deciding.",
-  "updated": "2026-10-15",
+  "updated": "2026-12-12",
   "answer": "This week's idea is a weekly suggestion in EvenUS for one chore or planning job to move from the partner with less free time to the partner with more. It explains why this job and why now, and starts only if you both say yes. After a two-week trial, each of you chooses to keep it or swap back, and it stays only if you both keep it.",
   "what": {
     "h2": "What does This week's idea do?",
@@ -11,7 +11,7 @@
   },
   "who": {
     "h2": "Who is This week's idea for?",
-    "html": "<p>For the partner who wants to help and isn't sure where to start, and for the one who would rather not have to ask. It suits couples whose talks about chores go round in circles.</p>"
+    "html": "<p>Meant for the partner who is willing but unsure where to begin, and for the one who would prefer not to hand out instructions. It suits couples whose talks about chores go round in circles.</p>"
   },
   "steps": {
     "h2": "How do you use This week's idea?",
@@ -19,7 +19,7 @@
     "items": [
       {
         "name": "Open the idea",
-        "text": "On the This week tab, find the “This week’s idea” card and tap “See why and try it”."
+        "text": "Look for the “This week’s idea” card on the This week tab, then tap “See why and try it”."
       },
       {
         "name": "Read the reasons",
@@ -40,11 +40,11 @@
     ]
   },
   "partner": {
-    "h2": "What does your partner see?",
+    "h2": "Does your partner get the same weekly idea?",
     "html": "<p><strong>The same idea on their phone, with the same two choices.</strong> If you say yes first, your screen says you are waiting to hear from them, and that no is a perfectly good answer. There is no button for chasing an answer and no reminder sent on your behalf. Keeping it works the same way: it stays only once you both choose it.</p><p>If either of you taps “Not this one”, the idea is set aside and nobody is told who declined.</p>"
   },
   "tips": {
-    "h2": "Tips for getting the most from the weekly idea",
+    "h2": "Making the weekly idea useful",
     "items": [
       "“Not this one” sets the idea aside for good, so save it for things that shouldn't move.",
       "“Hand this over” on a chore opens straight on that chore when it is one of this week's ideas.",
@@ -81,7 +81,7 @@
     },
     {
       "q": "Is This week's idea part of EvenUS Pro?",
-      "a": "Yes. It is included in the 7-day free week and then part of EvenUS Pro. Chores, logging and everything already recorded keep working without a subscription."
+      "a": "Yes, as a computed view it moves behind EvenUS Pro when the free week is over. Chores, logging and all your history carry on without a subscription."
     }
   ],
   "relatedPosts": [

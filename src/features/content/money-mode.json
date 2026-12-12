@@ -1,83 +1,84 @@
 {
   "id": "money-mode",
-  "h1": "How costs split: four ways to share household costs, tried on your own figures",
+  "h1": "How costs split: pick the rule your household follows, after previewing all four",
   "seoTitle": "50/50 or By Income? Split Bills as a Couple | EvenUS",
-  "description": "Choose how you share household costs: by income, evenly, end up with the same, or split what is spare. See what each does to your own figures first.",
-  "updated": "2026-10-15",
-  "answer": "How costs split is the household setting in EvenUS that decides how shared costs are divided between partners. There are four options: Split by income, Split evenly, End up with the same, and Split what’s spare. Before you choose, each one shows what it would do with this month’s real figures: each share of what you earn together, what each of you puts in, and how what’s left over divides.",
+  "description": "Four ways to share household costs: by income, evenly, end up with the same, or split what is spare. Preview each on your real figures, then choose.",
+  "updated": "2026-12-12",
+  "answer": "How costs split is the household-wide rule EvenUS applies to every shared cost. You choose among Split by income, Split evenly, End up with the same and Split what’s spare. Each option previews its effect on this month’s actual figures before you commit: the shares of combined earnings, what each person contributes, and how the remainder divides.",
   "what": {
-    "h2": "What does How costs split do?",
-    "html": "<p><strong>It sets the rule every shared expense follows, and lets you see the consequences of each rule before you pick one.</strong> Most couples arrive at a split by habit, rarely with the numbers in front of them.</p><p>Tap any of the four options and read “What that does”: each share of what you earn together, what each of you would put into shared costs, and how what’s left over would divide. Your own Income after commitments and what you are left with show in full; your partner’s read “Not shown”. The figures come from this month’s shared costs and your own incomes after tax.</p><p>Whatever you choose then flows through <a href=\"/features/shared-expenses/\">shared expenses</a>, the <a href=\"/features/settle-up/\">Even up</a> card and the money half of the <a href=\"/features/fairness-score/\">household balance</a>.</p>"
+    "h2": "What does this setting decide?",
+    "html": "<p><strong>It is the default rule behind every expense you log, and a preview tool for rules you have not tried.</strong> Plenty of couples settled on half each years ago for convenience and never checked what it does once pay diverges.</p><p>Tap an option and a panel called “What that does” spells out the outcome: how your combined earnings divide, what each of you puts toward shared costs, how the leftover divides, and then your own Income after commitments and what you keep. Your partner’s equivalents appear as “Not shown”. The inputs are this month’s shared costs and both incomes after tax.</p><p>The choice then feeds <a href=\"/features/shared-expenses/\">shared expenses</a>, the <a href=\"/features/settle-up/\">Even up</a> card and the money half of the <a href=\"/features/fairness-score/\">household balance</a>.</p>"
   },
   "who": {
-    "h2": "Who is How costs split for?",
-    "html": "<p>Couples setting up EvenUS, and anyone whose situation has changed: a new job, a pay cut, parental leave, a partner going part-time. It is a good screen to open together, because it turns “is this fair?” into four sets of numbers.</p>"
+    "h2": "When is it worth opening?",
+    "html": "<p>At setup, and again after anything that moves income: a new job, a raise, a stretch of part-time work, a leave of absence. It works best opened side by side, because four sets of numbers on one screen change the question from “is this fair?” into “which kind of fair do we want?”.</p>"
   },
   "steps": {
-    "h2": "How do you choose how costs split?",
-    "intro": "Open “How costs split”, tap each option to read “What that does” with your figures, then tap “Use this one” on the one you both want.",
+    "h2": "How do you change how costs split?",
+    "intro": "Open the setting, step through the four options reading each preview, and press “Use this one” when you have agreed.",
     "items": [
       {
-        "name": "Open the setting",
-        "text": "Open Us → Household → “How costs split”, or tap Change beside the split on Money."
+        "name": "Open it",
+        "text": "Go to Us → Household → “How costs split”, or tap Change next to the split shown on Money."
       },
       {
-        "name": "Try each option",
-        "text": "Tap any of the four: Split by income, Split evenly, End up with the same, or Split what’s spare."
+        "name": "Tap through the four",
+        "text": "Split by income, Split evenly, End up with the same and Split what’s spare each have their own tile. Selecting a tile only previews it."
       },
       {
-        "name": "Read what it does",
-        "text": "Under “What that does”, read each share of what you earn together, what each of you puts into shared costs, how what’s left over divides, and your own Income after commitments and what you keep, from this month’s real figures."
+        "name": "Read “What that does”",
+        "text": "The panel lists the share of combined earnings, what each of you puts into shared costs, how the leftover splits, plus your own Income after commitments and what you keep, all from this month’s real data."
       },
       {
-        "name": "Adjust the amount kept first",
-        "text": "For Split by income you can set an amount you each keep first. For Split what’s spare you can set the floor each of you keeps. The figures move with it."
+        "name": "Set the amount kept, if it applies",
+        "text": "Split by income can begin with an amount each of you keeps first, and Split what’s spare lets you choose the floor each person keeps. The preview recalculates as you edit."
       },
       {
-        "name": "Switch",
-        "text": "Tap “Use this one” to switch. Nothing changes until you do."
+        "name": "Commit",
+        "text": "Tap “Use this one”. Until you do, the household keeps its current rule."
       }
     ]
   },
   "partner": {
-    "h2": "What does your partner see, and can either of you change it?",
-    "html": "<p><strong>It is one setting for the household, so you both see the same choice.</strong> Each of you sees your own Income after commitments and what you keep in full, and the other person’s only as a share, never the amount. Either of you can change it, and the activity feed notes the change.</p><p>To keep each month’s numbers steady, each of you can change the split up to four times in 30 days; switching straight back within a day does not count. Both incomes are used to work out the split, so with your own income, the other person’s share lets either of you work out theirs exactly.</p>"
+    "h2": "Who else sees the change?",
+    "html": "<p><strong>The rule is shared, so the whole household sees the same one.</strong> Your own Income after commitments and what you keep show in full to you, while the other person’s appear as a share and never as an amount. Either partner may switch the rule, and the activity feed records that it happened.</p><p>A guard keeps months comparable: each of you can change it up to four times in 30 days, and flipping back within a day is not counted. Because the split needs both incomes, a person who knows their own income can derive the other’s from the shares.</p>"
   },
   "tips": {
-    "h2": "Tips for choosing a split together",
+    "h2": "Making the choice together",
     "items": [
-      "None of the four is marked as recommended. Each answers a different question about fairness, so talk about the question first.",
-      "Child support, money sent to family and loan repayments can come off income first, under <a href=\"/features/support-payments/\">Payments and support</a>.",
-      "If one cost is different on purpose, change the split on that expense rather than the household setting.",
-      "Once you have settled on a split, a <a href=\"/features/money-agreement/\">money agreement</a> can write down which kinds of cost it covers."
+      "No option carries a recommendation badge. Each answers a different question, so decide the question first: same share of pay, same amount, same leftover, or a protected floor.",
+      "Money already committed elsewhere, like child support, help sent to family or a loan repayment, can come off income first under <a href=\"/features/support-payments/\">Payments and support</a>.",
+      "For one oddball cost, change the split on that expense and leave the household rule alone.",
+      "Afterward, a <a href=\"/features/money-agreement/\">money agreement</a> can record which categories the rule covers.",
+      "Bring this month’s pay slips to the conversation. The preview uses figures you already entered, so if an income is out of date the picture will be too; update it first."
     ]
   },
   "extra": [
     {
-      "h2": "What do the four options do with the same numbers?",
-      "html": "<p>Take Alex with 3,000 a month income after tax, Sam with 2,000, no other commitments, and 2,000 of shared costs.</p><ul><li><strong>Split by income:</strong> each puts in the same share of what they earn, 40%. Alex puts in 1,200 and Sam 800, leaving 1,800 and 1,200.</li><li><strong>Split evenly:</strong> 1,000 each, leaving 2,000 and 1,000.</li><li><strong>End up with the same:</strong> both are left with 1,500, so Alex puts in 1,500 and Sam 500. This one moves the most money.</li><li><strong>Split what’s spare:</strong> each keeps a floor first, by default a quarter of your average income (625 here), and the rest is shared by income. Alex puts in about 1,267 and Sam about 733.</li></ul><p>The screen does this sum with your real figures. Read more in <a href=\"/blog/how-to-split-finances-when-incomes-differ/\">how to split bills when you earn different amounts</a>.</p>"
+      "h2": "The four options on one set of numbers",
+      "html": "<p>Say Jordan takes home 3,600 a month and Casey 2,400, and shared costs come to 1,800.</p><ul><li><strong>Split by income:</strong> both give up the same slice of pay, 30%. Jordan puts in 1,080 and Casey 720, leaving 2,520 and 1,680.</li><li><strong>Split evenly:</strong> 900 each, leaving Jordan 2,700 and Casey 1,500.</li><li><strong>End up with the same:</strong> each is left with 2,100, so Jordan puts in 1,500 and Casey 300. It moves the most money.</li><li><strong>Split what’s spare:</strong> a floor is kept by each of you first, and what is above it is shared by income.</li></ul><p>The screen runs this arithmetic for you with your real figures. For background reading, see <a href=\"/blog/how-to-split-finances-when-incomes-differ/\">how to split bills when you earn different amounts</a>.</p><p>One more way to read the list: Split by income and Split evenly differ in the amount that crosses between you, while End up with the same asks the biggest move of all, because it targets the leftover itself rather than the contribution.</p>"
     }
   ],
   "faqs": [
     {
-      "q": "Which split does EvenUS recommend?",
-      "a": "None. All four are shown without a recommendation, because each answers a different question: same share of pay, same amount, same left over, or a protected floor first. The screen shows what each does to your own figures."
+      "q": "Does EvenUS steer me toward one of the four?",
+      "a": "It does not. They appear side by side without a recommended tag, because each one measures fairness differently. The preview shows what each would do to your numbers."
     },
     {
-      "q": "Can I split one expense differently from the household setting?",
-      "a": "Yes. On any expense, How should it be shared? lets you choose By income, Half each, just one of you or Custom for that one cost. The household setting is the starting point."
+      "q": "Can one purchase follow a different rule?",
+      "a": "Yes. On the expense form, “How should it be shared?” lets you override the rule for that single cost with By income, Half each, just one of you or Custom."
     },
     {
-      "q": "Will my partner know if I change the split?",
-      "a": "Yes. It is one setting for the household, so you both see the new choice straight away, and the activity feed notes the change."
+      "q": "Does my partner get notified of a change?",
+      "a": "The setting is shared, so the new rule shows on both phones at once, and the activity feed notes that it changed."
     },
     {
-      "q": "What is the floor in Split what’s spare?",
-      "a": "An amount each of you keeps before the rest is shared by income. Left blank, it is a quarter of your average income and moves with it. If costs are too high for both floors, it works out to both of you having the same left over."
+      "q": "What does the floor in Split what’s spare mean?",
+      "a": "It is the amount each person keeps before anything else is shared by income. If you leave it blank it follows a quarter of your average income. When costs are too high for two floors, both of you end up with the same leftover."
     },
     {
-      "q": "Is choosing a split part of EvenUS Pro?",
-      "a": "No. How costs split keeps working after the 7-day free week, with or without a subscription. The household balance that reads your split is part of EvenUS Pro."
+      "q": "Do I need a subscription to change the rule?",
+      "a": "No. Changing the split rule is available throughout; what the subscription adds is the computed household balance that reads the rule, so the setting itself never sits behind the paywall."
     }
   ],
   "relatedPosts": [

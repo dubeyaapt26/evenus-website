@@ -3,23 +3,23 @@
   "h1": "Household name and time zone: rename your household, or move its week when you move",
   "seoTitle": "Household Name and Time Zone in EvenUS",
   "description": "Rename your EvenUS household, or change its time zone after a move so your weeks turn at your own midnight. When a change takes effect and what stays.",
-  "updated": "2026-10-15",
-  "answer": "In EvenUS, open Us, then Household, and tap Your household to rename your household or change its time zone. Your weeks start at 00:00 on Monday in that zone. A new time zone takes over when the week you are in ends, and the screen shows the date as “from” that day. The currency stays as it was set.",
+  "updated": "2026-12-12",
+  "answer": "In EvenUS, open Us, then Household, and tap Your household to rename your household or change its time zone. Each week opens at 00:00 on Monday according to that zone. A newly chosen zone waits until your current week is over, and the screen names the changeover date after “from”. The currency stays as it was set.",
   "what": {
     "h2": "What can you change on Your household?",
-    "html": "<p><strong>Two shared settings live here: the household's name, and the time zone your weeks run on.</strong> Both belong to the household, so a change applies to both phones.</p><p>The name is the one typed on “Create your household”, and it is what the invite message names. The time zone decides where your week begins and ends: your weeks start at 00:00 on Monday in it, and the Sunday summary and household reminders run on it. A new household takes the zone of the phone that created it, so after a move, or a setup done while traveling, this is where you put it right.</p><p>The same screen holds the Time and money weights for the <a href=\"/features/fairness-score/\">household balance</a>, under “How much should time count?”.</p>"
+    "html": "<p><strong>Two shared settings live here: the household's name, and the time zone your weeks run on.</strong> Both belong to the household, so a change applies to both phones.</p><p>The name is the one typed on “Create your household”, and it is what the invite message names. The time zone fixes the edges of your week. Monday at 00:00 in that zone is the start, and the Sunday summary and household reminders keep to the same clock. A new household takes the zone of the phone that created it, so after a move, or a setup done while traveling, this is where you put it right.</p><p>The same screen holds the Time and money weights for the <a href=\"/features/fairness-score/\">household balance</a>, under “How much should time count?”.</p>"
   },
   "who": {
     "h2": "Who is this for?",
-    "html": "<p>For a household that has moved city or country, or that would like a different name. It also suits a couple who set up EvenUS on a trip, so the week ran in the wrong zone.</p>"
+    "html": "<p>For a household that has moved city or country, or that would like a different name. It also fits couples who installed EvenUS mid-trip and ended up with weeks running in the wrong zone.</p>"
   },
   "steps": {
     "h2": "How do you rename your household or change its time zone?",
-    "intro": "Open Us, then Household, and tap Your household. Edit the name and tap Save name, or tap Change time zone and pick a city.",
+    "intro": "From Us go to Household and Your household. Either retype the name and tap Save name, or tap Change time zone and select a city.",
     "items": [
       {
         "name": "Open Your household",
-        "text": "Open the Us tab, tap Household, then Your household. The name and time zone sit below the list of members."
+        "text": "Choose Us, then Household, then Your household. Below the members you will find the name and the time zone."
       },
       {
         "name": "Change the name",
@@ -31,7 +31,7 @@
       },
       {
         "name": "Pick a city",
-        "text": "Search for a big city in your time zone and tap it. If your phone is in a different zone, “Use this phone's zone” picks it in one tap."
+        "text": "Type the name of a large city in your zone and tap it. Already sitting in the right zone with your phone? “Use this phone's zone” does it in a single tap."
       },
       {
         "name": "Check the date it takes over",
@@ -39,27 +39,28 @@
       },
       {
         "name": "Set the Time and money weights",
-        "text": "Under “How much should time count?”, choose 50/50, 60/40 or 70/30. The line below reads, for example, “Currently 60% time · 40% money”."
+        "text": "The “How much should time count?” choice offers three blends: 50/50, 60/40 and 70/30. A caption underneath confirms the current one, such as “Currently 60% time · 40% money”."
       }
     ]
   },
   "partner": {
     "h2": "What does your partner see?",
-    "html": "<p><strong>The same name and time zone, for both of you. Each change shows as a line in the activity feed, such as “Alex renamed the household” or “Alex changed the household's time zone”.</strong> A change to the weights reads “Alex changed how time and money are weighed in your balance”.</p>"
+    "html": "<p><strong>Identical settings on both phones. Every edit leaves a trace in the activity feed, for example “Alex renamed the household” or “Alex changed the household's time zone”.</strong> A change to the weights reads “Alex changed how time and money are weighed in your balance”.</p>"
   },
   "tips": {
     "h2": "Tips for the name and time zone",
     "items": [
-      "No exact match for your town? Try a big city in the same time zone.",
-      "Changed your mind before the new zone takes over? Pick again. The new choice replaces the one still waiting.",
-      "If the change will not save, check that your phone's date and time are set automatically, then try again with a connection.",
-      "A phone in another time zone, on a work trip for example, still follows the household's week. For days away, use <a href=\"/features/away-mode/\">Away</a>."
+      "Your town not listed? A larger city sharing your zone gives the same result.",
+      "Second thoughts before the switch happens? Choose again, and the new pick replaces the waiting one.",
+      "A change that refuses to save usually means the phone's date and time are not automatic or the connection dropped; fix either and retry.",
+      "A phone that travels, say on a work trip, still follows the household's own week. For days away, use <a href=\"/features/away-mode/\">Away</a>.",
+      "Rename the household whenever it feels right, for example after a move or a new baby. The name appears in the invite message, so pick something your partner would recognize at a glance."
     ]
   },
   "extra": [
     {
       "h2": "When does a new time zone take effect?",
-      "html": "<p><strong>At the end of the week you are in.</strong> The week under way keeps its start and end, and finished weeks keep their dates.</p><p>Say Alex and Sam move from London to Mumbai and change the zone on a Wednesday. The sheet reads “A new time zone takes over for both of you when the week you're in ends: from {date}. This week stays as it is.” That week finishes on London time. From the next Monday, weeks start at 00:00 Mumbai time.</p>"
+      "html": "<p><strong>Only when the current week finishes.</strong> This week keeps its original boundaries, and past weeks keep theirs.</p><p>Picture Alex and Sam relocating from London to Mumbai and switching the zone on a Wednesday. The sheet says the new zone takes over for both of you once the current week ends, from a date it shows, and this week stays as it is. That week still closes on London time; the following Monday begins at 00:00 in Mumbai.</p>"
     },
     {
       "h2": "Can you change the household's currency?",
@@ -67,13 +68,13 @@
     },
     {
       "h2": "What do the Time and money weights change?",
-      "html": "<p>The overall score blends your time balance and your money balance; this setting picks the blend, with 60/40 as the default. Fairness shows it under “How the number is made”, for example “Time 60%, money 40%.” Hours are never turned into money.</p>"
+      "html": "<p>The headline score mixes a time balance with a money balance, and this choice sets the mix. 60/40 is where it starts. The Fairness screen echoes it under “How the number is made”, for instance “Time 60%, money 40%.” Hours never get converted into money.</p>"
     }
   ],
   "faqs": [
     {
       "q": "When does a new time zone take effect in EvenUS?",
-      "a": "When the week you are in ends. The screen shows the date as “Your weeks follow {city} time from {date}.” The week already under way stays as it is, for both of you."
+      "a": "After the current week closes. The confirmation line gives the exact date. Nothing about the week in progress shifts, for either of you."
     },
     {
       "q": "Can I change the currency after creating the household?",
@@ -81,16 +82,20 @@
     },
     {
       "q": "Can either of us rename the household or change the time zone?",
-      "a": "Yes. Either of you can change the name, the time zone or the weights. The other person is not asked to approve it, and each change appears as a line in the activity feed."
+      "a": "Yes, either person can. No approval step exists; instead each edit is logged as a line in the activity feed so the other person can see it."
     },
     {
       "q": "Is changing the household name or time zone part of EvenUS Pro?",
-      "a": "No. Renaming the household and changing its time zone keep working after the 7-day free week, with or without a subscription. The household balance that reads the weights is part of EvenUS Pro."
+      "a": "No. Renaming and time zone changes stay available once the free days end. Only the balance that reads the weights belongs to EvenUS Pro."
+    },
+    {
+      "q": "Does the time zone change affect weeks I already finished?",
+      "a": "No. Weeks that are over keep their dates and their results, and only the weeks that begin after the changeover follow the new zone."
     }
   ],
   "relatedPosts": [
     "weekly-fairness-report",
-    "how-the-evenus-fairness-score-really-works-effort-money-mental-load-explained",
-    "why-fair-doesnt-always-mean-equal"
+    "why-fair-doesnt-always-mean-equal",
+    "tiny-changes-boost-score"
   ]
 }

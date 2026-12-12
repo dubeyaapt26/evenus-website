@@ -3,7 +3,7 @@
   "h1": "Notes between you: a short thank-you for something specific",
   "seoTitle": "Thank-You Notes for Your Partner in EvenUS",
   "description": "Send your partner a short note about something specific they did. Nothing is counted, nobody is reminded to write one, and your partner never has to reply.",
-  "updated": "2026-10-15",
+  "updated": "2026-12-12",
   "answer": "Notes between you is the part of EvenUS where one partner writes a short note to the other about something specific they did, such as handling the school forms. It is the one thing in the app that is never measured: notes are not counted against each other, there are no reminders to write one, and your partner never has to reply.",
   "what": {
     "h2": "What do Notes between you do?",
@@ -11,7 +11,7 @@
   },
   "who": {
     "h2": "Who are Notes between you for?",
-    "html": "<p>Anyone who noticed something and wants to say so: the partner who saw the trash goes out on a cold night, or the one who realized the dentist appointments had been booked without anyone being asked. It also suits couples on different shifts.</p><p>Notes need both of you in the household. If your partner has not joined yet, the screen says so and offers the way to <a href=\"/features/invite-partner/\">invite your partner</a>.</p>"
+    "html": "<p>Anyone who noticed something and wants to say so: the partner who saw the trash goes out on a cold night, or the one who realized the dentist appointments had been booked without anyone being asked. It also suits couples on different shifts.</p><p>A note is addressed to a person, so both partners must be in the household. If your partner has not joined yet, the screen says so and offers the way to <a href=\"/features/invite-partner/\">invite your partner</a>.</p>"
   },
   "steps": {
     "h2": "How do you send a note to your partner?",
@@ -19,7 +19,7 @@
     "items": [
       {
         "name": "Open the notes",
-        "text": "Open the Us tab, then Household → Notes between you. If a note is already showing under Recent on the This week tab, you can tap it to get to the same screen."
+        "text": "Head to the Us tab, then Household → Notes between you. If a note is already showing under Recent on the This week tab, you can tap it to get to the same screen."
       },
       {
         "name": "Start with an opener or your own words",
@@ -27,18 +27,18 @@
       },
       {
         "name": "Send it",
-        "text": "Tap Send. The note appears on your partner’s phone straight away, and under Recently on both phones. If it does not save, your draft is kept."
+        "text": "Tap Send. It reaches your partner’s phone right away and is listed under Recently on both. If it does not save, your draft is kept."
       }
     ]
   },
   "partner": {
-    "h2": "What does your partner see?",
+    "h2": "What does the person you thank receive?",
     "html": "<p><strong>Your partner sees the note in the app, with your name on it, straight away, and is under no obligation to reply.</strong> Notes you send and notes you receive sit together under Recently, shown in different colors so it is clear which way each one went.</p><p>Whether your partner gets a notification is their choice, not yours. They only hear about a note if they keep updates on for when you add something, under Us → Preferences (see <a href=\"/features/partner-activity/\">When your partner adds something</a>). Even then, the notification says a note arrived, never what it says, so the words stay inside the app and off a lock screen.</p>"
   },
   "tips": {
     "h2": "Tips for notes that land",
     "items": [
-      "Something small and specific tends to land best. “Thanks for ringing the landlord about the furnace” says more than “thanks for everything”.",
+      "Something small and specific tends to land best. “Thanks for calling the landlord about the furnace” says more than “thanks for everything”.",
       "Name the thinking as well as the doing. Booking, remembering and checking are easy to miss. <a href=\"/blog/celebrating-small-wins/\">Showing appreciation for housework</a> has more on this.",
       "The latest note also shows under Recent on the This week tab. Tap it to open all your notes.",
       "If you do a <a href=\"/features/sunday-talk/\">Sunday talk</a>, it starts with something each of you appreciated. A note in the week can be a reminder of what to mention."
@@ -65,11 +65,11 @@
     },
     {
       "q": "Are notes part of the paid subscription?",
-      "a": "No. Notes between you keep working after the 7-day free week, with or without EvenUS Pro. Sending and reading notes is never locked."
+      "a": "No. Sending notes needs no subscription after the free week, and reading them is never locked either, because a thank you should not be something one of you has to pay to receive."
     },
     {
       "q": "Can I send a note before my partner joins?",
-      "a": "No. Notes need both of you in the household, because each one is written to a person. Until your partner joins, the screen says this one needs both of you and offers a button to invite them."
+      "a": "No. Each note is written to a specific person, so a household with only one member cannot send them. Until your partner joins, the screen says this one needs both of you and offers a button to invite them."
     }
   ],
   "relatedPosts": [

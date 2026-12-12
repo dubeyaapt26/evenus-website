@@ -3,8 +3,8 @@
   "h1": "Tax-year summary: a year of shared spending as a PDF and a CSV",
   "seoTitle": "Tax-Year Summary of Shared Spending for Couples",
   "description": "Make a PDF and CSV of one tax year of shared spending, by category and by who paid, with childcare and health picked out. Free in the EvenUS app.",
-  "updated": "2026-10-14",
-  "answer": "The tax-year summary in EvenUS turns one tax year of a couple’s shared spending into a PDF and a CSV. It totals the year by category and by who paid, picks out childcare and health, and lists every shared expense. The year follows your household’s country, such as 6 April to 5 April in the UK. It is a tidy record for a return or an accountant, not tax advice.",
+  "updated": "2026-12-12",
+  "answer": "The tax-year summary in EvenUS turns one tax year of a couple’s shared spending into a PDF and a CSV. It totals the year by category and by who paid, picks out childcare and health, and lists every shared expense. The year follows your household’s country, such as April 6 to April 5 in the UK. It is a tidy record for a return or an accountant, not tax advice.",
   "what": {
     "h2": "What does the Tax-year summary do?",
     "html": "<p><strong>It gives you one clean record of everything the two of you spent together over a tax year, ready to file away or hand over.</strong> When a return is due, or an accountant asks what you spent on childcare, the answer is usually spread across two banking apps, a few receipts and somebody’s memory.</p><p>If you have been recording shared costs in EvenUS, the record already exists. The summary adds it up for the year you choose: a total, the split by category, the split by who paid, and childcare and health shown on their own lines because those are the figures people most often go looking for. The CSV lists every shared expense with its date, what it was, its category, the shared amount, the currency, who paid and a note where it is childcare or health.</p><p>It covers what you spent together. For a full copy of everything in your household, use <a href=\"/features/data-export/\">Export your data</a> instead.</p>"
@@ -54,7 +54,7 @@
   },
   "country": {
     "h2": "Which tax years does it support?",
-    "html": "<p>The tax year follows your household’s country:</p><ul><li><strong>UK</strong>: 6 April to 5 April.</li><li><strong>India</strong>: 1 April to 31 March.</li><li><strong>Australia</strong>: 1 July to 30 June.</li><li><strong>US and Canada</strong>: 1 January to 31 December.</li></ul><p>Everywhere else it runs from 1 January, and you can change it on the screen. In the US, the childcare and health totals come with a note that these are often what dependent-care FSA, medical FSA and HSA claims ask about, and to check with your plan or a tax advisor.</p>"
+    "html": "<p>The tax year follows your household’s country:</p><ul><li><strong>UK</strong>: April 6 to April 5.</li><li><strong>India</strong>: April 1 to March 31.</li><li><strong>Australia</strong>: July 1 to June 30.</li><li><strong>US and Canada</strong>: January 1 to December 31.</li></ul><p>Everywhere else it runs from January 1, and you can change it on the screen. In the US, the childcare and health totals come with a note that these are often what dependent-care FSA, medical FSA and HSA claims ask about, and to check with your plan or a tax advisor.</p>"
   },
   "faqs": [
     {
@@ -80,7 +80,7 @@
   ],
   "relatedPosts": [
     "building-a-family-ledger",
-    "tracking-shared-expenses",
-    "financial-transparency"
+    "evenus-vs-honeydue-vs-flatastic",
+    "maple-vs-evenus"
   ]
 }

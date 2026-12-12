@@ -3,11 +3,11 @@
   "h1": "Add to calendar: put household reminders in the calendar you use",
   "seoTitle": "Add Household Reminders to Google or Apple Calendar",
   "description": "Send EvenUS birthdays, events and document dates to Google Calendar, Apple Calendar or Outlook as a calendar file, made on your phone, never uploaded.",
-  "updated": "2026-10-14",
-  "answer": "Add to calendar in EvenUS copies your household reminders into the calendar app you already use, such as Apple Calendar, Google Calendar or Outlook. Tap Export on the reminders list to share them all as one .ics calendar file, or “Add to calendar” on a single reminder. The file is made on your phone, nothing is uploaded, each entry carries the reminder’s note, and it never says who set a reminder.",
+  "updated": "2026-12-12",
+  "answer": "Add to calendar in EvenUS copies your household reminders into the calendar app you already use, such as Apple Calendar, Google Calendar or Outlook. Tap Export on the reminders list to share them all as one .ics calendar file, or “Add to calendar” on a single reminder. The file is made on your phone, nothing is uploaded, each entry carries the reminder’s note, and the file never names who set a reminder.",
   "what": {
     "h2": "What does Add to calendar do?",
-    "html": "<p><strong>It puts the household's dates next to everything else in your day, without asking you to keep two calendars by hand.</strong> Many people plan their week from one calendar app. If birthdays and the parent-teacher conference live only in EvenUS, they are easy to miss when you are booking something else on the same evening.</p><p>EvenUS writes your <a href=\"/features/household-reminders/\">reminders</a> into a standard .ics calendar file and opens your phone's share sheet. From there you pick Calendar, Google Calendar, Outlook, Files or a message, and the entries land where you already look.</p><p>It is a one-way copy, made at the moment you tap. EvenUS keeps sending its own notifications as before, so the calendar entries are an extra view, not a replacement.</p>"
+    "html": "<p><strong>It lets the household’s dates sit beside the rest of your schedule, so you are not keeping two calendars in your head.</strong> Most people plan from a single calendar app. A birthday or a parent-teacher conference that lives only in EvenUS is easy to double-book over.</p><p>EvenUS writes your <a href=\"/features/household-reminders/\">reminders</a> into a standard .ics calendar file and opens your phone's share sheet. From there you pick Calendar, Google Calendar, Outlook, Files or a message, and the entries land where you already look.</p><p>It is a one-way copy, made at the moment you tap. EvenUS keeps sending its own notifications as before, so the calendar entries are an extra view, not a replacement.</p>"
   },
   "who": {
     "h2": "Who is Add to calendar for?",
@@ -23,7 +23,7 @@
       },
       {
         "name": "Export everything at once",
-        "text": "Tap Export at the top of the list to share all of the household's reminders as one .ics file."
+        "text": "Tap Export at the top of the list to share every household reminder as one .ics file."
       },
       {
         "name": "Or add just one",
@@ -31,12 +31,12 @@
       },
       {
         "name": "Pick your calendar app",
-        "text": "Choose your calendar app from the share sheet. Most calendar apps show the entries first and ask you to confirm before adding them. On an Android phone, a single reminder opens straight in your calendar app as a new event, already filled in, for you to save there."
+        "text": "Pick your calendar app on the share sheet. Most calendar apps show the entries first and ask you to confirm before adding them. On an Android phone, a single reminder opens straight in your calendar app as a new event, already filled in, for you to save there."
       }
     ]
   },
   "partner": {
-    "h2": "What does your partner see?",
+    "h2": "Does your partner know you exported?",
     "html": "<p><strong>Nothing changes for your partner.</strong> The file is made and shared from your phone, nothing is uploaded to EvenUS or anywhere else, and your partner is not told that you exported anything.</p><p>The file never says who set a reminder: there is no organizer, no attendee and no author in it, only the date, the title and any note. Each entry carries the reminder’s note, in its description, so if you share the file with someone else, they will see the notes too. It is worth a look before you send it anywhere. Exporting one reminder at a time keeps the file to exactly what you mean to send.</p>"
   },
   "tips": {
@@ -45,8 +45,9 @@
       "It is a copy made on this phone, and each entry carries the reminder’s note too. Later changes in EvenUS don’t reach your calendar, so export again after an edit.",
       "Birthdays, anniversaries and documents go in as all-day entries. A to-do goes in once it has a time.",
       "A repeating entry with a time can show an hour out after the clocks change. The EvenUS notification stays on time.",
-      "All-day entries are marked as free time, so a birthday never blocks your day in a work calendar.",
-      "If you see “Nothing to add yet”, the only reminders are to-dos without a time. Give one a time and try again."
+      "All-day entries are marked as free time, so a birthday does not block your workday in a shared calendar.",
+      "“Nothing to add yet” means the only reminders are to-dos without a time. Add a time to one and try again.",
+      "Exporting for a work calendar? Send documents only, such as a passport’s expiry, by opening each one and choosing “Add to calendar”, so other reminders stay out."
     ]
   },
   "extra": [
@@ -62,7 +63,7 @@
     },
     {
       "q": "Does EvenUS read my calendar when I export?",
-      "a": "No. Exporting only writes a file from your EvenUS reminders. Reading a calendar is a separate feature, Calendar busy time, which is off until you switch it on and only ever counts busy hours, never events."
+      "a": "No. Exporting only writes a file from your EvenUS reminders. Reading a calendar is a separate feature, Calendar busy time, which is switched off until you turn it on and counts busy hours only, never events."
     },
     {
       "q": "Will my partner's reminders end up in my calendar?",
@@ -73,8 +74,8 @@
       "a": "Timed repeating entries are written with a fixed clock time, so after the clocks change some calendar apps show them an hour out. All-day entries never move, and the EvenUS notification itself always arrives at the right time."
     },
     {
-      "q": "Does calendar export need EvenUS Pro?",
-      "a": "No. Add to calendar keeps working after the 7-day free week, with or without a subscription, along with the reminders themselves."
+      "q": "Is calendar export a paid feature?",
+      "a": "No. It is available after the 7-day free week whether you subscribe or not, as are the reminders themselves, so exporting to your phone calendar never depends on a paid plan."
     }
   ],
   "relatedPosts": [

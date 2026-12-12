@@ -3,7 +3,7 @@
   "h1": "Date night: a little set aside for time together, and a list of ideas",
   "seoTitle": "Date Night Budget and Ideas List for Couples",
   "description": "Give time out together a line in your budget and a shared list of ideas. Plan one, both get a reminder, and nothing is counted. How it works in EvenUS.",
-  "updated": "2026-10-15",
+  "updated": "2026-12-12",
   "answer": "Date night in EvenUS is a small budget line and a shared list of things a couple would like to do together. Either partner adds ideas with a rough cost, taps Plan one to pick a day and, if you like, a time, so you both get a reminder, and taps We did this afterwards. Adding what it cost is optional, and the app never counts dates.",
   "what": {
     "h2": "What does Date night do?",
@@ -11,7 +11,7 @@
   },
   "who": {
     "h2": "Who is Date night for?",
-    "html": "<p>Couples who want time together to have a place in the budget and on the calendar: new parents planning a first evening out with a babysitter, couples on a tight month who want a cheap night in to feel deliberate, and couples where one of you has quietly become the person who always books things.</p>"
+    "html": "<p>Pairs who want an evening together to earn a line in the budget and a slot on the calendar: new parents arranging a first night out with a sitter, a tight month where a cheap night in should still feel planned, or a home where one of you quietly became the person who always books things.</p>"
   },
   "steps": {
     "h2": "How do you plan a date night in EvenUS?",
@@ -19,7 +19,7 @@
     "items": [
       {
         "name": "Open Date night",
-        "text": "Open the Money tab and tap Date night under Plan."
+        "text": "Under Plan on the Money tab, choose Date night."
       },
       {
         "name": "Set aside an amount",
@@ -35,13 +35,13 @@
       },
       {
         "name": "Mark it done",
-        "text": "Afterwards, tap “We did this” and pick the day, today or an earlier one. Then tap “Add the cost” to open a shared expense with the rough cost filled in, or “Not now”."
+        "text": "Afterwards, tap “We did this” and pick the day, today or an earlier one. After that, “Add the cost” opens a shared expense with the rough cost filled in; “Not now” skips it."
       }
     ]
   },
   "partner": {
-    "h2": "What does your partner see?",
-    "html": "<p><strong>Your partner sees the same list and the same budget.</strong> Ideas either of you added sit together, with no name on who suggested what and no tally of ideas per person. Removing an idea takes it off the list for both of you, and the app asks first.</p><p>A planned date becomes an ordinary <a href=\"/features/household-reminders/\">reminder</a> for both of you, titled with the idea. It never says who set it, and changing the plan moves that one reminder rather than adding a second. If you add the cost, it becomes a shared expense like any other.</p>"
+    "h2": "Who sees a date night once it is planned?",
+    "html": "<p><strong>Both phones share one ideas list and one budget.</strong> Ideas from either partner sit side by side with no name beside them and no count of who suggested more. Deleting an idea clears it from both phones, after the app asks you to confirm.</p><p>A planned date becomes an ordinary <a href=\"/features/household-reminders/\">reminder</a> for both of you, titled with the idea. The reminder is anonymous, and rescheduling the plan moves it instead of creating another. If you add the cost, it becomes a shared expense like any other.</p>"
   },
   "tips": {
     "h2": "Tips for a list you will actually use",
@@ -65,7 +65,7 @@
     },
     {
       "q": "Do I have to add what a date cost?",
-      "a": "No. After We did this, the app offers to add the cost and you can tap Not now. If you do add it, it becomes a shared expense in the Date night category and counts toward that month’s budget line."
+      "a": "No. After We did this, the app offers to add the cost and you can tap Not now. Add it, and the amount is saved as a shared expense in the Date night category, drawing on that month’s budget line."
     },
     {
       "q": "Can we change or cancel a planned date?",
@@ -73,7 +73,7 @@
     },
     {
       "q": "Is Date night free to use after the trial?",
-      "a": "Yes. Date night keeps working after the 7-day free week, with or without EvenUS Pro, including the budget line, the ideas list and planning."
+      "a": "Yes. The budget line, the ideas list and the planning all stay free once the first week is over, and a subscription is never needed to put an evening on the calendar together."
     }
   ],
   "relatedPosts": [

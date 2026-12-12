@@ -3,15 +3,15 @@
   "h1": "Import from Splitwise: bring your shared history across",
   "seoTitle": "Import Splitwise Into EvenUS: Move Your History",
   "description": "Moving from Splitwise? Import your group export into EvenUS: who paid, how each cost was split and the payments between you, read on your phone.",
-  "updated": "2026-10-15",
+  "updated": "2026-12-12",
   "answer": "Import from Splitwise brings a couple’s Splitwise group into EvenUS. You export the group as a spreadsheet on the Splitwise website, choose the CSV in EvenUS, say which name is you, and check the list. Each cost arrives with who paid and how it was split, and Splitwise payments come in as settle-ups between you. The file is read on your phone and never uploaded.",
   "what": {
     "h2": "What does Import from Splitwise do?",
-    "html": "<p><strong>It reads a Splitwise group export and turns each row into an EvenUS expense or settle-up, keeping who paid and how it was split.</strong> Bringing your existing record across keeps the money side continuous from day one.</p><p>EvenUS reads the CSV on your phone. Each cost becomes a <a href=\"/features/shared-expenses/\">shared expense</a> with the same payer and the same shares: half each, split your own way, or all one person’s. Rows Splitwise marks as a Payment become settle-ups between you, so the history of evening up comes across too, and the <a href=\"/features/settle-up/\">Even up</a> card starts from where you actually are.</p><p>You see the whole list before anything is saved, and you can uncheck any row you would rather leave behind.</p>"
+    "html": "<p><strong>It takes a Splitwise group export and recreates each row in EvenUS as an expense or a settle-up, with the payer and the shares intact.</strong> Your running history carries on from where it stopped, rather than restarting from zero.</p><p>The CSV is opened on your phone. A cost becomes a <a href=\"/features/shared-expenses/\">shared expense</a> with the same payer and the same shares, whether half each, a custom split or one person’s alone. Rows Splitwise labels Payment turn into settle-ups between the two of you, so the story of who squared what comes across as well, and the <a href=\"/features/settle-up/\">Even up</a> card starts out at the right figure.</p><p>The full list appears before anything is stored, and you can untick any row you want to leave behind.</p>"
   },
   "who": {
     "h2": "Who is Import from Splitwise for?",
-    "html": "<p>For couples moving over from Splitwise who want their shared spending in one place, alongside the chores and planning that EvenUS also measures. It is built for a group with just the two of you in it.</p><p>Your partner needs to have joined your EvenUS household first, because every imported row has to belong to one of two real people. Until then, the screen says “Once your partner has joined, you can bring your Splitwise history in.”</p>"
+    "html": "<p>For couples switching away from Splitwise who would like their shared spending next to the chores and planning EvenUS also tracks. It suits a group made of the two of you and nobody else.</p><p>Your partner must already be in your EvenUS household, because every imported row belongs to one of two real people. Until then the screen reads “Once your partner has joined, you can bring your Splitwise history in.”</p>"
   },
   "steps": {
     "h2": "How do you import from Splitwise?",
@@ -23,7 +23,7 @@
       },
       {
         "name": "Open the import screen",
-        "text": "In EvenUS, open Money, scroll to Track and tap “Import from Splitwise”, then “Choose the Splitwise file”."
+        "text": "In EvenUS, open Money, go down to Track and tap “Import from Splitwise”, then “Choose the Splitwise file”."
       },
       {
         "name": "Say which name is you",
@@ -36,26 +36,30 @@
     ]
   },
   "partner": {
-    "h2": "What does your partner see?",
-    "html": "<p><strong>Your partner sees the imported expenses and settle-ups, like any others, with one line in the <a href=\"/features/activity-log/\">activity feed</a> for the import, not a notice for each.</strong> Each imported expense shows “Added from: Splitwise”.</p><p>They never see the file itself. EvenUS reads it on your phone, saves only the rows you leave checked, and keeps nothing else.</p>"
+    "h2": "Who sees the imported history?",
+    "html": "<p><strong>Your partner finds the imported expenses and settle-ups in the shared records, and gets one summary line in the <a href=\"/features/activity-log/\">activity feed</a> instead of a ping for every row.</strong> Each expense is tagged “Added from: Splitwise”.</p><p>The spreadsheet never leaves your phone. Rows you tick are saved, and nothing else is kept.</p>"
   },
   "tips": {
     "h2": "Tips for a smooth move from Splitwise",
     "items": [
-      "A cost paid by both of you at once is left out rather than guessed, and the screen says how many. Add it by hand if it matters.",
-      "The file is read on this phone and never uploaded. An entry too small to record in your household’s currency is skipped and counted.",
-      "Agree who runs the import before either of you starts, so the history is not brought in twice.",
-      "One import adds up to 300 entries. For a longer history, import again for the rest."
+      "A cost that both of you paid at the same time is skipped instead of guessed at, and the screen counts them. Add it by hand if it matters.",
+      "Anything too small to record in your household’s currency is skipped and counted, and the whole file stays on this phone.",
+      "Decide beforehand which of you runs the import, so the history does not arrive twice.",
+      "A single import adds up to 300 entries. With a longer history, run it again for the remainder."
     ]
   },
   "country": {
     "h2": "Does it work with other currencies or bigger groups?",
-    "html": "<p><strong>It imports rows in your household’s currency, from a group with just the two of you.</strong> Rows in any other currency are left out, and the screen says how many, for example “2 entries are not in GBP and are left out.” Nothing is converted.</p><p>A group with a third person in it can’t be imported, because EvenUS is for the two of you. Export a group with just you both. A former member whose amounts are zero throughout does not get in the way.</p>"
+    "html": "<p><strong>Only rows in your household’s currency come in, and only from a two-person group.</strong> Rows in any other currency are left out, and the screen says how many, for example “2 entries are not in GBP and are left out.” Nothing is converted.</p><p>A group with a third person in it can’t be imported, because EvenUS is for the two of you. Export a group with just you both. A former member whose amounts are zero throughout does not get in the way.</p>"
   },
   "extra": [
     {
       "h2": "How far back does the history come?",
-      "html": "<p>That depends on who imports it. If you joined your partner’s household with an invite, entries dated before the week you joined are marked and left out, and the screen says how many: they stay in Splitwise, just not in your shared records here. The partner who set up the household can bring earlier history, so in most couples that partner is the one to run the import.</p><p>Once imported, the costs count towards the money half of the <a href=\"/features/fairness-score/\">household balance</a> (the fairness score) like anything typed in.</p>"
+      "html": "<p>It depends on who runs it. A partner who joined with an invite will see entries dated before the week they joined marked and left out, with a count on screen. Those entries stay in Splitwise, only absent from the shared records here. The partner who created the household can bring earlier history, so in most couples that person should do the import.</p><p>After it is in, the costs feed the money half of the <a href=\"/features/fairness-score/\">household balance</a> in the same way as ones you type.</p>"
+    },
+    {
+      "h2": "What a finished import looks like",
+      "html": "<p>Say Alex and Sam used Splitwise for two years. Alex exports the two-person group, chooses the file in EvenUS and picks “Alex” under “Which one is you?”. The list shows rent, groceries, a vet bill and three Payment rows. Alex unticks a duplicated utility entry and taps Import. In the Expenses list the rent now shows Sam as the payer with its original split, and the Payment rows appear as settle-ups, so the To even up card shows only what is still open since the last time you squared things.</p>"
     }
   ],
   "faqs": [
@@ -73,16 +77,16 @@
     },
     {
       "q": "Why were some Splitwise entries left out?",
-      "a": "Three kinds are left out, and the screen says how many: costs paid by both of you at once, rows in a currency other than your household’s, and, for the partner who joined, entries dated before the week they joined."
+      "a": "Three kinds: costs both of you paid at once, rows in a currency different from your household’s, and, for the partner who joined later, entries dated before the week they joined. The screen counts each kind."
     },
     {
-      "q": "Do I need EvenUS Pro to import from Splitwise?",
-      "a": "No. Importing from Splitwise is a way of adding expenses, so it keeps working after the 7-day free week, with or without a subscription."
+      "q": "Is the Splitwise import a Pro feature?",
+      "a": "No. It is a way of getting expenses in, so it stays open after the 7-day free week, subscribed or not."
     }
   ],
   "relatedPosts": [
     "tools-to-track-shared-expenses-for-unmarried-couples",
-    "how-to-split-bills",
-    "tracking-shared-expenses"
+    "splitwise-vs-tricount",
+    "splitwise-vs-honeydue"
   ]
 }

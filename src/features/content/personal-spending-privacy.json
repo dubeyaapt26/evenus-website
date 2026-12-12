@@ -1,88 +1,86 @@
 {
   "id": "personal-spending-privacy",
-  "h1": "Hide my personal spending detail: keep your own purchases to yourself",
+  "h1": "Hide my personal spending detail: a private purchase stays private, but still counts",
   "seoTitle": "Keep Personal Spending Private From Your Partner",
-  "description": "Keep what your own purchases were private while the amounts still count in your shared numbers. How hiding personal spending detail works in EvenUS.",
-  "updated": "2026-10-15",
-  "answer": "Hide my personal spending detail is a privacy setting in EvenUS that keeps what your own purchases were to yourself. With it on, anything marked as just yours shows to your partner as “A personal expense”, with the amount and who paid, but no title, notes or category. The amount still counts in your shared numbers, and shared costs stay visible to both of you.",
+  "description": "A privacy switch for your own purchases: your partner sees the amount and the payer, never the title, notes or category. What stays hidden or visible.",
+  "updated": "2026-12-12",
+  "answer": "Hide my personal spending detail is a per-person switch in EvenUS. When it is on, an expense you mark as just yours reaches your partner’s screen as “A personal expense”: amount and payer visible, title, notes and category not. The amount keeps flowing into the shared figures, so the arithmetic stays checkable, and costs you share remain open to both of you.",
   "what": {
-    "h2": "What does Hide my personal spending detail do?",
-    "html": "<p><strong>It lets a personal purchase stay personal without taking it out of the household record.</strong> With full titles in a shared app, the record can start to feel like a window into each other’s spending.</p><p>With the setting on, an expense that is all yours still appears in your partner’s list with its amount and who paid. If only part of an expense was yours, like a few things from a grocery trip, the whole expense shows this way: its title, notes and category are hidden, and the full amount still counts. What it was stays on your side, in a record only you can read. Your partner’s phone never receives that detail.</p><p>The amount stays visible on purpose. It still counts in the shared numbers you both rely on, such as the <a href=\"/features/settle-up/\">Even up</a> card and the <a href=\"/features/fairness-score/\">household balance</a> (the fairness score).</p>"
+    "h2": "What exactly gets hidden?",
+    "html": "<p><strong>The description of a purchase, never its size.</strong> A shared app that lists every title can make a couple feel watched. A birthday gift, a hobby order or a coffee run are things you may simply not want itemized.</p><p>With the switch on, a fully personal expense still appears in your partner’s list with its amount and payer. A mixed one, like a supermarket trip where a few items were yours, shows the same way as a whole: title, notes and category are concealed and the full amount counts. The detail lives in a record only you can read, and your partner’s phone never receives it.</p><p>Keeping the amount visible is deliberate. It still feeds the <a href=\"/features/settle-up/\">Even up</a> card and the <a href=\"/features/fairness-score/\">household balance</a>, and hiding it would stop either of you from verifying numbers that affect both.</p>"
   },
   "who": {
-    "h2": "Who is Hide my personal spending detail for?",
-    "html": "<p>Anyone who would like a “my treat” or a personal buy to stay personal: a surprise for your partner, a hobby, or the part of the weekly grocery run that was just for you. It is a setting for each person: you decide for your own spending, and your partner decides for theirs.</p>"
+    "h2": "Who tends to turn it on?",
+    "html": "<p>People planning a surprise, keeping a hobby budget, or wanting an occasional treat to be nobody else’s business. Each partner controls their own setting, so you choose for your spending and your partner chooses for theirs.</p>"
   },
   "steps": {
-    "h2": "How do you hide your personal spending detail?",
-    "intro": "Open Us, go to Preferences → Language, widget and privacy, and switch on Hide my personal spending detail. It then covers anything marked as just yours.",
+    "h2": "How do you switch it on and use it?",
+    "intro": "Turn it on in your privacy preferences, then mark the expenses or the portions of expenses that belong to you alone.",
     "items": [
       {
-        "name": "Open the privacy settings",
-        "text": "Open the Us tab, then Preferences → Language, widget and privacy."
+        "name": "Find your privacy settings",
+        "text": "In the Us tab, go to Preferences → Language, widget and privacy."
       },
       {
-        "name": "Switch it on",
-        "text": "Under Privacy, switch on Hide my personal spending detail. Expenses already marked as just yours are covered too, not only new ones."
+        "name": "Flip the switch",
+        "text": "Under Privacy, turn on Hide my personal spending detail. It applies to expenses you already marked as yours as well as future ones."
       },
       {
-        "name": "Mark an expense that is all yours",
-        "text": "When you add an expense that was only for you, under “How should it be shared?” set the split so it is all yours."
+        "name": "Mark a wholly personal purchase",
+        "text": "When adding an expense that was only for you, set “How should it be shared?” so the whole amount is yours."
       },
       {
-        "name": "Mark the personal part of a mixed grocery trip",
-        "text": "For a grocery trip that was partly for you, tap “More options”, check “Part of this was just for me” and enter how much."
+        "name": "Carve out your part of a mixed receipt",
+        "text": "On a trip that was partly for you, open “More options”, check “Part of this was just for me” and type how much."
       },
       {
-        "name": "Save as usual",
-        "text": "Tap “Save expense”. On your phone it looks the same as ever. On your partner’s, it reads “A personal expense”."
+        "name": "Save normally",
+        "text": "Tap “Save expense”. Your phone shows the usual details; your partner’s reads “A personal expense”."
       }
     ]
   },
   "partner": {
-    "h2": "What does your partner see when the detail is hidden?",
-    "html": "<p><strong>Your partner sees “A personal expense”, the amount and who paid, and nothing about what it was.</strong> If they open it, a short line explains that you keep the detail of personal spending to yourself and that the amount still counts, so a hidden line never looks like a mistake.</p><p>The same wording follows the expense everywhere. The <a href=\"/features/activity-log/\">Activity</a> feed says you “added a personal expense”, and your partner’s <a href=\"/features/data-export/\">data export</a> carries it only as “A personal expense”. Hidden personal spending is also left out of category budgets for both of you. Shared costs are always visible to both of you.</p>"
+    "h2": "What shows up on the other phone?",
+    "html": "<p><strong>“A personal expense”, the amount and the payer. Nothing about the item.</strong> Opening the line brings up a short explanation that you keep the details of personal spending to yourself while the amount still counts, so a hidden line does not read as a glitch.</p><p>The wording travels with the expense. In the <a href=\"/features/activity-log/\">Activity</a> feed you “added a personal expense”, and in your partner’s <a href=\"/features/data-export/\">data export</a> it appears only as “A personal expense”. For category budgets, hidden personal spending is left out for both of you. Anything shared stays fully visible.</p>"
   },
   "tips": {
-    "h2": "Tips for using personal spending privacy",
+    "h2": "Practical notes",
     "items": [
-      "On a mixed grocery trip, use “Part of this was just for me” rather than two expenses. The whole expense then reads “A personal expense” to your partner, with its full amount, and its title, notes and category are hidden.",
-      "You still see your own titles, notes and categories everywhere, including in your own export.",
-      "Switch it off later and the detail goes back into the shared record. Activity entries already written as “a personal expense” stay that way."
+      "A half-personal grocery run is best entered once with “Part of this was just for me”. Your partner then sees one line, a personal expense with the full total, and no breakdown.",
+      "You always see your own titles, notes and categories, including in your own export.",
+      "Turning the switch off later puts the detail back into the shared record; activity lines already written as “a personal expense” are not rewritten.",
+      "If your partner also switches it on, the two of you end up with a household list where shared lines carry full detail and each person’s private lines carry only an amount. That mix is normal, and it keeps the shared numbers fully checkable.",
+      "Use it for the small stuff too. A coffee on the way to work does not need to be explained to anyone, and logging it as yours keeps your own record complete without cluttering the shared view."
     ]
   },
   "extra": [
     {
-      "h2": "Why does EvenUS show the amount but not what it was?",
-      "html": "<p>Because the two answer different questions. The amount is part of the arithmetic you both rely on, and hiding it would mean your partner could no longer check figures that affect them. What you bought is about you, not the household, and a shared record does not need it. For more on what couples share and keep separate, see <a href=\"/blog/financial-transparency/\">financial transparency in a relationship</a>.</p>"
+      "h2": "Why show the number but not the name?",
+      "html": "<p>The number is shared arithmetic and the name is personal information. Your partner has a stake in the first, since it moves what is left to even up. They have no need for the second to check any calculation. Couples draw this line in different places; <a href=\"/blog/financial-transparency/\">financial transparency in a relationship</a> looks at the trade-offs.</p><p>A practical test is to ask whether your partner would need the information to trust a total. The amount passes that test. The name of a gift or a haircut does not.</p>"
     }
   ],
   "faqs": [
     {
-      "q": "Can my partner see what I bought for myself in EvenUS?",
-      "a": "Not if you switch on Hide my personal spending detail. Anything marked as just yours then shows to your partner as “A personal expense” with its amount and who paid. The title, notes and category are kept where only you can read them."
+      "q": "Could my partner learn what I bought through the app?",
+      "a": "Not with the switch on and the expense marked as yours. They get “A personal expense” plus amount and payer. The title, notes and category stay with you."
     },
     {
-      "q": "Does hiding personal spending change the shared numbers?",
-      "a": "No. The amount still counts exactly as before, which is why your partner still sees it. Only the description is hidden. The Even up figure, the split and the household balance work the same whether the setting is on or off."
+      "q": "Do hidden purchases distort our shared numbers?",
+      "a": "They do not. The amount counts exactly as it would otherwise, so the Even up figure, the split and the balance behave the same with the setting on or off."
     },
     {
-      "q": "Can I hide a shared expense from my partner?",
-      "a": "No. Shared costs are always visible to both of you, with what they were for. The setting covers only expenses that are all yours, or ones where part was marked as just for you."
+      "q": "Is there a way to hide something we both pay for?",
+      "a": "No. A shared cost is visible to both people along with what it was for. The switch is limited to expenses that are all yours, or the portion marked as just for you."
     },
     {
-      "q": "Can my partner see my income?",
-      "a": "Not as an amount. Your partner sees your share of what you earn together, as a percentage. There is no switch to hide it further, on purpose: the split needs both incomes after tax, and with their own income, that share lets either of you work out the other’s exactly."
-    },
-    {
-      "q": "Is hiding personal spending part of EvenUS Pro?",
-      "a": "No. Hide my personal spending detail keeps working after the 7-day free week, whether or not you subscribe, along with adding expenses and exporting your data."
+      "q": "Does my partner see my salary?",
+      "a": "Never as a figure. They see your slice of combined earnings as a percentage. No toggle hides even that, because the split uses both incomes, and with their own income, either of you can derive the other’s."
     }
   ],
   "relatedPosts": [
     "financial-transparency",
     "yours-mine-and-ours-bank-accounts",
     "how-to-manage-household-finances-without-losing-your-identity",
-    "budgeting-for-couples"
+    "financial-infidelity-in-relationships"
   ]
 }

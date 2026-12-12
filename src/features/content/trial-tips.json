@@ -3,7 +3,7 @@
   "h1": "Tips during your free week: one short evening tip about a feature you haven’t tried",
   "seoTitle": "EvenUS Free Week Tips: One Short Tip a Day",
   "description": "During your EvenUS free week, choose one short tip a day around 7 pm about a feature you have not used yet. Off unless you turn it on.",
-  "updated": "2026-10-15",
+  "updated": "2026-12-12",
   "answer": "Tips during your free week is an optional EvenUS notification: at most one short tip a day, around 7 pm, Monday to Saturday, about a feature you have not used yet. It is off unless you choose it, runs only during the 7-day free week, and stops as soon as you subscribe. Tips are chosen on your phone and are never about your partner.",
   "what": {
     "h2": "What do the free-week tips do?",
@@ -36,15 +36,15 @@
     ]
   },
   "partner": {
-    "h2": "What does your partner see when you get tips?",
+    "h2": "Does your partner know you chose tips?",
     "html": "<p><strong>Nothing.</strong> Tips are only about EvenUS features, never about your partner, and your partner has their own switch. Turning tips on for yourself does not turn them on for them, and they are not told you chose them.</p><p>Tips are chosen and scheduled on your phone, and what you open is counted only on that phone and never sent anywhere. That is how a tip skips a feature you have already used without anyone learning which features you tried.</p>"
   },
   "tips": {
     "h2": "Tips for getting the most from your free week",
     "items": [
       "Each tip skips anything you’ve already used, and no feature comes up twice, so some evenings are simply quiet.",
-      "The evening before your free week ends, one last note says so plainly. No card was taken, so nothing is charged automatically; subscribing is up to you, on the <a href=\"/features/subscription/\">Subscription</a> screen.",
-      "Subscribing during the free week ends the free days, and billing starts that day. The paywall says so next to the button: “Your free days end when you subscribe.” One subscription covers both of you.",
+      "The evening before your free week ends, one last note says so plainly. You gave no card, so no charge is possible unless you decide to subscribe, which happens on the <a href=\"/features/subscription/\">Subscription</a> screen.",
+      "If you subscribe mid-week, the remaining free days are replaced by billing from that day. The button on the paywall carries a plain warning: “Your free days end when you subscribe.” Either way, a single plan covers the two of you.",
       "On Android, the tips have their own notification channel, called Tips during your free week, so you can silence them without touching your chore reminders."
     ]
   },
@@ -74,7 +74,7 @@
   ],
   "relatedPosts": [
     "your-first-30-days-with-evenus",
-    "complete-step-by-step",
-    "how-to-add-chores"
+    "dividing-labor-without-blame-or-guilt",
+    "complete-step-by-step"
   ]
 }

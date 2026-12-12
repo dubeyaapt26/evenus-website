@@ -2,9 +2,9 @@
   "id": "mental-load-map",
   "h1": "Who keeps track of what: count the planning and remembering at home",
   "seoTitle": "Mental Load Tracker for Couples: Who Keeps Track",
-  "description": "A few private questions about who plans and remembers each area of home life, so the mental load gets counted. How it works and what your partner sees.",
-  "updated": "2026-10-15",
-  "answer": "Who keeps track of what is the EvenUS mental load map. Each partner privately answers a few questions about who holds each area of home life in their head, from meal planning to school admin. Neither of you sees the other’s answers until you have both finished. Then both phones show who holds each area, where you see it differently, and the planning hours count as time.",
+  "description": "A few private questions about who plans and remembers each area of home life, so the mental load gets counted. How they work and when results show.",
+  "updated": "2026-12-12",
+  "answer": "Who keeps track of what is the EvenUS mental load map. Each partner privately answers a few questions about who holds each area of home life in their head, from meal planning to school admin. Each person answers alone, and the results appear only after the second person finishes. Then both phones show who holds each area, where you see it differently, and the planning hours count as time.",
   "what": {
     "h2": "What does Who keeps track of what do?",
     "html": "<p><strong>It counts the planning and remembering in your home, the part of the work that never shows up on a chore list.</strong> Booking the dentist takes four minutes. Being the person who remembers the dentist exists, notices it has been a year and knows which day works, runs quietly all year.</p><p>So instead of logging moments, EvenUS asks who holds each recurring area: meal planning, groceries, money admin, gifts and occasions, school admin and about ten more. Each card says what the area covers, so nobody is guessing.</p><p>Each area carries an estimated number of hours a week. Once you have both answered, those hours are added to the time figure in the <a href=\"/features/fairness-score/\">household balance</a>, alongside the housework you log in <a href=\"/features/chores-effort/\">Chores</a>.</p>"
@@ -40,13 +40,13 @@
     ]
   },
   "partner": {
-    "h2": "What does your partner see?",
-    "html": "<p><strong>Nothing, until you have both finished.</strong> Neither of you can see the other’s answers before then, so there is no editing yours after seeing theirs. Once you have both finished, your answers stay as they were and you both see the same card.</p><p>Where your answers differ, the card marks that area <em>seen differently</em>. Neither answer is treated as the right one: for the hours, EvenUS averages your two views. The comparison, area by area, is in <a href=\"/features/seen-differently/\">Seen differently</a>.</p><p>If the household changes, every answer is cleared and the questions start again, so nothing said about one person is ever read as being about someone new.</p>"
+    "h2": "When does your partner see your map?",
+    "html": "<p><strong>Nothing, until the second person finishes.</strong> Until that moment each map stays hidden from the other phone, which means nobody can tweak a reply after peeking at the other one. When both maps are in, your answers are locked as given and the same card opens on both phones.</p><p>Where your answers differ, the card marks that area <em>seen differently</em>. Neither answer is treated as the right one: for the hours, EvenUS averages your two views. The comparison, area by area, is in <a href=\"/features/seen-differently/\">Seen differently</a>.</p><p>If the household changes, every answer is cleared and the questions start again, so nothing said about one person is ever read as being about someone new.</p>"
   },
   "tips": {
     "h2": "Tips for answering well",
     "items": [
-      "Set aside about three minutes each. You do not need to do it at the same time.",
+      "Set aside about three minutes each. Different evenings are fine.",
       "Answer as it actually feels this year, not as you would like it to be.",
       "Use “We pay someone” for a cleaner who also restocks the cupboards. It still keeps a little time for whoever books them.",
       "If a few areas are marked seen differently, talk about one at a time. <a href=\"/blog/how-to-explain-the-mental-load-to-a-partner/\">One real example from your week</a> helps more than a general discussion."
@@ -60,8 +60,8 @@
   ],
   "faqs": [
     {
-      "q": "Can my partner see my answers before they finish theirs?",
-      "a": "No. Neither of you sees the other’s answers until you have both finished. After that you both see the same card, showing who holds each area and where your answers differ, and nobody can change their answers after seeing the other’s."
+      "q": "Could my partner peek at my replies mid-way?",
+      "a": "No. Each person answers alone, and the results appear only after the second person finishes. Afterward the shared card lays out who holds each area and where your replies differ, and the replies themselves stay fixed."
     },
     {
       "q": "Does EvenUS score emotional labor?",

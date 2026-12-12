@@ -3,15 +3,15 @@
   "h1": "Tell EvenUS: type or say one line, and it becomes a draft to check",
   "seoTitle": "Quick Add Expenses and Chores: Tell EvenUS",
   "description": "Type or dictate one line like groceries 30 or dishes 20 min, and EvenUS drafts the expense, chore or reminder for you to check before saving.",
-  "updated": "2026-11-03",
+  "updated": "2026-12-12",
   "answer": "Tell EvenUS is the quick-add field in EvenUS. You type or dictate one ordinary line, such as “groceries 30”, “dishes 20 min” or “remind me to book the dentist Friday”, and it drafts an expense, a chore or a reminder. A sheet shows what it understood and which parts it filled in for you. Nothing is saved until you check it and tap Save.",
   "what": {
     "h2": "What does Tell EvenUS do?",
-    "html": "<p><strong>It turns one line of everyday words into a draft entry, so recording something takes a few seconds instead of a form.</strong></p><p>Tell EvenUS reads the line on your phone and works out what kind of thing it is: a <a href=\"/features/shared-expenses/\">shared expense</a> with an amount, a chore with minutes, a reminder with a day, items for the <a href=\"/features/shopping-list/\">shopping list</a>, or a document with an expiry date. It then shows you the draft. If it had to fill something in, like the day or who paid, the sheet says so in a line such as “Check who paid: it was filled in for you.”</p><p>You can type the line or say it with the mic button inside the box, and the camera button beside it is always there for a receipt. From any tab, the round + button in the middle of the tab bar opens the same thing (see <a href=\"/features/add-button/\">the Add button</a>).</p><p>It is a set of fixed rules, not an AI model. The same words always give the same draft, it works with no connection, and nothing you type leaves the phone until you save the entry itself.</p>"
+    "html": "<p><strong>It reads a sentence the way a friend would and hands back a ready-to-check entry.</strong> You write what happened, not a form’s worth of fields.</p><p>On your phone, Tell EvenUS decides what the sentence is about: a <a href=\"/features/shared-expenses/\">shared expense</a> when it finds an amount, a chore when it finds minutes, a reminder when it finds a day, items for the <a href=\"/features/shopping-list/\">shopping list</a>, or a document that expires. Anything it had to supply on its own, such as the day or who paid, is called out on the draft with a line like “Check who paid: it was filled in for you.”</p><p>The box sits on This week, under the headline. The mic inside it lets you speak, and the receipt button beside it is always on hand. On the other tabs, the center + of the bottom bar leads to the same box (see <a href=\"/features/add-button/\">the Add button</a>).</p><p>Under the hood it is a fixed set of rules, with no AI model involved. Identical words give an identical draft each time, no signal is needed, and your sentence stays on the phone while only the saved entry is stored.</p>"
   },
   "who": {
     "h2": "Who is Tell EvenUS for?",
-    "html": "<p>Anyone who would rather say it than fill it in: the partner at the till, the one who has just finished the bathroom, or the one who remembers the dentist at 11pm. It also suits people who find typing slow, and anyone who prefers Hindi or Hinglish for everyday notes.</p>"
+    "html": "<p>For people whose entries start as a thought rather than a plan: the partner who has just paid, the one who finished the bathroom ten minutes ago, the one who suddenly remembers the dentist late in the evening. It also helps anyone who dislikes typing into boxes, and anyone who thinks about money in Hindi or Hinglish.</p>"
   },
   "steps": {
     "h2": "How do you use Tell EvenUS?",
@@ -36,17 +36,17 @@
     ]
   },
   "partner": {
-    "h2": "What does your partner see?",
-    "html": "<p><strong>Your partner sees the entry you save, exactly as if you had used the full form.</strong> They hear about it the way they chose through <a href=\"/features/partner-activity/\">partner activity</a>, or not at all.</p><p>They never see the words you typed or said, and a draft you close without saving simply disappears.</p><p>A reminder you set for your partner alone, such as “remind Sam to call the plumber”, goes only to them and does not say who set it.</p>"
+    "h2": "What does the other person get to see?",
+    "html": "<p><strong>The saved entry, identical to one made by hand.</strong> If you type “Sam paid rent 2100 yesterday” and save it, your partner finds a rent expense, and learns of it the way they set up in <a href=\"/features/partner-activity/\">partner activity</a>.</p><p>The sentence itself is never shown, and a draft you back out of leaves nothing behind. Reminders can be aimed at one person: one meant only for your partner goes to them without any name saying who set it.</p>"
   },
   "tips": {
     "h2": "Tips for getting the draft right first time",
     "items": [
-      "Use your partner’s name to say they paid or did it, like “Sam paid rent 2100 yesterday”. A chore that belongs to your partner is logged by them, so the sheet offers to log it as yours or leave it for them.",
+      "Put your partner’s name in the sentence to say they paid or did it, like “Sam paid rent 2100 yesterday”. A chore that belongs to your partner is logged by them, so the sheet offers to log it as yours or leave it for them.",
       "“Add milk and eggs to the list” puts both on the shopping list, and “passport expires March 12, 2028” sets reminders ahead of the date. Leave the document number out.",
-      "Add a time to a chore, like “did the dishes 20 min yesterday 7pm”, and the minutes end at the time you said.",
-      "The receipt button in the box is always there, even when you have typed something. Your words become the description, and the amount and date come from the <a href=\"/features/receipt-scan/\">receipt</a>.",
-      "The first time you tap the mic, your phone asks before EvenUS can use the microphone and speech recognition. If you decline, or speech is not available, type the line instead."
+      "A clock time anchors a chore: “did the dishes 20 min yesterday 7pm” ends the 20 minutes at 7pm.",
+      "The receipt button in the box is always there, even after you have typed. Your words become the description, and the amount and date come from the <a href=\"/features/receipt-scan/\">receipt</a>.",
+      "The mic asks for microphone and speech permission the first time. If you say no, or speech is not available, typing the same line works just as well."
     ]
   },
   "country": {
@@ -55,35 +55,35 @@
   },
   "extra": [
     {
-      "h2": "Why does it ask you to check every draft?",
-      "html": "<p>A wrongly read amount or category would quietly move both partners’ numbers for weeks, including the money half of the <a href=\"/features/fairness-score/\">household balance</a> (the fairness score). So the sheet always comes first, and lists the fields it guessed rather than read, such as the day or the payer.</p>"
+      "h2": "Why is a human check built into every draft?",
+      "html": "<p>A misread figure would not announce itself. It would sit in both phones for weeks and bend the money half of the <a href=\"/features/fairness-score/\">household balance</a> (the fairness score) without anyone noticing. That is why the review sheet comes first, listing the fields that were guessed instead of read, such as the date or the payer.</p>"
     }
   ],
   "faqs": [
     {
       "q": "Is Tell EvenUS an AI chatbot?",
-      "a": "No. Tell EvenUS is a set of rules that runs on your phone, with no AI model behind it. The same words always give the same draft, it works offline, and you check every draft before anything is saved."
+      "a": "No. It is a set of rules that runs on your phone, with no AI model behind it. The same words always give the same draft, it works offline, and you check every draft before anything is saved."
     },
     {
       "q": "Can my partner see what I typed into Tell EvenUS?",
-      "a": "No. Your partner sees only the expense, chore or reminder you save, the same as one made with the form. The words you typed or said, and any draft you canceled, stay with you."
+      "a": "No. They see the expense, chore or reminder you save, as with any entry made on the form. Your own words, and any draft you canceled, are not shared."
     },
     {
-      "q": "Can I use Siri or my voice with Tell EvenUS?",
-      "a": "Yes. Tap the mic inside the Tell EvenUS box and say the line. Your keyboard’s own mic works too. On iPhone you can also say “Hey Siri, tell EvenUS”, and on Android long-press the EvenUS icon. Either way, the draft opens for you to check."
+      "q": "Can I speak to it instead of typing?",
+      "a": "Yes. Tap the mic inside the box and say the line, or use your keyboard’s own mic. On iPhone “Hey Siri, tell EvenUS” starts the same flow, and on Android a long press on the EvenUS icon offers Tell EvenUS. The draft opens for you to check either way."
     },
     {
-      "q": "Does Tell EvenUS keep working after the free week?",
-      "a": "Yes. Tell EvenUS is not part of EvenUS Pro, so you can keep adding expenses, chores and reminders with it after the 7-day free week, whether or not you subscribe."
+      "q": "Does it need EvenUS Pro?",
+      "a": "No. Tell EvenUS is part of the plain app, so adding entries this way carries on after the free week, subscribed or not."
     },
     {
-      "q": "How do I get to Tell EvenUS from other tabs?",
-      "a": "Tap the round + button in the middle of the tab bar, which is there on every tab. Choose Type it to open the Tell EvenUS box, or Speak to start listening straight away. You check the draft before anything is saved."
+      "q": "How do I reach it from a tab other than This week?",
+      "a": "Use the round + in the middle of the tab bar. Type it opens the box and Speak starts listening at once. The draft still waits for your check."
     }
   ],
   "relatedPosts": [
-    "how-to-add-chores",
-    "tracking-shared-expenses",
-    "how-to-offload-your-mental-to-do-list-for-the-week"
+    "how-to-offload-your-mental-to-do-list-for-the-week",
+    "cognitive-labor-vs-physical-chores",
+    "tracking-shared-expenses"
   ]
 }

@@ -3,15 +3,15 @@
   "h1": "Home-screen widget: today’s chores for you, without opening the app",
   "seoTitle": "Chore Widget for Your Home Screen: EvenUS Widget",
   "description": "See the chores that come round for you today, plus one calm money line, right on your iPhone or Android home screen. How to add it and what it shows.",
-  "updated": "2026-11-03",
+  "updated": "2026-12-12",
   "answer": "The EvenUS home-screen widget shows the next three of your own chores that come round today, and one line about what is left to even up, with the amount hidden unless you switch it on. It works on iPhone in small and medium sizes and on Android. The medium iPhone size adds a Tell EvenUS button, and wider Android widgets have Speak, Scan and Add buttons.",
   "what": {
     "h2": "What does the EvenUS widget do?",
-    "html": "<p><strong>It puts today’s chores for you on your home screen, so you can see what comes round without opening EvenUS.</strong> A glance takes some of the remembering off your mind.</p><p>The widget lists up to three of your own chores for today, from the ones you set up in <a href=\"/features/chores-effort/\">Chores</a>, with a “+2 more” style line if there are others. Underneath is a single money line taken from the <a href=\"/features/settle-up/\">To even up</a> card. Unless you choose otherwise, it says “Amounts are hidden on this widget”. With amounts on, it reads like “To even up: $42 from Sam to Alex”, or “Nothing to even up right now”.</p><p>On the medium iPhone size there is also a “Tell EvenUS” button. It opens <a href=\"/features/quick-add/\">Tell EvenUS</a>, where you type a line like “groceries 30” and check the draft before anything is saved.</p><p>On Android, the row along the bottom of the widget has three buttons: <strong>Speak</strong>, <strong>Scan</strong> and <strong>Add</strong>. Speak talks to EvenUS, Scan reads a receipt, and Add lets you type something. Each one opens the app, and you check it before it is saved. On iPhone, the Lock Screen and Control Center have their own buttons: see <a href=\"/features/lock-screen/\">Lock Screen and Control Center</a>.</p>"
+    "html": "<p><strong>It turns your home screen into a short to-do list that only you can act on.</strong> Instead of opening EvenUS to find out what is due, you read it while unlocking your phone.</p><p>The widget lists up to three of your own chores for today, from the ones you set up in <a href=\"/features/chores-effort/\">Chores</a>, with a “+2 more” style line if there are others. Underneath is a single money line drawn from the same figure as the <a href=\"/features/settle-up/\">To even up</a> card. Unless you choose otherwise, it says “Amounts are hidden on this widget”. With amounts on, it reads like “To even up: $42 from Sam to Alex”, or “Nothing to even up right now”.</p><p>On the medium iPhone size there is also a “Tell EvenUS” button. It opens <a href=\"/features/quick-add/\">Tell EvenUS</a>, where a typed line like “groceries 30” becomes a draft for your review.</p><p>On Android, the row along the bottom of the widget has three buttons: <strong>Speak</strong>, <strong>Scan</strong> and <strong>Add</strong>. Speak talks to EvenUS, Scan reads a receipt, and Add lets you type something. Each one opens the app, and you check it before it is saved. For buttons that work from a locked iPhone, see <a href=\"/features/lock-screen/\">Lock Screen and Control Center</a>.</p>"
   },
   "who": {
     "h2": "Who is the widget for?",
-    "html": "<p>Anyone who would rather glance than open an app: the partner who wants to know what is theirs today while the kettle boils, or the one who keeps meaning to log the groceries. Each of you adds your own, on your own phone.</p>"
+    "html": "<p>Anyone who would rather glance than open an app: the partner who wants to know what is theirs today while the kettle boils, or the one who keeps meaning to log the groceries. Each partner adds a widget on their own phone, and the two never mix.</p>"
   },
   "steps": {
     "h2": "How do you add the EvenUS widget?",
@@ -35,16 +35,16 @@
       },
       {
         "name": "Choose whether amounts show",
-        "text": "To show the amount, open Us, then Preferences → “Language, widget and privacy”, and switch on “Show amounts on widget”. Leave it off to keep the figure hidden."
+        "text": "To show the amount, open Us, then Preferences, and switch on “Show amounts on widget”. Leave it off to keep the figure hidden."
       }
     ]
   },
   "partner": {
-    "h2": "What does your partner see?",
+    "h2": "Does the widget show anything to your partner?",
     "html": "<p><strong>Nothing from your widget: it lives on your phone only.</strong> If your partner adds one, theirs shows their own chores for today, not yours, and “Show amounts on widget” is set on each phone separately. Switching it on for yourself never changes what their home screen shows.</p><p>The widget is built for a screen other people can see. There is never a score on it, never a list of expenses, and with amounts off the money line reads the same words whatever the balance, so nobody glancing at your phone can tell which way things stand. Your personal spending stays covered by <a href=\"/features/personal-spending-privacy/\">Hide my personal spending detail</a> as it does in the app.</p>"
   },
   "tips": {
-    "h2": "Tips for getting the most from the widget",
+    "h2": "Tips for living with the widget",
     "items": [
       "Amounts stay hidden until you switch them on, and the hidden line reads the same whatever the balance. Leave it off if your phone often sits face up on a shared table.",
       "With amounts on, a locked iPhone still hides the figure. It only shows once the phone is unlocked.",
@@ -56,6 +56,10 @@
     {
       "h2": "Why is there no score or expense list on the widget?",
       "html": "<p>A home screen is a public place. Friends, children and colleagues see it when your phone lights up, and a figure about how a household shares its work is not something either of you agreed to show them. So the widget keeps to what is yours to do today and a neutral line about money. The <a href=\"/features/fairness-score/\">household balance</a> (the fairness score) stays inside the app. And because it lists only your own chores, it is a reminder to you, never a view of your partner.</p>"
+    },
+    {
+      "h2": "Which size should you choose?",
+      "html": "<p>The small iPhone widget is one big tap target: it lists your chores and a tap anywhere opens Chores. The medium size has room for the chores, the money line and a Tell EvenUS button, so it suits someone who adds things throughout the day. On a day when you have reminders, the medium size shows two chores and up to two of your reminders with their times, and a tap on a reminder opens Reminders. It never says who set a reminder. Android widgets add the Speak, Scan and Add row.</p>"
     }
   ],
   "faqs": [
@@ -72,13 +76,13 @@
       "a": "The small iPhone size can only have one tap target, so tapping anywhere on it opens Chores. Choose the medium size if you want the Tell EvenUS button next to your chores."
     },
     {
-      "q": "Do I need EvenUS Pro to use the widget?",
-      "a": "No. The widget keeps working after the 7-day free week, with or without a subscription. It shows your chores and the even-up line, neither of which is part of EvenUS Pro."
+      "q": "Is the widget a paid feature?",
+      "a": "No. It comes with the plain app, so it stays after the 7-day free week whether you subscribe or not. Neither the chore list nor the even-up line is gated behind EvenUS Pro."
     }
   ],
   "relatedPosts": [
+    "the-difference-between-helping-out-and-taking-ownership",
     "how-to-add-chores",
-    "gentle-reminders",
-    "the-difference-between-helping-out-and-taking-ownership"
+    "cognitive-labor-vs-physical-chores"
   ]
 }

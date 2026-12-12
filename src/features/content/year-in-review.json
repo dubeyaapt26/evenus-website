@@ -3,11 +3,11 @@
   "h1": "Your year: the year at home, both of you side by side",
   "seoTitle": "Year in Review for Couples: Your Year in EvenUS",
   "description": "Look back over the year together: housework, care, planning, money shared, ideas tried and notes, with nobody ranked. Plus an optional image to share.",
-  "updated": "2026-10-15",
+  "updated": "2026-12-12",
   "answer": "Your year is the year in review in EvenUS. It shows how a couple shared the home over the year so far: hours of housework, care for the children, planning and remembering, money shared, ideas tried and notes written. Both partners appear side by side in their own colors, with the total together underneath. Nothing is ranked, and an optional image shares totals only.",
   "what": {
     "h2": "What does Your year show?",
-    "html": "<p><strong>It gathers every week you have both logged this year into one calm look back, with neither of you set against the other.</strong> Over a year, the useful question changes: not who did what on Tuesday, but what the shape of your household was, and whether it moved.</p><p>The screen opens with how many weeks you tracked together, then a card for each part of home life: Housework, Looking after the children (if you have children in the household), Planning and remembering, Money shared, How the balance moved, Ideas you tried and Notes between you. Each person card shows both of you in household order, never sorted by who has the larger figure, with the total together beneath.</p><p>It closes with one line about the two of you, not a verdict. If the <a href=\"/features/fairness-score/\">household balance</a> (the fairness score) came closer over the year, it says so. If some weeks were heavier, it says that too, gently.</p>"
+    "html": "<p><strong>It folds the weeks you both logged this year into a single, unhurried look back, without pitting either of you against the other.</strong> Across twelve months the question shifts from who did what on a Tuesday to what shape your household had and whether that shape moved.</p><p>The screen opens with how many weeks you tracked together, then a card for each part of home life: Housework, Looking after the children (if you have children in the household), Planning and remembering, Money shared, How the balance moved, Ideas you tried and Notes between you. Each person card shows both of you in household order, never sorted by who has the larger figure, with the total together beneath.</p><p>It closes with one line about the two of you, not a verdict. Should the <a href=\"/features/fairness-score/\">household balance</a> have narrowed over the year, the recap says that plainly. If some weeks were heavier, it says that too, gently.</p>"
   },
   "who": {
     "h2": "Who is Your year for?",
@@ -23,7 +23,7 @@
       },
       {
         "name": "Read the totals",
-        "text": "Each card shows each of you in your own color, with the total together underneath. Planning and remembering appears once you have both answered the planning questions."
+        "text": "Each card shows each of you in your own color, with the total together underneath. The planning and remembering section waits until both of you have answered the planning questions."
       },
       {
         "name": "Look at how the balance moved",
@@ -40,7 +40,7 @@
     ]
   },
   "partner": {
-    "h2": "What does your partner see?",
+    "h2": "Is the recap the same on both phones?",
     "html": "<p><strong>Your partner sees the same year, in the same order and the same colors.</strong> Neither of you gets a version that puts you first. The money card shows household spending you split, not either person’s income or personal spending.</p><p>Nothing leaves the app unless one of you chooses to share the image, which is deliberately smaller than the screen: totals together only, never one of you against the other, never the household balance, and no money unless the person sharing switches it on.</p>"
   },
   "tips": {
@@ -49,7 +49,7 @@
       "Open it together, on one phone. The cards read better side by side.",
       "Answer the <a href=\"/features/mental-load-map/\">planning questions</a> if you have not, so the planning and remembering is counted alongside the housework.",
       "If the line says the year drifted apart a little, that is common. A <a href=\"/features/sunday-talk/\">Sunday talk</a> is a good place to pick one small change.",
-      "If the screen says “Your year couldn't load.”, check your connection and tap Try again."
+      "When you see “Your year couldn't load.”, restore your connection and tap Try again."
     ]
   },
   "extra": [
@@ -69,7 +69,7 @@
     },
     {
       "q": "Is Your year part of EvenUS Pro?",
-      "a": "Yes. Your year is part of EvenUS Pro after the 7-day free week. Without a subscription the screen shows that your year is paused, while everything you recorded stays readable and exportable."
+      "a": "Yes, after the free week it needs EvenUS Pro. Without a subscription the screen shows that your year is paused, while everything you recorded stays readable and exportable."
     },
     {
       "q": "Can I see last year as well?",
@@ -77,7 +77,7 @@
     },
     {
       "q": "Why is planning and remembering not counted on my year?",
-      "a": "It is counted once you have both answered the planning questions about who keeps track of what. Until then, the card says so instead of showing a figure that would leave the planning out."
+      "a": "It is added once the two of you have completed the planning questions about who keeps track of what. Until then, the card says so instead of showing a figure that would leave the planning out."
     }
   ],
   "relatedPosts": [

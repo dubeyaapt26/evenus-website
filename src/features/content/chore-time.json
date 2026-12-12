@@ -2,12 +2,12 @@
   "id": "chore-time",
   "h1": "Add a chore you did: record the real time, or add one you forgot",
   "seoTitle": "Log Chore Time Later: Add a Chore You Did",
-  "description": "Record how long a chore really took, run a timer while you work, or add one you forgot up to 31 days back. How it works and what your partner sees.",
-  "updated": "2026-10-15",
-  "answer": "Add a chore you did is how EvenUS records the real time housework took. You pick the chore, choose the day and put in when you started and finished, up to 31 days back. You can also run a timer while you work. The entry lands in the week you did it, and only logged minutes count towards the household balance, never the estimate.",
+  "description": "Log how long a chore actually took, start a timer as you begin, or add one you forgot from up to 31 days ago. How a late entry and the timer work.",
+  "updated": "2026-12-12",
+  "answer": "Add a chore you did is how EvenUS records the real time housework took. Choose the chore, the day and your start and finish times, going back as far as 31 days. You can also run a timer while you work. It is filed under the week of the work itself, and the household balance reads logged minutes, not estimates.",
   "what": {
     "h2": "What does Add a chore you did do?",
-    "html": "<p><strong>It lets you record housework with the time it really took, including the jobs you finished and forgot to check off.</strong> You clean the oven on Saturday, mean to log it, and by Wednesday it has slipped your mind. Without a way to add it later, that work would quietly disappear from the week.</p><p>The Chores tab has “Add a chore you did” for exactly this. You choose the chore, or describe something that is not on the list, pick the day and enter a start and finish time. The entry goes into the week it was done in, even if that week has already closed, and the <a href=\"/features/fairness-score/\">household balance</a> for that week is worked out again.</p><p>For the chore you are about to start, a timer does the remembering. Long press a chore’s circle on the Chores tab, do the job, and tap Done on the banner when you finish.</p>"
+    "html": "<p><strong>It lets you record housework with the time it really took, including the jobs you finished and forgot to check off.</strong> You clean the oven on Saturday, mean to log it, and by Wednesday it has slipped your mind. Without a way to add it later, that work would quietly disappear from the week.</p><p>This is what “Add a chore you did” on the Chores tab is for. You choose the chore, or describe something that is not on the list, pick the day and enter a start and finish time. The entry goes into the week it was done in, even if that week has already closed, and the <a href=\"/features/fairness-score/\">household balance</a> for that week is worked out again.</p><p>For the chore you are about to start, a timer does the remembering. Long press a chore’s circle on the Chores tab, do the job, and tap Done on the banner when you finish.</p>"
   },
   "who": {
     "h2": "Who is Add a chore you did for?",
@@ -19,7 +19,7 @@
     "items": [
       {
         "name": "Open the form",
-        "text": "Open the Chores tab and tap “Add a chore you did”."
+        "text": "Go to the Chores tab and choose “Add a chore you did”."
       },
       {
         "name": "Choose what you did",
@@ -27,7 +27,7 @@
       },
       {
         "name": "Put in the time",
-        "text": "Tap “Next: the time”, choose the day, put in when you “Started” and “Finished”, then tap “Save”. The form shows what it comes to before you save."
+        "text": "Continue with “Next: the time”, pick the day, fill in “Started” and “Finished”, and tap “Save”. The form shows the total before you commit."
       },
       {
         "name": "Fix an entry if you need to",
@@ -36,33 +36,33 @@
     ]
   },
   "partner": {
-    "h2": "What does your partner see?",
-    "html": "<p><strong>Your partner sees the chore as done in the week you did it, with its minutes.</strong> A late entry is not marked as late. It simply appears where it belongs.</p><p>A running timer stays on your phone until you save it, so your partner never sees a job in progress. Only you can change or remove your own entries, and when you do, the change or removal shows in the <a href=\"/features/partner-activity/\">activity feed</a> on both phones. “Your entries, last 31 days” lists only your own.</p>"
+    "h2": "How does your partner find out about logged time?",
+    "html": "<p><strong>Your partner sees the chore as done in the week you did it, with its minutes.</strong> A late entry is not marked as late. It simply appears where it belongs.</p><p>A running timer stays on your phone until you save it, so your partner never sees a job in progress. Your entries are yours to change or remove, and either move appears in the <a href=\"/features/partner-activity/\">activity feed</a> for both of you. “Your entries, last 31 days” lists only your own.</p>"
   },
   "tips": {
     "h2": "Tips for recording chore time",
     "items": [
       "On the Chores tab, long press a chore’s circle to start a timer. Tap Done on the banner when you finish. Cancel asks first, then “Stop without saving” throws the time away.",
-      "<a href=\"/features/quick-add/\">Tell EvenUS</a>, Siri and the watch understand lines like “did the dishes 20 min yesterday 7pm”. The minutes end at the time you said.",
-      "Use “Something else” for one-off jobs like clearing the loft. It is added once and leaves the list on its own.",
+      "A spoken or typed line such as “did the dishes 20 min yesterday 7pm” works through <a href=\"/features/quick-add/\">Tell EvenUS</a>, Siri or the watch, with the minutes ending at 7pm.",
+      "Reach for “Something else” on one-off jobs such as clearing out the attic; it is added once and drops off by itself.",
       "One entry can be up to 16 hours. For a longer stretch, such as a whole day of moving house, add it as two entries.",
-      "Removing an entry also moves the chore’s “last done” back to the entry before it, so the list knows when it is really due again."
+      "Deleting an entry rolls the chore’s “last done” date back to the previous entry, so the due date stays honest."
     ]
   },
   "extra": [
     {
       "h2": "Why does the household balance wait for enough logged time?",
-      "html": "<p>Only the time you log counts, never the estimate, which makes the first days of a week thin on data. While there is less than an hour logged between you this week, or you have been home together for less than two days, the time part of the balance waits rather than drawing a conclusion from almost nothing. It never says whose time is missing.</p><p>Entries that overlap also count once. If Sam logs cooking from 18:00 to 18:45 and a laundry load from 18:30 to 19:00, the 15 shared minutes are counted a single time, because nobody spends one evening twice.</p>"
+      "html": "<p>Early in a week there is little to go on. Until the two of you have logged an hour in total, or have shared two days at home, the Time part of the balance holds off instead of reasoning from almost nothing, and it never says whose entries are missing.</p><p>Entries that overlap also count once. If Sam logs cooking from 18:00 to 18:45 and a laundry load from 18:30 to 19:00, the 15 shared minutes are counted a single time, because nobody spends one evening twice.</p>"
     }
   ],
   "faqs": [
     {
-      "q": "How far back can I add a chore in EvenUS?",
+      "q": "How old can an entry be?",
       "a": "Up to 31 days. Pick the day when you put in the time, and the entry lands in the week you did it, even if that week has already finished. Your own entries can be changed or removed for 31 days too."
     },
     {
       "q": "Can my partner change the time I logged?",
-      "a": "No. Only you can change or remove your own entries. When you do, the change or removal shows in the activity feed, so both of you can see that an entry moved without anyone needing to ask."
+      "a": "No. No, only the person who logged an entry can edit or delete it. Any edit shows up in the activity feed, so a moved entry is visible without anyone asking."
     },
     {
       "q": "Does a chore timer keep running if I close the app?",

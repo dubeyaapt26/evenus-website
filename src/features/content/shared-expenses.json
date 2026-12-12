@@ -1,85 +1,85 @@
 {
   "id": "shared-expenses",
-  "h1": "Shared expenses: log what either of you paid, split your way",
+  "h1": "Shared expenses: one list for everything the household buys",
   "seoTitle": "Shared Expenses App for Couples: Log and Split Costs",
-  "description": "Log what either partner paid and EvenUS splits it the way you chose: by income, half each, one person or custom. How it works and what your partner sees.",
-  "updated": "2026-10-15",
-  "answer": "Shared expenses is where a couple records money spent on the household. Either of you adds the amount and what it was for, and EvenUS splits it the way you have chosen: by income, half each, just one of you, or a custom split. Both phones see the same list, and the running total of what is still to even up updates on its own.",
+  "description": "Add what either partner paid and EvenUS divides it by income, half each, one person or custom. See what the list shows your partner and what it leaves out.",
+  "updated": "2026-12-12",
+  "answer": "Shared expenses is the list behind the Money tab. Whoever paid adds an amount and a short label, EvenUS applies your chosen split, and the entry shows up on both phones. Each line records who paid and how it was divided, and the running figure of what is left to even up moves with every save.",
   "what": {
-    "h2": "What does Shared expenses do?",
-    "html": "<p><strong>It keeps one honest record of what the household spent and who paid, so nobody has to carry the running total in their head.</strong> Mental notes about who did the big grocery run work until two of them disagree, and then the conversation is about memory rather than money.</p><p>In EvenUS, every shared cost is a line both of you can see, showing who paid, how it was split and what each share came to. The split follows the household setting in <a href=\"/features/money-mode/\">How costs split</a>, so nobody works out 58% of a grocery bill at the till, and the two shares always add up exactly to the amount.</p><p>The list feeds the <a href=\"/features/settle-up/\">Even up</a> card, one figure for who would send what to square everything not yet squared, and the money half of the <a href=\"/features/fairness-score/\">household balance</a>. Hours are never turned into currency there, and taking turns to pay reads the same as splitting every bill.</p>"
+    "h2": "What is the Shared expenses list for?",
+    "html": "<p><strong>It replaces “I think I covered the vet last month” with a line you can both open.</strong> A household spends in dozens of small moments: the pharmacy, the electric bill, a birthday cake, a plumber. Without a shared list, each person holds half the picture and quietly guesses the rest.</p><p>Every entry in EvenUS stores four things: the amount, the label, who paid and the split. The split comes from the household setting in <a href=\"/features/money-mode/\">How costs split</a>, so nobody computes 58% on a receipt, and the two shares always sum exactly to the total.</p><p>From this list EvenUS derives the <a href=\"/features/settle-up/\">Even up</a> card and the money side of the <a href=\"/features/fairness-score/\">household balance</a>. Whether Alex pays for three things in a row or Sam and Alex alternate, the resulting position is identical, because only what remains to even up counts.</p>"
   },
   "who": {
-    "h2": "Who is Shared expenses for?",
-    "html": "<p>Any couple who shares costs, from the weekly grocery run to the rent: separate accounts paying for different things, a joint account for some bills, or incomes far enough apart that half each feels wrong. Most entries are a number and Save, so it suits the partner who would never keep a spreadsheet.</p>"
+    "h2": "Which couples get the most from it?",
+    "html": "<p>Anyone sharing costs, from a lone grocery run to the rent. It works with separate accounts, with a joint account for part of the bills, or where one salary is much larger and half each would feel off. Since a typical entry is a number plus Save, it suits the person who has never opened a budgeting spreadsheet and never will.</p>"
   },
   "steps": {
-    "h2": "How do you add a shared expense in EvenUS?",
-    "intro": "Open Money, tap “Add an expense”, type the amount and what it was for, and tap “Save expense”. The day, payer and usual split are already filled in.",
+    "h2": "How do you record a shared cost in EvenUS?",
+    "intro": "Open Money, tap “Add an expense”, enter the amount and a label, and tap “Save expense”; payer, day and split arrive pre-filled.",
     "items": [
       {
-        "name": "Open the form",
-        "text": "Open the Money tab and tap “Add an expense”."
+        "name": "Start from Money",
+        "text": "Go to the Money tab and tap “Add an expense”."
       },
       {
-        "name": "Enter the amount and what it was for",
-        "text": "Type the amount and fill in “What was it for?”. The day, you as the payer and your usual split are already filled in."
+        "name": "Type the figure and the label",
+        "text": "Enter the amount and answer “What was it for?”. The date, you as the payer and your usual split are already set."
       },
       {
-        "name": "Change the payer or the split if this one is different",
-        "text": "Under “Who paid?” pick your partner if they paid. Under “How should it be shared?” choose By income, Half each, just one of you, or Custom to set the two shares by hand."
+        "name": "Adjust only what differs",
+        "text": "If your partner paid, change “Who paid?”. If this cost splits differently, open “How should it be shared?” and pick By income, Half each, just one of you, or Custom with two hand-set shares."
       },
       {
-        "name": "Add the extras if they apply",
-        "text": "Tap “More options” to mark “Part of this was just for me” and enter how much, record “This was paid back” for money returned by work, insurance or a refund, or add a note you both see. Check “This one’s for the kids” to tag a child’s cost."
+        "name": "Open More options when needed",
+        "text": "Here you can say “Part of this was just for me” and how much, mark “This was paid back” for money that came back from an employer, insurer or store, add a note, or check “This one’s for the kids”."
       },
       {
-        "name": "Save it",
-        "text": "Tap “Save expense”. It appears under Expenses on both phones, and the Even up card on Money updates."
+        "name": "Save the line",
+        "text": "Tap “Save expense”. It lands under Expenses on both phones and the Even up card refreshes."
       }
     ]
   },
   "partner": {
-    "h2": "What does your partner see, and what stays private?",
-    "html": "<p><strong>Your partner sees each shared expense, who paid and how it was split.</strong> There is deliberately no filter by person: the list is what the household spent, not a ledger of what either of you bought.</p><p>Personal spending can stay personal. With <a href=\"/features/personal-spending-privacy/\">Hide my personal spending detail</a> switched on, anything marked as just yours shows to your partner as “A personal expense” with its amount only, because the amount still moves your shared numbers.</p><p>Only the person who added an expense can change or delete it, and every change that moves a number is listed on the expense under “What changed”. There is no dispute button: a question about one line is better asked in person.</p>"
+    "h2": "What can your partner open, and what stays yours?",
+    "html": "<p><strong>Every shared line is open to both of you, with its payer and split.</strong> There is no per-person filter on purpose. The list answers “what did the household spend”, not “what did each of us buy”.</p><p>Purchases that are yours alone can stay quiet. With <a href=\"/features/personal-spending-privacy/\">Hide my personal spending detail</a> on, an item marked as only yours appears to your partner as “A personal expense”, amount included, since the figure still shifts shared totals.</p><p>Edits are limited to the author. If you add a line, only you can alter or delete it, and any change that touches a number is listed on that line under “What changed”. The app offers no dispute button, so a disagreement about one entry is a conversation rather than a ticket.</p>"
   },
   "tips": {
-    "h2": "Tips for keeping shared expenses quick",
+    "h2": "Habits that keep it painless",
     "items": [
-      "Use “Part of this was just for me” for a mixed grocery trip rather than splitting the receipt into two expenses. Only the rest is shared.",
-      "Record refunds with “This was paid back”, so a returned item or a work claim does not distort the month.",
-      "For a long grocery receipt, <a href=\"/features/receipt-scan/\">scan the receipt</a> instead of typing. The photo is read on your phone and stays there.",
-      "In a hurry, type one line into <a href=\"/features/quick-add/\">Tell EvenUS</a>, like “groceries 30”. It opens the same expense for you to check."
+      "On a mixed supermarket trip, enter the whole receipt once and set aside your own part with “Part of this was just for me”. Only the remainder gets shared, with no second entry.",
+      "Enter a store credit, warranty payout or an expense claim through “This was paid back” so the month is not inflated by money that returned.",
+      "Facing a long receipt? <a href=\"/features/receipt-scan/\">Scan it</a>; the photo is read on the phone and does not leave it.",
+      "Mid-errand, a line like “pharmacy 18” typed into <a href=\"/features/quick-add/\">Tell EvenUS</a> opens the same form for you to check.",
+      "For a tradesperson’s bill that only one of you will bear, choose just one of you as the split instead of Custom with a zero."
     ]
   },
   "extra": [
     {
-      "h2": "How does the split by income work on one expense?",
-      "html": "<p>Split by income shares each cost in proportion to each person’s income after tax. If one of you brings in 60% of the household’s income, they cover 60% of a shared cost, whoever tapped the card at the till. Half each suits incomes that are close, just one of you takes a cost out of the shared total, and Custom sets both shares by hand. None is marked as the right answer, and any single expense can differ.</p>"
+      "h2": "A worked example of the income split",
+      "html": "<p>Suppose Alex takes home 60% of what the two of you earn after tax, and Sam 40%. A 120 dollar plumber visit then divides into 72 for Alex and 48 for Sam, whoever swiped the card. If Sam paid, 72 of it is Alex’s share and shows toward what is left to even up. Half each would give 60 and 60, just one of you would put the whole 120 on one person, and Custom lets you type both shares. No option is flagged as the right one, and the choice can change from one line to the next.</p>"
     }
   ],
   "faqs": [
     {
-      "q": "Does EvenUS connect to my bank to find shared expenses?",
-      "a": "No. EvenUS never connects to a bank. You add expenses yourself, scan a receipt, type a line into Tell EvenUS, or import a statement file that is read on your phone."
+      "q": "Does the list pull transactions from my bank?",
+      "a": "No bank link exists. Lines come from you: typed in, scanned from a receipt, spoken into Tell EvenUS, or imported from a statement file that is read on the phone."
     },
     {
-      "q": "Can my partner edit an expense I added?",
-      "a": "No. Only the person who added an expense can change or delete it. Every change that moves a number is listed on the expense, so both of you can see what was edited and when."
+      "q": "My partner typed the wrong amount on a line. Can I fix it?",
+      "a": "Only the person who added the line can change it. Ask them to open it and correct the figure; the correction is recorded on the line so the history is visible."
     },
     {
-      "q": "Can I keep a personal purchase private from my partner?",
-      "a": "Yes. Switch on Hide my personal spending detail, and anything marked as just yours shows to your partner as “A personal expense” with its amount only. Shared costs are always visible to both of you."
+      "q": "How do I keep a gift for my partner off the list?",
+      "a": "Mark it as just yours and turn on Hide my personal spending detail. Your partner then sees only “A personal expense” and the amount, not the item."
     },
     {
-      "q": "Is adding expenses part of the paid subscription?",
-      "a": "Adding expenses keeps working after the 7-day free week, whether or not you subscribe, and so do reading and exporting what you have recorded. The computed views, such as the household balance, are part of EvenUS Pro."
+      "q": "Can I add costs after the free week ends?",
+      "a": "Yes. Adding expenses and reading the list carry on after the free week whether or not you subscribe; the subscription covers the computed balance views, not the everyday record of what each of you paid."
     }
   ],
   "relatedPosts": [
-    "income-proportional-bill-splitting",
-    "tracking-shared-expenses",
-    "manage-household-finances-without-a-joint-bank-account",
-    "how-to-split-bills"
+      "income-proportional-bill-splitting",
+      "tracking-shared-expenses",
+      "manage-household-finances-without-a-joint-bank-account"
   ]
 }
