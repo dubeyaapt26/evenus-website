@@ -205,6 +205,61 @@
       "source": "/blog/emotional-labor-in-marriage/",
       "destination": "/blog/emotional-labor-in-relationships/",
       "permanent": true
+    },
+    {
+      "source": "/blog/fair-expense-division-for-couples-with-unequal-earnings/",
+      "destination": "/blog/how-to-split-finances-when-incomes-differ/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/income-aware-splits-heres-exactly-how-it-calculates-fair-shares/",
+      "destination": "/blog/income-proportional-bill-splitting/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/calculating-fair-financial-splits/",
+      "destination": "/blog/income-proportional-bill-splitting/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/tips-to-eliminate-money-related-conflicts/",
+      "destination": "/blog/how-to-talk-about-money-without-fighting/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/beyond-the-chore-war/",
+      "destination": "/blog/how-to-divide-household-chores-equitably-without-starting-a-fight/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/from-arguments-to-90-percent-harmony/",
+      "destination": "/blog/the-blueprint-for-domestic-peace/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/no-more-who-did-more-fights-how-evenus-brings-real-peace-to-couples/",
+      "destination": "/blog/the-blueprint-for-domestic-peace/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/the-silent-resentment/",
+      "destination": "/blog/hidden-resentment-caused-by-unequal-invisible-labor/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/the-architecture-of-resentment/",
+      "destination": "/blog/hidden-resentment-caused-by-unequal-invisible-labor/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/quantifying-the-invisible/",
+      "destination": "/blog/mental-load-tracker/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/the-silent-relationship-killer-why-mental-load-matters-more-than-you-think/",
+      "destination": "/blog/mental-load-in-relationships/",
+      "permanent": true
     }
   ]
 }

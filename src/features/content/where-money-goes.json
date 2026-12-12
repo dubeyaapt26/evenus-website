@@ -55,7 +55,7 @@
     },
     {
       "h2": "A worked example",
-      "html": "<p>Say Alex has 3,000 a month income after tax and Sam 2,000, with no other commitments, and shared costs come to 2,000. Each share of what you earn together is 60% and 40%. Split evenly, each puts in 1,000, so what’s left over divides 67% to Alex and 33% to Sam. Split by income, Alex puts in 1,200 and Sam 800, and what’s left over divides 60% and 40%. Alex sees “Yours comes to 1,800 a month”; Sam sees 1,200. The <a href=\"/blog/fair-expense-division-for-couples-with-unequal-earnings/\">worked examples for unequal incomes</a> go further.</p>"
+      "html": "<p>Say Alex has 3,000 a month income after tax and Sam 2,000, with no other commitments, and shared costs come to 2,000. Each share of what you earn together is 60% and 40%. Split evenly, each puts in 1,000, so what’s left over divides 67% to Alex and 33% to Sam. Split by income, Alex puts in 1,200 and Sam 800, and what’s left over divides 60% and 40%. Alex sees “Yours comes to 1,800 a month”; Sam sees 1,200. The <a href=\"/blog/how-to-split-finances-when-incomes-differ/\">worked examples for unequal incomes</a> go further.</p>"
     }
   ],
   "faqs": [
@@ -77,9 +77,8 @@
     }
   ],
   "relatedPosts": [
-    "fair-expense-division-for-couples-with-unequal-earnings",
-    "how-to-split-finances-when-incomes-differ",
-    "financial-equity-in-couples",
-    "why-50-50-splitting-is-usually-unfair-in-2026-and-what-actually-works"
+      "how-to-split-finances-when-incomes-differ",
+      "financial-equity-in-couples",
+      "why-50-50-splitting-is-usually-unfair-in-2026-and-what-actually-works"
   ]
 }

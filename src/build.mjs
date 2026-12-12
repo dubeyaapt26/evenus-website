@@ -596,7 +596,7 @@ const heroFor = (slug) => existsSync(join(root, `static/img/blog/${slug}.jpg`))
 
 // The cornerstone pieces: listed first in llms.txt and on the About page.
 const PILLARS = new Set([
-  'what-is-the-mental-load', 'how-to-split-finances-when-incomes-differ', 'beyond-the-chore-war',
+  'what-is-the-mental-load', 'how-to-split-finances-when-incomes-differ', 'how-to-divide-household-chores-equitably-without-starting-a-fight',
   'how-the-evenus-fairness-score-really-works-effort-money-mental-load-explained',
   'the-one-who-books-everything', 'different-standards-mess', 'same-sex-couples-housework',
   'caring-for-ageing-parents', 'christmas-mental-load', 'paired-vs-evenus', 'maple-vs-evenus',
@@ -621,6 +621,18 @@ const MERGED = {
   'best-tools-to-track-and-share-domestic-responsibilities-fairly': 'best-chore-tracking-apps',
   // 17 Oct 2026: same search intent ("emotional labor in marriage" vs "…in relationships").
   'emotional-labor-in-marriage': 'emotional-labor-in-relationships',
+  // 12 Dec 2026: one page per search intent (income splits, fights, resentment, mental load).
+  'fair-expense-division-for-couples-with-unequal-earnings': 'how-to-split-finances-when-incomes-differ',
+  'income-aware-splits-heres-exactly-how-it-calculates-fair-shares': 'income-proportional-bill-splitting',
+  'calculating-fair-financial-splits': 'income-proportional-bill-splitting',
+  'tips-to-eliminate-money-related-conflicts': 'how-to-talk-about-money-without-fighting',
+  'beyond-the-chore-war': 'how-to-divide-household-chores-equitably-without-starting-a-fight',
+  'from-arguments-to-90-percent-harmony': 'the-blueprint-for-domestic-peace',
+  'no-more-who-did-more-fights-how-evenus-brings-real-peace-to-couples': 'the-blueprint-for-domestic-peace',
+  'the-silent-resentment': 'hidden-resentment-caused-by-unequal-invisible-labor',
+  'the-architecture-of-resentment': 'hidden-resentment-caused-by-unequal-invisible-labor',
+  'quantifying-the-invisible': 'mental-load-tracker',
+  'the-silent-relationship-killer-why-mental-load-matters-more-than-you-think': 'mental-load-in-relationships',
 };
 {
   const vercel = JSON.parse(readFileSync(join(root, 'vercel.json'), 'utf8'));
