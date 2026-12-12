@@ -26,8 +26,8 @@ export function storeButtons(opts = {}) {
   const align = opts.align === 'center' ? ' stores-center' : '';
   const tone = opts.tone === 'dark' ? ' stores-dark' : '';
   return `<div class="stores${align}${tone}">
-      <a class="store-btn store-ios" href="${APP_STORE_URL}" rel="noopener" aria-label="Download EvenUS on the App Store">Download on the App Store</a>
-      <a class="store-btn store-android" href="${PLAY_STORE_URL}" rel="noopener" aria-label="Get EvenUS on Google Play">Get it on Google Play</a>
+      <a class="store-btn store-ios" href="${APP_STORE_URL}" rel="noopener" aria-label="Download on the App Store: EvenUS for iPhone">Download on the App Store</a>
+      <a class="store-btn store-android" href="${PLAY_STORE_URL}" rel="noopener" aria-label="Get it on Google Play: EvenUS for Android">Get it on Google Play</a>
     </div>`;
 }
 

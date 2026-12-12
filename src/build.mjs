@@ -932,7 +932,7 @@ for (const [file, path, title, description, transform] of PAGES) {
   const AUTHOR_BOX = `<aside aria-label="About the author" style="max-width:780px;margin-top:48px;padding:26px 28px;background:#fff;border:1px solid #EDE8DC;border-radius:22px">
         <div style="font-size:12.5px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:#8A8F89">About the author</div>
         <div style="font-size:18px;font-weight:700;letter-spacing:-.02em;margin-top:10px"><a href="${url('/about/')}" rel="author" style="color:#1B1F1D">Aapt Dubey</a></div>
-        <p style="margin:8px 0 0;font-size:15px;line-height:1.6;color:#5E645F">Founder of EvenUS. MBA in Marketing and Banking, married for more than ten years, based in India. Aapt started EvenUS to put numbers on the thing couples usually argue about: who is carrying the money, the time and the mental load at home. <a href="${url('/about/#editorial-standards')}" style="color:#2E6A5C">How articles are written and checked</a>.</p>
+        <p style="margin:8px 0 0;font-size:15px;line-height:1.6;color:#5E645F">Founder of EvenUS. MBA in Marketing and Banking, married for more than ten years, based in India. Aapt started EvenUS to put numbers on the thing couples usually argue about: who is carrying the money, the time and the mental load at home. <a href="${url('/about/#editorial-standards')}" style="color:#2E6A5C;text-decoration:underline">How articles are written and checked</a>.</p>
       </aside>`;
 
   for (const p of posts) {
