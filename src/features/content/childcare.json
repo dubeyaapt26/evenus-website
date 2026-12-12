@@ -15,7 +15,7 @@
   },
   "steps": {
     "h2": "How do you set up childcare in EvenUS?",
-    "intro": "From Us, move to Household and Childcare, tap “Add childcare”, enter the provider, the cost and the days, say who normally handles drop-off and pick-up, and press “Save”.",
+    "intro": "From Us, move to Family and Childcare, tap “Add childcare”, enter the provider, the cost and the days, say who normally handles drop-off and pick-up, and press “Save”.",
     "items": [
       {
         "name": "Add your children first",
@@ -23,7 +23,7 @@
       },
       {
         "name": "Open Childcare",
-        "text": "Open the Us tab, then Household → Childcare, and tap “Add childcare”."
+        "text": "Open the Us tab, then Family → Childcare, and tap “Add childcare”."
       },
       {
         "name": "Describe the provider",
@@ -41,7 +41,7 @@
   },
   "partner": {
     "h2": "What do both parents see for childcare?",
-    "html": "<p><strong>Both phones show the childcare entry, its regular bill, and the drop-off and pick-up chores on Chores.</strong> Each run names its usual driver, and whichever of you actually does it can tick it off.</p><p>After the last day, or when you tap “Stop this childcare”, its regular bill and its drop-off and pick-up chores stop. Everything already spent or logged is kept, which means earlier weeks are not rewritten.</p>"
+    "html": "<p><strong>Both phones show the childcare entry, its regular bill, and the drop-off and pick-up chores on Chores.</strong> Each run names its usual driver, and whichever of you actually does it can check it off.</p><p>After the last day, or when you tap “Stop this childcare”, its regular bill and its drop-off and pick-up chores stop. Everything already spent or logged is kept, which means earlier weeks are not rewritten.</p>"
   },
   "tips": {
     "h2": "Tips for sharing childcare",

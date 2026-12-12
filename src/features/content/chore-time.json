@@ -52,7 +52,7 @@
   "extra": [
     {
       "h2": "Why does the household balance wait for enough logged time?",
-      "html": "<p>Early in a week there is little to go on. Until the two of you have logged an hour in total, or have shared two days at home, the Time part of the balance holds off instead of reasoning from almost nothing, and it never says whose entries are missing.</p><p>Entries that overlap also count once. If Sam logs cooking from 18:00 to 18:45 and a laundry load from 18:30 to 19:00, the 15 shared minutes are counted a single time, because nobody spends one evening twice.</p>"
+      "html": "<p>Early in a week there is little to go on. Until the two of you have been home together for at least two days and have logged at least an hour between you, the Time part of the balance holds off instead of reasoning from almost nothing, and it never says whose entries are missing.</p><p>Entries that overlap also count once. If Sam logs cooking from 18:00 to 18:45 and a laundry load from 18:30 to 19:00, the 15 shared minutes are counted a single time, because nobody spends one evening twice.</p>"
     }
   ],
   "faqs": [

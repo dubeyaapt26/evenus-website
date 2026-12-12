@@ -40,7 +40,7 @@
     ]
   },
   "partner": {
-    "h2": "Will your partner see how you rated effort?",
+    "h2": "Will your partner see the same chore list?",
     "html": "<p><strong>Both phones show one list: each chore, its owner and the week’s Housework logged.</strong> Each check carries the name of whoever did it, and the minutes join that person’s week.</p><p>Skipping or parking a chore sends nobody a message. A skipped chore stops building up, and the reasons on offer are plain ones such as “Didn’t need doing” or “Was away”. Nothing in Chores lets one of you chase the other; a <a href=\"/features/chore-reminders/\">chore reminder</a> goes to the owner without saying who set it. Undo only ever reaches your own entry.</p>"
   },
   "tips": {
@@ -49,7 +49,7 @@
       "Owning a chore means noticing it needs doing, rather than only doing it when asked. Agree owners together rather than handing them out.",
       "Changing a chore’s usual time later does not rewrite history, because each log keeps its own minutes. A one-off chore drops off the list the day after you finish it.",
       "Removing a chore from the list keeps everything already logged for it, and Restore brings it back whenever you want it.",
-      "When ticking as you go slips, <a href=\"/features/weekly-catchup/\">Catch up on the week</a> confirms the recurring chores in about 30 seconds, and <a href=\"/features/chore-time/\">Add a chore you did</a> handles anything older, up to 31 days back."
+      "When checking chores off as you go slips, <a href=\"/features/weekly-catchup/\">Catch up on the week</a> confirms the recurring chores in about 30 seconds, and <a href=\"/features/chore-time/\">Add a chore you did</a> handles anything older, up to 31 days back."
     ]
   },
   "extra": [

@@ -15,11 +15,11 @@
   },
   "steps": {
     "h2": "How do you add parental leave in EvenUS?",
-    "intro": "In Us, choose Household and then Parental leave. Tap “Add my leave”, fill in the dates, how much you will still work and the pay that continues, then tap “Save”.",
+    "intro": "In Us, choose Family and then Parental leave. Tap “Add my leave”, fill in the dates, how much you will still work and the pay that continues, then tap “Save”.",
     "items": [
       {
         "name": "Open Parental leave",
-        "text": "Open the Us tab, then Household → Parental leave, and tap “Add my leave”."
+        "text": "Open the Us tab, then Family → Parental leave, and tap “Add my leave”."
       },
       {
         "name": "Set the dates",

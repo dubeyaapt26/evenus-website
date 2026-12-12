@@ -15,11 +15,11 @@
   },
   "steps": {
     "h2": "How do you add a child in EvenUS?",
-    "intro": "Go to Us, then Household, then Children. Tap “Add a child” and work through the short questions about them.",
+    "intro": "Go to Us, then Family, then Children. Tap “Add a child” and work through the short questions about them.",
     "items": [
       {
         "name": "Open Children",
-        "text": "Open the Us tab, then Household → Children, and tap “Add a child”. “Add a child” on Us → Household → Your household opens the same form."
+        "text": "Open the Us tab, then Family → Children, and tap “Add a child”. “Add a child” on Us → Household → Your household opens the same form."
       },
       {
         "name": "Add their name and date of birth",

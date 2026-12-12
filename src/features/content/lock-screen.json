@@ -1,6 +1,6 @@
 {
   "id": "lock-screen",
-  "h1": "Lock Screen and Control Center: EvenUS buttons you can reach from a locked iPhone",
+  "h1": "Lock Screen and Control Center: EvenUS buttons on your Lock Screen",
   "seoTitle": "EvenUS Lock Screen Widget and Control Center",
   "description": "Put Tell EvenUS and Scan a receipt on your iPhone Lock Screen, and Speak and Scan in Control Center. Nothing about your money shows, only buttons.",
   "updated": "2026-12-12",
@@ -11,7 +11,7 @@
   },
   "who": {
     "h2": "Who should set these up?",
-    "html": "<p>The people most likely to use these are the ones who forget a purchase by the time they reach the couch: the partner who runs errands, the one who pays at the door, anyone who thinks of a chore while walking past a mess. If you want a button that does not need a face or a passcode just to look at, this is it.</p><p>It is an iPhone feature only. An Android phone gets a similar row of Speak, Scan and Add buttons from the <a href=\"/features/home-widget/\">home-screen widget</a> instead.</p>"
+    "html": "<p>The people most likely to use these are the ones who forget a purchase by the time they reach the couch: the partner who runs errands, the one who pays at the door, anyone who thinks of a chore while walking past a mess. If you want EvenUS one tap away without hunting for the app, this is it.</p><p>It is an iPhone feature only. An Android phone gets a similar row of Speak, Scan and Add buttons from the <a href=\"/features/home-widget/\">home-screen widget</a> instead.</p>"
   },
   "steps": {
     "h2": "How do you add EvenUS to your Lock Screen or Control Center?",
@@ -46,7 +46,7 @@
       "Choose the button by the job. Tell EvenUS suits a spoken or typed line, such as an errand or a chore finished. Scan a receipt suits any paper slip in your hand.",
       "Signed out of EvenUS? The tap still works. You are asked to sign in, and then you land back where you were headed.",
       "Pair the two places if your phone is new enough: a widget on the Lock Screen for the everyday move, and a Control Center or Action button control for the one you want from anywhere.",
-      "No Lock Screen widget under iOS 16, and no Control Center control under iOS 18. If your phone is older, try <a href=\"/features/siri-shortcuts/\">Siri on your iPhone</a>, which works from iOS 16."
+      "No Lock Screen widget under iOS 16, and no Control Center control under iOS 18. On iOS 16 or 17, where the Lock Screen widget works but the Control Center control does not, <a href=\"/features/siri-shortcuts/\">Siri on your iPhone</a> is the quick way in from anywhere."
     ]
   },
   "extra": [
@@ -82,7 +82,7 @@
     },
     {
       "q": "What if I am signed out of EvenUS when I tap?",
-      "a": "You are asked to sign in first, and then the Speak or Scan you tapped is waiting for you, so a tap on a locked phone is never wasted and nothing you started is lost on the way."
+      "a": "You are asked to sign in first, and then the Speak or Scan you tapped is waiting for you, so nothing you started is lost on the way."
     }
   ],
   "relatedPosts": [

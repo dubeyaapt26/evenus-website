@@ -41,7 +41,7 @@
   },
   "partner": {
     "h2": "What shows up in your partner's Activity feed?",
-    "html": "<p><strong>The same list as you.</strong> The activity feed is shared, and both of you see every entry, in the same order, each in your own chosen language.</p><p>Privacy applies in both directions: when either of you keeps personal detail hidden, those lines read “added a personal expense” and omit the title. Yours behave that way once you turn on <a href=\"/features/personal-spending-privacy/\">Hide my personal spending detail</a> switched on. Your private check-in answers, calendar hours and survey answers never appear.</p><p>Activity is a list you open, not a stream of alerts. Whether a ping reaches you for each new line is a different decision, made in <a href=\"/features/partner-activity/\">When your partner adds something</a>.</p>"
+    "html": "<p><strong>The same list as you.</strong> The activity feed is shared, and both of you see every entry, in the same order, each in your own chosen language.</p><p>Privacy applies in both directions: when either of you keeps personal detail hidden, those lines read “added a personal expense” and omit the title. Yours behave that way once you turn on <a href=\"/features/personal-spending-privacy/\">Hide my personal spending detail</a>. Your private check-in answers, calendar hours and survey answers never appear.</p><p>Activity is a list you open, not a stream of alerts. Whether a ping reaches you for each new line is a different decision, made in <a href=\"/features/partner-activity/\">When your partner adds something</a>.</p>"
   },
   "tips": {
     "h2": "Tips for using Activity",

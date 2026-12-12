@@ -19,7 +19,7 @@
     "items": [
       {
         "name": "Open your reminders",
-        "text": "Navigate to Us, then Household → Reminders and dates. You can also start from Coming up on the This week tab, which shows the next seven days."
+        "text": "Navigate to Us, then Together → Reminders and dates. You can also start from Coming up on the This week tab, which shows the next seven days."
       },
       {
         "name": "Pick the type",
@@ -31,7 +31,7 @@
       },
       {
         "name": "Choose the repeat and the notice",
-        "text": "Under Repeats pick Once, Every week, Every month or Every year. In Remind, tick any mix of On the day, An hour before, A day before or A week before."
+        "text": "Under Repeats pick Once, Every week, Every month or Every year. In Remind, check any mix of On the day, An hour before, A day before or A week before."
       },
       {
         "name": "Save it",

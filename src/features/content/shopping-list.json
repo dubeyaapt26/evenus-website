@@ -4,7 +4,7 @@
   "seoTitle": "Shared Shopping List for Couples: EvenUS",
   "description": "One shopping list you both add to, updated on both phones straight away. When the shopping is done it becomes a single shared expense you check first.",
   "updated": "2026-12-12",
-  "answer": "The Shopping list in EvenUS is a single list shared by both of you, and it changes on both phones at once. In the store you tick items off as they go in the cart. Tap Done shopping and enter the total, and the trip turns into one ordinary shared expense, paid by whoever shopped, which you check before it is saved.",
+  "answer": "The Shopping list in EvenUS is a single list shared by both of you, and it changes on both phones at once. In the store you check items off as they go in the cart. Tap Done shopping and enter the total, and the trip turns into one ordinary shared expense, paid by whoever shopped, which you check before it is saved.",
   "what": {
     "h2": "What does the Shopping list do?",
     "html": "<p><strong>It swaps scattered “we need milk” texts for one list you both look at, then turns the finished trip into one expense with no retyping.</strong> One of you notices the dish soap is low and adds it. The other is near the grocery store and sees it a moment later.</p><p>When the shopping is done, the bought items become a single entry in <a href=\"/features/shared-expenses/\">Shared expenses</a>, filed under Groceries with a title made from the items, such as “Milk, eggs and bread”. It splits the way your household shares costs and feeds the <a href=\"/features/settle-up/\">Even up</a> card. A shopping trip made only of one hosting plan’s menu items is tagged to that plan, so its budget includes it.</p><p>The list itself is just a list. EvenUS does not count who added items or who checked them off.</p>"
@@ -59,7 +59,7 @@
     },
     {
       "h2": "One trip, from the doorway to the expense",
-      "html": "<p>Sam adds dish soap at 5pm. Alex, on the way home, opens the list and sees it appear. In the store Alex taps each item into “In the cart”, then taps Done shopping, ticks what was bought, types a total of 54.20 under “The total” and taps “Check the expense”. The form arrives with Groceries, a title like “Milk, eggs and bread” and Alex as payer, and Sam sees only that expense afterward. Items not bought stay on the list for next time.</p>"
+      "html": "<p>Sam adds dish soap at 5pm. Alex, on the way home, opens the list and sees it appear. In the store Alex taps each item into “In the cart”, then taps Done shopping, checks what was bought, types a total of 54.20 under “The total” and taps “Check the expense”. The form arrives with Groceries, a title like “Milk, eggs and bread” and Alex as payer, and Sam sees only that expense afterward. Items not bought stay on the list for next time.</p>"
     }
   ],
   "faqs": [

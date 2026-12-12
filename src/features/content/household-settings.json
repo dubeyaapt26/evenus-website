@@ -52,7 +52,7 @@
     "items": [
       "Your town not listed? A larger city sharing your zone gives the same result.",
       "Second thoughts before the switch happens? Choose again, and the new pick replaces the waiting one.",
-      "A change that refuses to save usually means the phone's date and time are not automatic or the connection dropped; fix either and retry.",
+      "A change that refuses to save usually means the phone's date and time are not set automatically; turn that on and retry.",
       "A phone that travels, say on a work trip, still follows the household's own week. For days away, use <a href=\"/features/away-mode/\">Away</a>.",
       "Rename the household whenever it feels right, for example after a move or a new baby. The name appears in the invite message, so pick something your partner would recognize at a glance."
     ]

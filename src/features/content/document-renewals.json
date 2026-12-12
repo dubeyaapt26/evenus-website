@@ -19,7 +19,7 @@
     "items": [
       {
         "name": "Start a new reminder",
-        "text": "Under Us, then Household → Reminders and dates, press “Add a reminder”."
+        "text": "Under Us, then Together → Reminders and dates, press “Add a reminder”."
       },
       {
         "name": "Pick Document and the type",
@@ -35,7 +35,7 @@
       },
       {
         "name": "Check the notice and save",
-        "text": "The Remind list arrives with Three months before, A month before and A week before ticked. Tick On the day too if you want, then press “Add reminder”."
+        "text": "The Remind list arrives with Three months before, A month before and A week before checked. Check On the day too if you want, then press “Add reminder”."
       }
     ]
   },
@@ -63,7 +63,7 @@
   "faqs": [
     {
       "q": "How far ahead does EvenUS remind me before a passport expires?",
-      "a": "Out of the box: three months, one month and one week ahead. Any can be unticked, and a day-of alert can be added. If the time is left as All day, each alert comes in the morning, 9:00 on your household's clock."
+      "a": "Out of the box: three months, one month and one week ahead. Any can be unchecked, and a day-of alert can be added. If the time is left as All day, each alert comes in the morning, 9:00 on your household's clock."
     },
     {
       "q": "Can I add my child's passport?",

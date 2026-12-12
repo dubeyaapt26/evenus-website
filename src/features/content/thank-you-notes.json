@@ -15,11 +15,11 @@
   },
   "steps": {
     "h2": "How do you send a note to your partner?",
-    "intro": "Open Us, then Household → Notes between you, start with an opener or your own words, and tap Send.",
+    "intro": "Open Us, then Together → Notes between you, start with an opener or your own words, and tap Send.",
     "items": [
       {
         "name": "Open the notes",
-        "text": "Head to the Us tab, then Household → Notes between you. If a note is already showing under Recent on the This week tab, you can tap it to get to the same screen."
+        "text": "Head to the Us tab, then Together → Notes between you. If a note is already showing under Recent on the This week tab, you can tap it to get to the same screen."
       },
       {
         "name": "Start with an opener or your own words",

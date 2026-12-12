@@ -7,7 +7,7 @@
   "answer": "Import from Splitwise brings a couple’s Splitwise group into EvenUS. You export the group as a spreadsheet on the Splitwise website, choose the CSV in EvenUS, say which name is you, and check the list. Each cost arrives with who paid and how it was split, and Splitwise payments come in as settle-ups between you. The file is read on your phone and never uploaded.",
   "what": {
     "h2": "What does Import from Splitwise do?",
-    "html": "<p><strong>It takes a Splitwise group export and recreates each row in EvenUS as an expense or a settle-up, with the payer and the shares intact.</strong> Your running history carries on from where it stopped, rather than restarting from zero.</p><p>The CSV is opened on your phone. A cost becomes a <a href=\"/features/shared-expenses/\">shared expense</a> with the same payer and the same shares, whether half each, a custom split or one person’s alone. Rows Splitwise labels Payment turn into settle-ups between the two of you, so the story of who squared what comes across as well, and the <a href=\"/features/settle-up/\">Even up</a> card starts out at the right figure.</p><p>The full list appears before anything is stored, and you can untick any row you want to leave behind.</p>"
+    "html": "<p><strong>It takes a Splitwise group export and recreates each row in EvenUS as an expense or a settle-up, with the payer and the shares intact.</strong> Your running history carries on from where it stopped, rather than restarting from zero.</p><p>The CSV is opened on your phone. A cost becomes a <a href=\"/features/shared-expenses/\">shared expense</a> with the same payer and the same shares, whether half each, a custom split or one person’s alone. Rows Splitwise labels Payment turn into settle-ups between the two of you, so the story of who squared what comes across as well, and the <a href=\"/features/settle-up/\">Even up</a> card starts out at the right figure.</p><p>The full list appears before anything is stored, and you can uncheck any row you want to leave behind.</p>"
   },
   "who": {
     "h2": "Who is Import from Splitwise for?",
@@ -37,7 +37,7 @@
   },
   "partner": {
     "h2": "Who sees the imported history?",
-    "html": "<p><strong>Your partner finds the imported expenses and settle-ups in the shared records, and gets one summary line in the <a href=\"/features/activity-log/\">activity feed</a> instead of a ping for every row.</strong> Each expense is tagged “Added from: Splitwise”.</p><p>The spreadsheet never leaves your phone. Rows you tick are saved, and nothing else is kept.</p>"
+    "html": "<p><strong>Your partner finds the imported expenses and settle-ups in the shared records, and gets one summary line in the <a href=\"/features/activity-log/\">activity feed</a> instead of a ping for every row.</strong> Each expense is tagged “Added from: Splitwise”.</p><p>The spreadsheet never leaves your phone. Rows you check are saved, and nothing else is kept.</p>"
   },
   "tips": {
     "h2": "Tips for a smooth move from Splitwise",
@@ -59,7 +59,7 @@
     },
     {
       "h2": "What a finished import looks like",
-      "html": "<p>Say Alex and Sam used Splitwise for two years. Alex exports the two-person group, chooses the file in EvenUS and picks “Alex” under “Which one is you?”. The list shows rent, groceries, a vet bill and three Payment rows. Alex unticks a duplicated utility entry and taps Import. In the Expenses list the rent now shows Sam as the payer with its original split, and the Payment rows appear as settle-ups, so the To even up card shows only what is still open since the last time you squared things.</p>"
+      "html": "<p>Say Alex and Sam used Splitwise for two years. Alex exports the two-person group, chooses the file in EvenUS and picks “Alex” under “Which one is you?”. The list shows rent, groceries, a vet bill and three Payment rows. Alex unchecks a duplicated utility entry and taps Import. In the Expenses list the rent now shows Sam as the payer with its original split, and the Payment rows appear as settle-ups, so the To even up card shows only what is still open since the last time you squared things.</p>"
     }
   ],
   "faqs": [

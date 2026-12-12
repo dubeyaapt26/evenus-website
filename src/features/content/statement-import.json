@@ -7,11 +7,11 @@
   "answer": "Import a bank statement is how EvenUS catches up on card spending without connecting to a bank. You download a CSV, OFX or QFX file from your bank, choose it in EvenUS, and check the payments that were shared. Only the checked ones become shared expenses, each split the way you pick. The file is read on your phone and forgotten straight after.",
   "what": {
     "h2": "What does Import a bank statement do?",
-    "html": "<p><strong>It converts a bank file you already have into a checklist, so a whole month of shared card spending goes in during one sitting.</strong></p><p>EvenUS opens the file on your phone and lists every payment with its date, the payee and a likely category. All rows start unchecked, since most of a statement is usually personal. You tick the ones that were shared, change the split on any that differ, and add them. They turn into ordinary <a href=\"/features/shared-expenses/\">shared expenses</a>, saved as paid by you.</p><p>A payment that seems to be in EvenUS already is labeled “looks already added”, which keeps last Tuesday’s hand-typed grocery run from going in twice.</p>"
+    "html": "<p><strong>It converts a bank file you already have into a checklist, so a whole month of shared card spending goes in during one sitting.</strong></p><p>EvenUS opens the file on your phone and lists every payment with its date, the payee and a likely category. All rows start unchecked, since most of a statement is usually personal. You check the ones that were shared, change the split on any that differ, and add them. They turn into ordinary <a href=\"/features/shared-expenses/\">shared expenses</a>, saved as paid by you.</p><p>A payment that seems to be in EvenUS already is labeled “looks already added”, which keeps last Tuesday’s hand-typed grocery run from going in twice.</p>"
   },
   "who": {
     "h2": "Who is Import a bank statement for?",
-    "html": "<p>For the person who let a month slide and wants to catch up in one go. Each of you imports your own statement, because every ticked row is saved as paid by the person importing it, or by the <a href=\"/features/joint-account/\">joint account</a> when the statement is a joint one.</p>"
+    "html": "<p>For the person who let a month slide and wants to catch up in one go. Each of you imports your own statement, because every checked row is saved as paid by the person importing it, or by the <a href=\"/features/joint-account/\">joint account</a> when the statement is a joint one.</p>"
   },
   "steps": {
     "h2": "How do you import a bank statement into EvenUS?",
@@ -41,15 +41,15 @@
   },
   "partner": {
     "h2": "Does your partner see your statement?",
-    "html": "<p><strong>Your partner sees the expenses you add, like any others, plus a single line in the <a href=\"/features/activity-log/\">activity feed</a> for the whole import instead of a notice per row.</strong> Each one is tagged “Added from: A bank statement”.</p><p>The file, your balance and the rows you left unticked stay private. EvenUS keeps only what you tick and lets go of the rest.</p>"
+    "html": "<p><strong>Your partner sees the expenses you add, like any others, plus a single line in the <a href=\"/features/activity-log/\">activity feed</a> for the whole import instead of a notice per row.</strong> Each one is tagged “Added from: A bank statement”.</p><p>The file, your balance and the rows you left unchecked stay private. EvenUS keeps only what you check and lets go of the rest.</p>"
   },
   "tips": {
     "h2": "Tips for a tidy import",
     "items": [
-      "Every row starts unticked. Ones that look like they are in EvenUS already carry the label “looks already added”, so you can simply skip them.",
+      "Every row starts unchecked. Ones that look like they are in EvenUS already carry the label “looks already added”, so you can simply skip them.",
       "Rows dated before the week you joined are labeled “before you joined” and skipped, as is any amount too tiny for your household’s currency. The screen shows a count of each, and anything that could not be added is named so you can enter it by hand.",
       "For a long file, choose a shorter date range. The check for things already added covers about six months, and one import adds up to 300 expenses.",
-      "Only money going out can be ticked. A refund is recorded on its original expense with “This was paid back”."
+      "Only money going out can be checked. A refund is recorded on its original expense with “This was paid back”."
     ]
   },
   "country": {
@@ -63,13 +63,13 @@
     },
     {
       "h2": "A month of catching up, step by step",
-      "html": "<p>Alex and Sam keep separate cards. At month end Alex saves the card’s CSV to the phone, opens Money, scrolls to Track and taps “Import a bank statement”. Forty-odd rows appear, none ticked. Alex ticks the grocery stores, the electric company and the pharmacy, leaves the coffee and the new shoes unticked, and changes the electric bill to a custom split. One tap on the Add button at the bottom, such as “Add 12 shared expenses”, saves just those. Sam later sees twelve expenses and one feed line, and nothing about the rest of the statement.</p>"
+      "html": "<p>Alex and Sam keep separate cards. At month end Alex saves the card’s CSV to the phone, opens Money, then More money tools → Track, and taps “Import a bank statement”. Forty-odd rows appear, none checked. Alex checks the grocery stores, the electric company and the pharmacy, leaves the coffee and the new shoes unchecked, and changes the electric bill to a custom split. One tap on the Add button at the bottom, such as “Add 12 shared expenses”, saves just those. Sam later sees twelve expenses and one feed line, and nothing about the rest of the statement.</p>"
     }
   ],
   "faqs": [
     {
       "q": "Does EvenUS connect to my bank account?",
-      "a": "No. EvenUS never connects to a bank. You download the file yourself and pick it in the app, where it is read on your phone. Only the payments you tick are saved, and the file is forgotten straight afterward."
+      "a": "No. EvenUS never connects to a bank. You download the file yourself and pick it in the app, where it is read on your phone. Only the payments you check are saved, and the file is forgotten straight afterward."
     },
     {
       "q": "Can my partner see my whole bank statement?",

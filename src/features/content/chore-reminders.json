@@ -35,7 +35,7 @@
       },
       {
         "name": "Tap Done on the reminder",
-        "text": "When the reminder arrives, tap its “Done” button. It opens that chore’s “Done, about N min” sheet, so you can save the time in one tap. The reminder only exists after Save."
+        "text": "When the reminder arrives, tap its “Done” button. It opens that chore’s “Done, about N min” sheet, so you can save the time in one tap."
       }
     ]
   },

@@ -70,7 +70,7 @@
   "faqs": [
     {
       "q": "Does EvenUS pay my bills or connect to my bank?",
-      "a": "It does neither. A bill here is only a record: on the due day it turns into a shared expense, so your split and the Even up figure stay current."
+      "a": "It does neither. A bill here is only a record: once it is due, it is added to Expenses the next time the paying partner opens EvenUS, so your split and the Even up figure stay current."
     },
     {
       "q": "Why is a bill not showing in Expenses yet?",
