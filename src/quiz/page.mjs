@@ -42,7 +42,7 @@ export const AREAS = [
   { id: 'social', name: 'Family and social life', qs: [
     'Remember birthdays and sort out the presents',
     'Keep in touch with family and arrange visits',
-    'Plan weekends, holidays and evenings out',
+    'Plan weekends, vacations and evenings out',
     'Reply to invitations and keep the shared calendar up to date',
   ] },
   { id: 'health', name: 'Health and care', qs: [
