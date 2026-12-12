@@ -3,7 +3,7 @@
   "h1": "Subscriptions: everything that renews, in one list with a monthly total",
   "seoTitle": "Track Shared Subscriptions as a Couple in EvenUS",
   "description": "List every streaming service, gym and phone plan you pay for, see what they come to a month, and get a reminder before one renews. Free in EvenUS.",
-  "updated": "2026-10-15",
+  "updated": "2026-12-12",
   "answer": "Subscriptions in EvenUS is one shared list of everything your household pays for on repeat: streaming, the gym, cloud storage, the phone plan. Each entry has its cost, how often it renews, the next renewal and who pays it. EvenUS adds them up into one figure a month, and can send whoever pays a reminder a day or a week before a renewal.",
   "what": {
     "h2": "What does Subscriptions do?",
@@ -27,7 +27,7 @@
       },
       {
         "name": "Choose a reminder if you want one",
-        "text": "Under “Remind whoever pays it”, pick “A day before” or “A week before”, or leave it with no reminder. The reminder goes only to the person who pays it."
+        "text": "Under “Remind whoever pays it”, choose “A day before” or “A week before”, or none. Only the payer is notified."
       },
       {
         "name": "Or let EvenUS look for them",
@@ -40,8 +40,8 @@
     ]
   },
   "partner": {
-    "h2": "What does your partner see?",
-    "html": "<p><strong>You both see the same list and the same monthly total.</strong> Either of you can add a subscription, and each row shows who pays it, so the list describes the household’s commitments rather than one person’s spending.</p><p>Reminders are quieter. A renewal reminder reaches only the person who pays that subscription. If you set one for your partner’s gym, it goes to them, it does not say who set it, and they can switch it off. There is no way to send a nudge from one phone to the other.</p><p>If your partner uses <a href=\"/features/personal-spending-privacy/\">Hide my personal spending detail</a>, their hidden personal spending is left out before EvenUS looks for subscriptions, so a private purchase can never turn up as a suggestion on your screen.</p>"
+    "h2": "Who sees the list and the reminders?",
+    "html": "<p><strong>One list and one monthly total, identical on both phones.</strong> Either of you can add a subscription, and each row shows who pays it, so the list describes the household’s commitments rather than one person’s spending.</p><p>Reminders are quieter. A renewal reminder goes only to whoever pays that subscription. If you set one on your partner’s gym membership, it lands on their phone unsigned, and they are free to turn it off. There is no way to send a nudge from one phone to the other.</p><p>Suggestions respect <a href=\"/features/personal-spending-privacy/\">Hide my personal spending detail</a>: a partner’s hidden purchases are excluded before the search runs, so nothing private can surface on your screen.</p>"
   },
   "tips": {
     "h2": "Tips for a useful subscriptions list",
@@ -49,7 +49,8 @@
       "Suggestions from “Look in our expenses” are only suggestions. Nothing is added until you tap “Add it”, so skip anything that was a one-off.",
       "Yearly subscriptions count as a twelfth each month in the total. Set a week’s reminder on those, since the full amount lands at once.",
       "Look at the list together now and then and ask of each line whether you both still use it.",
-      "Rent, energy and other bills that should become expenses on their own belong in <a href=\"/features/regular-bills/\">Regular bills</a>, not here."
+      "Rent, energy and other bills that should become expenses on their own belong in <a href=\"/features/regular-bills/\">Regular bills</a>, not here.",
+      "Compare the monthly total with a budget for the same category. If the total surprises you, that is the moment to cancel one of two overlapping services."
     ]
   },
   "extra": [
@@ -65,7 +66,7 @@
     },
     {
       "q": "Can my partner see the reminders I set?",
-      "a": "A reminder goes only to whoever pays that subscription. If it is your partner, they get it without being told who set it, and they can switch it off. You both see on the list that a reminder is on."
+      "a": "It reaches only the person who pays that subscription, and arrives without a name attached. They can turn it off. The list does show both of you that a reminder is set."
     },
     {
       "q": "What happens if I remove a subscription from the list?",
@@ -73,12 +74,12 @@
     },
     {
       "q": "Is Subscriptions part of EvenUS Pro?",
-      "a": "No. Subscriptions keeps working after the 7-day free week, with or without EvenUS Pro, including reminders and suggestions from your expenses."
+      "a": "No. Everything in it, reminders and expense suggestions included, carries on after the free week whether or not you subscribe."
     }
   ],
   "relatedPosts": [
     "budgeting-for-couples",
     "how-to-automate-your-household-spending",
-    "tracking-shared-expenses"
+    "how-to-track-mental-load"
   ]
 }

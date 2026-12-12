@@ -2,12 +2,12 @@
   "id": "chores-effort",
   "h1": "Chores: one shared housework list that records the real time",
   "seoTitle": "Shared Chore List for Couples: Chores in EvenUS",
-  "description": "One shared list of the housework, with an owner for each chore and the real minutes recorded when it is done. How Chores works and what your partner sees.",
-  "updated": "2026-10-15",
-  "answer": "Chores is the shared housework list in EvenUS. You add the chores your home needs, give each one an owner and a usual time, and check a chore off when it is done. Each check mark records the minutes it really took, so both phones show the housework that actually happened, and the time half of the household balance is built from those minutes.",
+  "description": "One shared housework list with an owner for each chore and the real minutes recorded when it is done. How the list works and what each phone shows.",
+  "updated": "2026-12-12",
+  "answer": "Chores is the shared housework list in EvenUS. You add the chores your home needs, give each one an owner and a usual time, and check a chore off when it is done. Ticking one off stores the minutes it truly took. That way both phones show the housework that really got done, and those minutes feed the Time side of the household balance.",
   "what": {
     "h2": "What does Chores do?",
-    "html": "<p><strong>It turns the housework from something that happens quietly into something both of you can see, measured in real time rather than impressions.</strong> In most homes, a few jobs seem to do themselves: the trash goes out, the sheets get changed. Someone is doing them, and usually only that person knows how long they take.</p><p>Chores is a tab with one list for the household. Each chore has a name, the minutes it usually takes, how often it comes around and who owns it, grouped into Today, Later this week and Further out. When you finish something, you check it, and the minutes go into the week’s Housework logged.</p><p>Those minutes are the time half of the <a href=\"/features/fairness-score/\">household balance</a>. Only logged time counts, never the estimate, and entries that overlap count once.</p>"
+    "html": "<p><strong>It turns the housework from something that happens quietly into something both of you can see, measured in real time rather than impressions.</strong> In most homes, a few jobs seem to do themselves: the trash goes out, the sheets get changed. Someone is doing them, and usually only that person knows how long they take.</p><p>Chores is a tab with one list for the household. Each chore has a name, the minutes it usually takes, how often it comes around and who owns it, grouped into Today, Later this week and Further out. When you finish something, you check it, and the minutes go into the week’s Housework logged.</p><p>The week’s total becomes the Time input to the <a href=\"/features/fairness-score/\">household balance</a>. An estimate alone never counts, and two entries that overlap are merged into one stretch.</p>"
   },
   "who": {
     "h2": "Who is Chores for?",
@@ -19,7 +19,7 @@
     "items": [
       {
         "name": "Add your chores",
-        "text": "Open the Chores tab and tap “Add a chore”, or start from “Browse templates” to add the common ones in a couple of taps."
+        "text": "On the Chores tab tap “Add a chore”, or shortcut the setup with “Browse templates”, which adds the usual suspects in a couple of taps."
       },
       {
         "name": "Describe each chore",
@@ -27,7 +27,7 @@
       },
       {
         "name": "Check it off with the real time",
-        "text": "Tap the circle next to a chore when you finish it. Tap “Done, about” the usual time, or put in when you “Started” and “Finished” and tap “Save”. Long press the circle to start a timer instead."
+        "text": "Tap the circle next to a chore when you finish it. Choose “Done, about” plus the usual time, or enter your own “Started” and “Finished” and tap “Save”. Long press the circle to start a timer instead."
       },
       {
         "name": "Use the long press menu",
@@ -40,16 +40,16 @@
     ]
   },
   "partner": {
-    "h2": "What does your partner see?",
-    "html": "<p><strong>Your partner sees the same list, who owns each chore, and the week’s Housework logged.</strong> A check mark shows who did it, and the minutes go into that person’s week.</p><p>Skipping or parking a chore sends nobody a message. A skipped chore stops building up, and the reasons on offer are plain ones such as “Didn’t need doing” or “Was away”. Nothing in Chores lets one of you chase the other; a <a href=\"/features/chore-reminders/\">chore reminder</a> goes to the owner without saying who set it. Undo only ever reaches your own entry.</p>"
+    "h2": "Will your partner see how you rated effort?",
+    "html": "<p><strong>Both phones show one list: each chore, its owner and the week’s Housework logged.</strong> Each check carries the name of whoever did it, and the minutes join that person’s week.</p><p>Skipping or parking a chore sends nobody a message. A skipped chore stops building up, and the reasons on offer are plain ones such as “Didn’t need doing” or “Was away”. Nothing in Chores lets one of you chase the other; a <a href=\"/features/chore-reminders/\">chore reminder</a> goes to the owner without saying who set it. Undo only ever reaches your own entry.</p>"
   },
   "tips": {
     "h2": "Tips for getting the most out of Chores",
     "items": [
       "Owning a chore means noticing it needs doing, rather than only doing it when asked. Agree owners together rather than handing them out.",
-      "Only the time you log counts, never the estimate. Each log keeps its own minutes, so editing a chore later never changes a past week. A one-off chore leaves the list the day after it is done, and comes back by itself if you remove its only entry under Add a chore you did.",
-      "Removing a chore keeps everything already logged for it, and Restore puts it back on the list. Removing a log moves the chore’s “last done” back to the entry before it.",
-      "If checking as you go does not happen, <a href=\"/features/weekly-catchup/\">Catch up on the week</a> logs the recurring chores in about 30 seconds, and <a href=\"/features/chore-time/\">Add a chore you did</a> takes entries up to 31 days back."
+      "Changing a chore’s usual time later does not rewrite history, because each log keeps its own minutes. A one-off chore drops off the list the day after you finish it.",
+      "Removing a chore from the list keeps everything already logged for it, and Restore brings it back whenever you want it.",
+      "When ticking as you go slips, <a href=\"/features/weekly-catchup/\">Catch up on the week</a> confirms the recurring chores in about 30 seconds, and <a href=\"/features/chore-time/\">Add a chore you did</a> handles anything older, up to 31 days back."
     ]
   },
   "extra": [
@@ -69,11 +69,11 @@
     },
     {
       "q": "Is Chores part of the paid subscription?",
-      "a": "No. Adding chores and checking them off keeps working after the 7-day free week, with or without EvenUS Pro. The computed views built on top of it, such as the household balance and the weekly idea, are part of EvenUS Pro."
+      "a": "No. The list itself, including checking chores off, stays free of charge after the first week. Only the computed views on top of it, like the household balance and the weekly idea, belong to EvenUS Pro."
     },
     {
       "q": "Does emotional labor count in Chores?",
-      "a": "No. Chores records the physical work of the house in minutes. Planning and remembering are counted separately as hours through Who keeps track of what, and emotional labor is deliberately not scored anywhere in EvenUS."
+      "a": "No. Chores records the physical work of the house in minutes. Planning and remembering are tallied elsewhere, as hours, through Who keeps track of what. Emotional labor is left unscored on purpose, throughout the app."
     }
   ],
   "relatedPosts": [

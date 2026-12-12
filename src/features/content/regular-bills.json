@@ -3,7 +3,7 @@
   "h1": "Regular bills: rent and utilities added once, recorded each time they’re due",
   "seoTitle": "Track Recurring Household Bills as a Couple | EvenUS",
   "description": "Add rent, utilities and other repeating bills once, and EvenUS records each one as a shared expense when it falls due, with who keeps an eye on it shown.",
-  "updated": "2026-10-15",
+  "updated": "2026-12-12",
   "answer": "Regular bills in EvenUS is a list of the household costs that come round again, such as rent, electricity, internet or a loan repayment. You add each bill once with its amount, how often it is due and the due day. EvenUS then records it as a shared expense each time it falls due, and shows both whose account it leaves and who keeps an eye on it.",
   "what": {
     "h2": "What do Regular bills do?",
@@ -14,7 +14,7 @@
     "html": "<p>Households with costs that repeat monthly, quarterly or yearly, from rent, or property tax if you own, to a loan payment or a child’s club fees, and especially couples where one person quietly manages most of them.</p>"
   },
   "steps": {
-    "h2": "How do you add a regular bill in EvenUS?",
+    "h2": "How do you put a recurring bill into EvenUS?",
     "intro": "Open the Regular bills card on Money, tap “Add a bill”, fill in the amount, timing and the two people involved, choose how it is shared and save.",
     "items": [
       {
@@ -44,8 +44,8 @@
     ]
   },
   "partner": {
-    "h2": "What does your partner see?",
-    "html": "<p><strong>You both see every bill, whose account it leaves, who keeps an eye on it and the expenses it adds.</strong> When one of you keeps an eye on most of the bills, the summary says so as a plain count, for example “Sam keeps an eye on 7 of your 9 regular bills.” It carries no judgment, and it does not appear when the work is spread fairly evenly.</p><p>A bill paid by one of you just for themselves follows <a href=\"/features/personal-spending-privacy/\">Hide my personal spending detail</a>: with detail hidden, your partner sees “A personal bill” instead of its name, and its name, account and split stay as you set them.</p>"
+    "h2": "Who can read the bill list?",
+    "html": "<p><strong>The whole list is open to both of you: each bill, the account it leaves, the person watching it and the expenses it creates.</strong> When one of you keeps an eye on most of the bills, the summary says so as a plain count, for example “Sam keeps an eye on 7 of your 9 regular bills.” It carries no judgment, and it does not appear when the work is spread fairly evenly.</p><p>A bill paid by one of you just for themselves follows <a href=\"/features/personal-spending-privacy/\">Hide my personal spending detail</a>: with detail hidden, your partner sees “A personal bill” instead of its name, and its name, account and split stay as you set them.</p>"
   },
   "tips": {
     "h2": "Tips for keeping bills accurate",
@@ -53,7 +53,8 @@
       "Keeping an eye on a bill is the noticing: renewals, comparing providers, chasing a payment that didn’t go through. Give it to whoever really does that, not whoever pays.",
       "If the due day is the 31st, shorter months use their last day, so you never need a second bill for February.",
       "“Stop tracking this bill” takes it off the list. The expenses it already added stay, so past months are not rewritten.",
-      "For streaming, the gym and app plans, use <a href=\"/features/subscriptions/\">Subscriptions</a>, which totals what renews each month."
+      "For streaming, the gym and app plans, use <a href=\"/features/subscriptions/\">Subscriptions</a>, which totals what renews each month.",
+      "Review the list when you renew a lease or switch providers. Updating an amount in one place keeps every future expense accurate without retyping anything."
     ]
   },
   "extra": [
@@ -69,15 +70,15 @@
   "faqs": [
     {
       "q": "Does EvenUS pay my bills or connect to my bank?",
-      "a": "No. EvenUS never connects to a bank and never moves money. A regular bill is a record: on its due day it becomes a shared expense in the app, so your split and the Even up figure stay right."
+      "a": "It does neither. A bill here is only a record: on the due day it turns into a shared expense, so your split and the Even up figure stay current."
     },
     {
       "q": "Why is a bill not showing in Expenses yet?",
       "a": "A due bill is added the next time the partner whose account it leaves opens EvenUS, dated for when it was due."
     },
     {
-      "q": "What is the difference between who pays and who keeps an eye on a bill?",
-      "a": "Who pays is whose account the money leaves. Who keeps an eye on it is the person who would notice if it went wrong: renewals, price rises, a failed payment. The second is real work that usually goes uncounted."
+      "q": "Why are “pays” and “keeps an eye on” separate questions?",
+      "a": "One is about the account the money leaves. The other is about noticing: a renewal coming, a price rise, a payment that bounced. That second job is real effort and is usually not counted anywhere."
     },
     {
       "q": "Can I add a quarterly or yearly bill?",
@@ -87,7 +88,7 @@
   "relatedPosts": [
     "how-to-automate-your-household-spending",
     "the-one-who-books-everything",
-    "how-to-add-chores",
-    "invisible-labor"
+    "invisible-labor",
+    "income-aware-splits-heres-exactly-how-it-calculates-fair-shares"
   ]
 }

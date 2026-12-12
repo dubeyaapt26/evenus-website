@@ -1,17 +1,17 @@
 {
   "id": "lock-screen",
-  "h1": "Lock Screen and Control Center: add something without opening EvenUS",
+  "h1": "Lock Screen and Control Center: EvenUS buttons you can reach from a locked iPhone",
   "seoTitle": "EvenUS Lock Screen Widget and Control Center",
   "description": "Put Tell EvenUS and Scan a receipt on your iPhone Lock Screen, and Speak and Scan in Control Center. Nothing about your money shows, only buttons.",
-  "updated": "2026-11-03",
+  "updated": "2026-12-12",
   "answer": "On iPhone, EvenUS can put Tell EvenUS and Scan a receipt on your Lock Screen, and Speak to EvenUS and Scan a receipt in Control Center or on the Action button. Each is one tap. They show nothing about you or your money, only buttons, and you check what EvenUS heard or read before anything is saved.",
   "what": {
     "h2": "What do the Lock Screen and Control Center buttons do?",
-    "html": "<p><strong>They let you start adding something the moment it happens, without finding the app.</strong> Pay for lunch, finish the bathroom, and a button is already under your thumb.</p><p>There are two places. On the <strong>Lock Screen</strong>, a small widget under the time gives you <a href=\"/features/quick-add/\">Tell EvenUS</a> or <a href=\"/features/receipt-scan/\">Scan a receipt</a>. Lock Screen widgets need iOS 16 or later. In <strong>Control Center</strong>, you can add a control for Speak to EvenUS or Scan a receipt, which needs iOS 18 or later. You can also put a control on the Action button.</p><p>Tapping one opens EvenUS ready to listen, or with the receipt scanner. It is a shortcut to the same drafts as the <a href=\"/features/add-button/\">Add button</a>, so you still check what it heard or read before anything is saved.</p>"
+    "html": "<p><strong>They put two of EvenUS’s quickest moves within reach of a phone you have not unlocked yet.</strong> Alex pays for a pizza at the door, phone still dark in a pocket, and the Scan a receipt button is already sitting under the clock.</p><p>There are two separate places, and they work on different iOS versions. The <strong>Lock Screen</strong> takes a small widget under the time that offers <a href=\"/features/quick-add/\">Tell EvenUS</a> or <a href=\"/features/receipt-scan/\">Scan a receipt</a>, and it needs iOS 16 or later. <strong>Control Center</strong> takes a control for Speak to EvenUS or for Scan a receipt, and that needs iOS 18 or later. A control can also go on the Action button.</p><p>A tap does not add anything by itself. It only opens EvenUS pointed at the right job: ready to listen, or with the receipt scanner open. What it produces is the same draft you would get from the <a href=\"/features/add-button/\">Add button</a>, which you read and then save or discard.</p>"
   },
   "who": {
-    "h2": "Who are the Lock Screen and Control Center buttons for?",
-    "html": "<p>For iPhone users who add things in the moment: at the till, in the kitchen, in the car. It is for adding something without finding the app first. Android users have a similar row of buttons on the <a href=\"/features/home-widget/\">home-screen widget</a>.</p>"
+    "h2": "Who should set these up?",
+    "html": "<p>The people most likely to use these are the ones who forget a purchase by the time they reach the couch: the partner who runs errands, the one who pays at the door, anyone who thinks of a chore while walking past a mess. If you want a button that does not need a face or a passcode just to look at, this is it.</p><p>It is an iPhone feature only. An Android phone gets a similar row of Speak, Scan and Add buttons from the <a href=\"/features/home-widget/\">home-screen widget</a> instead.</p>"
   },
   "steps": {
     "h2": "How do you add EvenUS to your Lock Screen or Control Center?",
@@ -33,52 +33,61 @@
         "name": "Tap one and check the draft",
         "text": "Tap one: EvenUS opens ready to listen, or with the receipt scanner. You check what it heard or read before anything is saved."
       }
-    ]
+    ],
+    "after": "Both places are set up in iOS, not inside EvenUS, so there is nothing to switch on in the app first."
   },
   "partner": {
-    "h2": "What does your partner see?",
-    "html": "<p><strong>Nothing from these buttons.</strong> Your partner sees only what you save, as with anything you add, and hears about it the way they chose in their <a href=\"/features/partner-activity/\">partner activity</a> setting.</p><p>The buttons are on your phone only. If your partner adds their own, they are theirs alone.</p>"
+    "h2": "Does your partner notice any of this?",
+    "html": "<p><strong>Not from the buttons.</strong> They sit on your phone alone. If Sam adds the same widget to a Lock Screen, that is Sam’s own button on Sam’s own phone, and neither of you can see how the other has arranged things.</p><p>What reaches your partner is a saved entry, nothing earlier. A draft that you open and then close leaves no trace, and the way they hear about your saved entries is whatever they picked in their <a href=\"/features/partner-activity/\">partner activity</a> setting.</p>"
   },
   "tips": {
-    "h2": "Tips for the Lock Screen and Control Center",
+    "h2": "Tips for Lock Screen and Control Center buttons",
     "items": [
-      "They show nothing about you or your money: no chores, no amounts, no score. Only the buttons.",
-      "If you are signed out, EvenUS asks you to sign in first and then carries on where you were.",
-      "Lock Screen widgets need iOS 16 or later. Control Center controls need iOS 18 or later.",
-      "Saying “Hey Siri, tell EvenUS” is another hands-free route. See <a href=\"/features/siri-shortcuts/\">Siri on your iPhone</a>."
+      "Choose the button by the job. Tell EvenUS suits a spoken or typed line, such as an errand or a chore finished. Scan a receipt suits any paper slip in your hand.",
+      "Signed out of EvenUS? The tap still works. You are asked to sign in, and then you land back where you were headed.",
+      "Pair the two places if your phone is new enough: a widget on the Lock Screen for the everyday move, and a Control Center or Action button control for the one you want from anywhere.",
+      "No Lock Screen widget under iOS 16, and no Control Center control under iOS 18. If your phone is older, try <a href=\"/features/siri-shortcuts/\">Siri on your iPhone</a>, which works from iOS 16."
     ]
   },
   "extra": [
     {
-      "h2": "Why do these buttons show nothing about your money?",
-      "html": "<p>A Lock Screen is visible to anyone who glances at your phone, and a figure about how a household shares its work is not something either of you agreed to show them. So the buttons are only buttons. There is no list of chores, no amount and no score on them. The <a href=\"/features/fairness-score/\">household balance</a> stays inside the app.</p>"
+      "h2": "Why can’t the buttons show a chore count or an amount?",
+      "html": "<p>Anyone can read a Lock Screen without unlocking anything. A line saying how many chores are left, or what a household spent, would tell a guest or a stranger something you never agreed to share, so the buttons carry no data at all. There is no chore list, no amount and no score on them. The <a href=\"/features/fairness-score/\">household balance</a> stays inside the app, behind your sign-in.</p><p>The shortcut that does show some of that on a home screen is the <a href=\"/features/home-widget/\">home widget</a>, and even there the figures stay off until you turn them on in Preferences.</p>"
+    },
+    {
+      "h2": "What happens in the first few seconds after a tap?",
+      "html": "<p>Picture the two cases. Tap <em>Tell EvenUS</em> or <em>Speak to EvenUS</em>, and the app opens already listening: say “paid 18 for the pizza” and EvenUS turns the words into an expense draft. Tap <em>Scan a receipt</em>, and the scanner opens, so you point the camera at the slip and the amount, the store and the date fill in.</p><p>In both cases you land on a draft showing EvenUS’s reading of your words or the receipt. Fix whatever is off, then tap Save. Close it instead and nothing is recorded.</p>"
+    },
+    {
+      "h2": "Lock Screen, Control Center or the Action button: which one?",
+      "html": "<p>If you pick up your phone dozens of times a day and see the Lock Screen each time, the widget is the one you will actually use. If you would rather keep the Lock Screen clean and reach for a button only when you need it, Control Center is the tidier home. The Action button is for the person who wants a physical press that skips even the swipe.</p><p>All three open the same two jobs, so the choice is about habit, not capability. Nothing stops you from setting up more than one.</p>"
     }
   ],
   "faqs": [
     {
       "q": "Do the Lock Screen buttons work on Android?",
-      "a": "No. The Lock Screen widgets and Control Center controls are for iPhone. On Android, the home-screen widget has a row of Speak, Scan and Add buttons, and long-pressing the EvenUS icon offers shortcuts."
+      "a": "No, they are an iPhone feature. Android has the home-screen widget with Speak, Scan and Add buttons, and a long press on the EvenUS icon lists shortcuts."
     },
     {
       "q": "Which iPhone software do I need?",
-      "a": "Lock Screen widgets work on iOS 16 and later. Control Center controls, including the one you can put on the Action button, need iOS 18 or later. Older versions can still use the app itself."
+      "a": "Lock Screen widgets work on iOS 16 and later. Control Center controls, including the one you can put on the Action button, need iOS 18 or later. An older iPhone can still use the app itself."
     },
     {
-      "q": "Can someone see my EvenUS data from my Lock Screen?",
-      "a": "No. The Lock Screen and Control Center buttons show no chores, no amounts and no score. They are only buttons that open EvenUS, so nothing about you or your money is visible on a locked phone."
+      "q": "Can a stranger learn something about our money from my Lock Screen?",
+      "a": "No. The widget and the controls are buttons with no chores, amounts or score on them. Someone holding your locked phone sees only a shortcut to open EvenUS."
     },
     {
-      "q": "Does tapping a button save anything?",
-      "a": "No. A button opens EvenUS ready to listen, or with the receipt scanner. You check what it heard or read, and nothing is saved until you tap Save. A draft you close is discarded."
+      "q": "Does tapping a button save an expense?",
+      "a": "Never on its own. A tap opens EvenUS ready to listen or to scan. You review the draft and tap Save, and a draft you close is discarded."
     },
     {
-      "q": "What if I am signed out of EvenUS?",
-      "a": "EvenUS asks you to sign in first, then carries on where you were, so the Speak or Scan you tapped is still waiting for you once you are in."
+      "q": "What if I am signed out of EvenUS when I tap?",
+      "a": "You are asked to sign in first, and then the Speak or Scan you tapped is waiting for you, so a tap on a locked phone is never wasted and nothing you started is lost on the way."
     }
   ],
   "relatedPosts": [
-    "how-to-add-chores",
-    "tracking-shared-expenses",
-    "how-to-offload-your-mental-to-do-list-for-the-week"
+    "how-to-offload-your-mental-to-do-list-for-the-week",
+    "digital-minimalism-for-couples",
+    "shared-to-do-lists-for-couples"
   ]
 }

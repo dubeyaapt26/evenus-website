@@ -3,15 +3,15 @@
   "h1": "Invite your partner: bring them into the household with a message or a code",
   "seoTitle": "How to Invite Your Partner to EvenUS",
   "description": "Bring your partner into your EvenUS household with a message, WhatsApp, their email address or an eight-character code. What they see once they join.",
-  "updated": "2026-10-15",
+  "updated": "2026-12-12",
   "answer": "Invite your partner is how the person who sets up EvenUS first brings the other into the household. Send a message or a WhatsApp with a link and a code, save their email so EvenUS emails them an invite and they join automatically when they sign up, or read out an eight-character code. Every picture in EvenUS compares two people’s week, so this step makes the rest work.",
   "what": {
     "h2": "What does Invite your partner do?",
-    "html": "<p><strong>It joins your partner to the household you set up, so both phones see the same chores, expenses and weekly picture.</strong> On your own, the app can see what you do, and nothing at all about how it is shared. The <a href=\"/features/fairness-score/\">household balance</a> (the fairness score), the weekly picture and <a href=\"/features/thank-you-notes/\">notes between you</a> all wait for the second person.</p><p>The invite screen offers three routes. A message goes wherever you two already talk, with a link and the code. Saving their email sends them an invite from EvenUS, and if they sign up with that address, they are joined straight away instead of landing in an empty account of their own. The code needs nothing at all, and suits two people on the same sofa.</p>"
+    "html": "<p><strong>It joins your partner to the household you set up, so both phones see the same chores, expenses and weekly picture.</strong> On your own, the app can see what you do, and nothing at all about how it is shared. The <a href=\"/features/fairness-score/\">fairness score</a>, also shown as the household balance, along with the weekly picture and <a href=\"/features/thank-you-notes/\">notes between you</a>, all wait for the second person.</p><p>The invite screen offers three routes. A message goes wherever you two already talk, with a link and the code. Saving their email makes EvenUS send them an invite of its own. If they register using exactly that address, they slot into your household at once rather than ending up alone in a blank account. The code needs nothing at all, and suits two people on the same couch.</p>"
   },
   "who": {
     "h2": "Who is Invite your partner for?",
-    "html": "<p>Whoever sets up EvenUS first, and the partner on the receiving end, who may want to know what they are joining before they tap a link. <a href=\"/blog/complete-step-by-step/\">Setting up EvenUS with your partner</a> walks through the first day from both sides.</p>"
+    "html": "<p>Whoever sets up EvenUS first, and the person who gets the link, who may reasonably want to know what they are signing up for before tapping it. <a href=\"/blog/complete-step-by-step/\">Setting up EvenUS with your partner</a> covers day one from the point of view of each of you.</p>"
   },
   "steps": {
     "h2": "How do you invite your partner to EvenUS?",
@@ -19,7 +19,7 @@
     "items": [
       {
         "name": "Open the invite screen",
-        "text": "Open the Us tab, then tap “Invite your partner”."
+        "text": "Go to the Us tab and choose “Invite your partner”."
       },
       {
         "name": "Send a message",
@@ -27,28 +27,28 @@
       },
       {
         "name": "Or save their email",
-        "text": "Under “Or save their email”, type their address and tap “Save it”. EvenUS emails them an invite, and when they sign up with that address, they join automatically, with no code to type."
+        "text": "Under “Or save their email”, type their address and tap “Save it”. EvenUS emails them an invite. Registering with that address is enough to join, so nothing needs typing."
       },
       {
         "name": "Or read out the code",
-        "text": "Under “Or read this out”, read them the eight-character code, or tap it to copy. They enter it after signing up."
+        "text": "Under “Or read this out”, read them the eight-character code, or tap it to copy. They key it in once their own account exists."
       },
       {
         "name": "Check they are in",
-        "text": "Once they join, the screen says “You’re both here.” Until then, you can tap “I’ll do this later” and come back from Us."
+        "text": "The screen changes to “You’re both here.” once they are in. Not ready yet? Tap “I’ll do this later” and return through Us whenever you like."
       }
     ]
   },
   "partner": {
     "h2": "What does your partner see?",
-    "html": "<p><strong>Before they join, your partner sees your message, with the link and the code.</strong> It says you set up the household on EvenUS and that it only works with both of you.</p><p>Once they join, you both see the same household on your own phones. Some things stay yours. Your income after tax is used to work out an income-based split, but your partner sees only your share of what you earn together, as a percentage, never the amount. With <a href=\"/features/personal-spending-privacy/\">Hide my personal spending detail</a> on, your personal purchases show only as an amount.</p>"
+    "html": "<p><strong>Until they join, all your partner has is the message you sent, with its link and code.</strong> It says you set up the household on EvenUS and that it only works with both of you.</p><p>After they join, each phone shows the same household. A few things remain private to you. If you chose an income-based split, EvenUS uses your take-home pay to compute it, yet the other person is shown just the proportion each of you contributes, never your figure. If you switch on <a href=\"/features/personal-spending-privacy/\">Hide my personal spending detail</a>, a purchase marked as just yours appears to them as an amount alone.</p>"
   },
   "tips": {
     "h2": "Tips for an invite that gets accepted",
     "items": [
       "The invite email can land in spam, so a message from you is still the surest way.",
-      "The code has no I, O, 0 or 1, so it survives being read over the phone.",
-      "A code works for seven days. When it has run out, the screen says so: tap New code and send that one."
+      "Letters and digits that look alike (I, O, 0 and 1) are left out of the code, which helps when you read it aloud across a noisy room.",
+      "Each code stays valid for seven days. Once it expires the invite screen tells you, and “New code” gives you a fresh one to pass along."
     ]
   },
   "extra": [
@@ -57,8 +57,8 @@
       "html": "<p>A person can only be in one EvenUS household at a time. If your partner has already set up their own, the link changes nothing. They leave that household first, from Us → Household → Your household → Leave household, and then use your link or code. If a code no longer works, or the household already has two people, the app says so. If something still will not connect, <a href=\"/features/help-feedback/\">Help and feedback</a> lets you ask from inside the app, or write to <a href=\"mailto:support@evenus.app\">support@evenus.app</a>.</p>"
     },
     {
-      "h2": "What happens when someone new joins after a partner left?",
-      "html": "<p>You both start fresh. Before joining, the new person sees “You’ll start fresh together”, and you are told “Someone new starts fresh with you”. The two of you begin with an empty household, and nothing from before is shared with the new partner. Your earlier records stay private to you, read-only, under Us → <a href=\"/features/previous-household/\">Previous household</a>. If the person who left comes back instead, nothing starts again and everything stays as it is. A partner change never starts a new free week.</p>"
+      "h2": "What if the invite is for a new partner after a breakup?",
+      "html": "<p>A newcomer joins a clean slate. They are shown “You’ll start fresh together”, and you get the message “Someone new starts fresh with you”. Old history is not handed over; you can still read your own, privately, under Us → <a href=\"/features/previous-household/\">Previous household</a>. The mirror case is a partner who returns: the household simply carries on as it was. See <a href=\"/features/when-someone-leaves/\">When someone leaves</a> for the leaving side. Swapping partners does not restart the free week either.</p>"
     }
   ],
   "faqs": [
@@ -76,11 +76,11 @@
     },
     {
       "q": "Can my partner see how much I earn?",
-      "a": "Not as an amount. Your income after tax is used to work out an income-based split, but your partner sees only your share of what you earn together, as a percentage. With their own income, they can work out yours from that share, and you can work out theirs."
+      "a": "Not as an amount. Take-home pay feeds the income-based split, but your partner is shown only the percentage each of you contributes. Because they know their own income, that percentage does let them work out yours, and the reverse holds too."
     },
     {
       "q": "Does my partner need their own subscription?",
-      "a": "No. One EvenUS Pro subscription covers both partners in the household. Inviting your partner and joining a household are free, before and after the 7-day free week."
+      "a": "No. One EvenUS Pro subscription covers both partners in the household. Sending an invite and joining cost nothing, whether or not the free week is still running."
     }
   ],
   "relatedPosts": [

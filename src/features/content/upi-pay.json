@@ -1,84 +1,84 @@
 {
   "id": "upi-pay",
-  "h1": "Pay with UPI: even up through Google Pay, PhonePe or any UPI app",
+  "h1": "Pay with UPI: settle shared costs through Google Pay, PhonePe, Paytm or BHIM",
   "seoTitle": "Split Expenses and Pay Your Partner by UPI | EvenUS",
-  "description": "Even up with your partner through any UPI app, with their UPI ID and the rupee amount filled in. How it works, what is shared, and why only a yes counts.",
-  "updated": "2026-10-15",
-  "answer": "Pay with UPI is the UPI option behind the Pay now button in EvenUS, offered in households whose currency is the rupee. When the To even up card shows you as the sender, it opens your UPI app, such as Google Pay, PhonePe, Paytm or BHIM, with your partner’s UPI ID and the amount filled in. You pay with your UPI PIN, and EvenUS records it only if you say it went through.",
+  "description": "For rupee households: EvenUS hands a UPI request with your partner’s UPI ID and the amount to your UPI app. You enter the PIN. A yes records it.",
+  "updated": "2026-12-12",
+  "answer": "Pay with UPI is the UPI route on the Pay now sheet, shown only when the household currency is INR. EvenUS prepares a standard UPI payment request with your partner’s UPI ID, their name, the rupee amount and the note “EvenUS settle up”. Your UPI app opens, you enter your PIN there, and EvenUS records the settlement only after you answer yes.",
   "what": {
     "h2": "What does Pay with UPI do?",
-    "html": "<p><strong>It hands your UPI app everything it needs to pay your partner, so evening up takes a PIN rather than a search and a retyped amount.</strong> Many couples in India already split costs over UPI, but the amount usually comes from a mental note or a chat message. EvenUS works out the figure from your shared expenses and passes it to the app you already use.</p><p>Your partner saves their own UPI ID once. From then on, when the <a href=\"/features/settle-up/\">To even up</a> card shows you as the sender, <a href=\"/features/pay-now/\">Pay now</a> opens a standard UPI payment request with their UPI ID, their name, the amount in rupees and a short note.</p><p>EvenUS never touches the money and never sees your UPI app. When you come back, it asks whether the payment went through, and records it only if you tap yes.</p>"
+    "html": "<p><strong>It lets the UPI app on your phone do the paying while EvenUS supplies the numbers.</strong> Many Indian couples already move small sums to each other over UPI, but the amount often comes from a WhatsApp message or a rough memory of who bought what. EvenUS replaces that with the figure on the “To even up” card.</p><p>Say Priya paid the maid, the milk subscription and the broadband, and Rohan covered the grocery run. The card shows Rohan sending 2,140 rupees. He taps “Pay now”, his phone offers its UPI apps, and the request already carries Priya’s UPI ID and that exact amount.</p><p>The money moves entirely between your bank and hers. When Rohan returns to EvenUS, one question appears, and the <a href=\"/features/settle-up/\">settlement</a> is written down only if he taps yes.</p>"
   },
   "who": {
     "h2": "Who is Pay with UPI for?",
-    "html": "<p>Rupee households where you both use Google Pay, PhonePe, Paytm or another UPI app, and settle shared costs between your own accounts. It suits couples who square up often, because each payment is a few taps.</p>"
+    "html": "<p>Households whose currency is the rupee, where each partner has a bank account linked to a UPI app. It suits couples who settle every week or after a festival month of heavy spending, because the PIN step is the only manual part. Couples who prefer a card, cash or a bank transfer can ignore the button and use “Record a payment” instead.</p>"
   },
   "steps": {
-    "h2": "How do you pay your partner by UPI in EvenUS?",
-    "intro": "The partner being paid saves their UPI ID; the sending partner taps “Pay now”, then “Pay with UPI”, pays in their UPI app and confirms on return.",
+    "h2": "How do you pay your partner through UPI in EvenUS?",
+    "intro": "The person getting paid adds a UPI ID once; the sender opens Pay now from the To even up card, completes the payment in a UPI app and tells EvenUS how it went.",
     "items": [
       {
-        "name": "Save the UPI ID",
-        "text": "The person being paid opens Us → Your details → “Your payment details”, enters their UPI ID (it looks like name@bank) and taps Save."
+        "name": "Add the UPI ID",
+        "text": "The person being paid opens Us → You → “Your payment details” and types their UPI ID, which looks like name@bank, then taps Save."
       },
       {
-        "name": "Tap Pay now",
-        "text": "On Money, when the “To even up” card shows you as the sender, tap “Pay now”, then “Pay with UPI” if there’s a choice."
+        "name": "Open Pay now",
+        "text": "On Money, with the “To even up” card showing you as the sender, tap “Pay now”. Pick “Pay with UPI” when more than one method is saved."
       },
       {
-        "name": "Pay in your UPI app",
-        "text": "Your phone offers your UPI apps. Pick one, check the name and amount there, then pay with your UPI PIN as usual."
+        "name": "Choose the UPI app",
+        "text": "Your phone lists the UPI apps installed on it. Pick one, glance at the payee name it shows, and compare the rupee amount with the card."
       },
       {
-        "name": "Confirm back in EvenUS",
-        "text": "Back in EvenUS, answer “Did the payment go through?”. Only a yes records it, and the To even up card updates on both phones."
+        "name": "Enter the PIN, then answer",
+        "text": "Approve with your UPI PIN in that app. Back in EvenUS, answer “Did the payment go through?”. Only yes updates the card on both phones."
       }
     ]
   },
   "partner": {
-    "h2": "What does your partner see, and who can see your UPI ID?",
-    "html": "<p><strong>Your UPI ID is used for one thing: the payment link your partner uses to pay you.</strong> When they pay, their UPI app shows your UPI ID and the name registered with your bank, as it would for any payment. EvenUS does not show it anywhere else.</p><p>Each of you can add or change only your own UPI ID, so your partner cannot redirect where your money goes. Once a payment is recorded, you both see the card clear and the payment listed under Expenses as evening up, not as household spending.</p>"
+    "h2": "Who sees the UPI ID?",
+    "html": "<p><strong>The ID exists in EvenUS so your partner can build a request to you, and for nothing else.</strong> Their UPI app will show your ID and the name your bank registered, which is standard for any UPI payment. EvenUS itself does not print it on any screen your partner browses.</p><p>Only you can edit your own entry, so there is no way for someone else to point your repayments at a different account. After the settlement is logged, the card disappears for both of you and a line appears under Expenses marked as evening up.</p>"
   },
   "tips": {
-    "h2": "Tips for evening up over UPI",
+    "h2": "UPI tips for evening up",
     "items": [
-      "A typo in a UPI ID is caught by your UPI app, which shows the registered name before anything moves. If the name looks wrong, stop there.",
-      "The payment note reads “EvenUS settle up”, so it is easy to spot in your bank statement or UPI history.",
-      "If you change your mind in the UPI app, come back and tap “Not yet”. The card stays as it was.",
-      "Paid from another app, in cash, only part of it, or on another day? Use “Record a payment” afterwards, where you can change the amount and the day before tapping Save."
+      "Look at the payee name your UPI app displays before typing the PIN. A mismatch usually means a typo in the saved ID, and you can stop right there.",
+      "The note on the request reads “EvenUS settle up”, which makes these payments easy to find when you scan your bank statement or UPI history later.",
+      "Closed the UPI app without paying? Tap “Not yet” when EvenUS asks; the card stays as it was.",
+      "Sent part now and the rest on Sunday? Tap “Not yet”, then “Record a payment”, and enter each amount with its own day."
     ]
   },
   "country": {
-    "h2": "Does Pay with UPI work outside India?",
-    "html": "<p>Only for households whose currency is INR. A UPI amount is always in rupees, so sending a pound or dollar figure as rupees would be a different payment altogether. The UPI field on “Your payment details” appears only in rupee households.</p><p>Couples elsewhere can use <a href=\"/features/pay-now/\">Pay now</a> with PayPal, a bank payment link, or <a href=\"/features/venmo-pay/\">Venmo</a> in the US.</p>"
+    "h2": "Why is UPI limited to rupee households?",
+    "html": "<p>A UPI request is always written in rupees, so EvenUS offers it only when the household currency is INR. Showing it for a dollar or euro balance would send a different sum than the one on the card. The UPI field under “Your payment details” appears for the same households only.</p><p>Couples in other currencies have <a href=\"/features/venmo-pay/\">Venmo</a> in the US, or the options listed on <a href=\"/features/pay-now/\">Pay now</a>.</p>"
   },
   "extra": [
     {
-      "h2": "What exactly does EvenUS hand to the UPI app?",
-      "html": "<p>A standard UPI payment request, the same kind a store’s QR code produces. It holds your partner’s UPI ID, their name, the amount in rupees, the currency, and the note “EvenUS settle up”. It holds nothing about you, your bank or your shared expenses. Your UPI app shows who you are paying and how much, and asks for your PIN. EvenUS is not part of the payment, which is why it asks you afterwards rather than claiming to know.</p>"
+      "h2": "What does the UPI request contain?",
+      "html": "<p>Five fields, nothing more: your partner’s UPI ID, their name (shortened to 40 characters if needed), the amount with two decimals, the currency INR, and the note “EvenUS settle up”. It carries nothing about your bank, your balance or your list of shared expenses. Your UPI app does the rest: it shows the payee, asks for your PIN and talks to the banks. Because EvenUS sits outside that conversation, it cannot know the result and asks you instead.</p>"
     }
   ],
   "faqs": [
     {
-      "q": "Which UPI apps work with EvenUS?",
-      "a": "Any UPI app on your phone that opens a standard UPI payment request, such as Google Pay, PhonePe, Paytm or BHIM. You pay in the one you choose with your usual UPI PIN."
+      "q": "Which apps can receive the request?",
+      "a": "Any UPI app on the phone that handles a standard request, for example Google Pay, PhonePe, Paytm or BHIM. Your phone shows the ones you have."
     },
     {
-      "q": "Does EvenUS see my UPI PIN or bank details?",
-      "a": "No. You enter your PIN in your own UPI app, never in EvenUS. EvenUS only stores your partner’s UPI ID to build the payment request, and it never connects to a bank."
+      "q": "Does EvenUS ever see my PIN?",
+      "a": "No. The PIN goes into your UPI app only. EvenUS never links to a bank account, and it keeps just your partner’s UPI ID for building the request."
     },
     {
-      "q": "Why is Pay with UPI missing on my phone?",
-      "a": "It appears only when your household currency is INR and the partner being paid has saved a valid UPI ID under Your payment details. It also only shows on the sending phone, when the To even up card names you as the sender."
+      "q": "Why can’t I find the UPI option?",
+      "a": "It needs an INR household, a valid UPI ID saved by the person being paid, and a To even up card that makes you the sender. The phone that is receiving never shows it."
     },
     {
-      "q": "What if the name in my UPI app looks wrong?",
-      "a": "Stop before entering your PIN. Your UPI app shows the name registered to the UPI ID, so a different name usually means a typo. Come back, tap Not yet, and ask your partner to check their UPI ID under Your payment details."
+      "q": "The name in my UPI app is not my partner’s. What now?",
+      "a": "Stop before entering the PIN. The app displays whoever owns that ID, so a different name points to a typo. Tap “Not yet” in EvenUS and ask your partner to recheck the ID saved under Your payment details."
     }
   ],
   "relatedPosts": [
+    "income-proportional-bill-splitting",
     "how-to-split-bills",
-    "manage-household-finances-without-a-joint-bank-account",
-    "income-proportional-bill-splitting"
+    "yours-mine-and-ours-bank-accounts"
   ]
 }

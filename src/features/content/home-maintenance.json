@@ -3,7 +3,7 @@
   "h1": "Home maintenance: the jobs a home needs now and then, timed for your seasons",
   "seoTitle": "Home Maintenance Checklist for Couples: EvenUS",
   "description": "A seasonal home maintenance checklist for your kind of home, from smoke alarms to gutters. Each job becomes a shared chore that turns up in its month.",
-  "updated": "2026-10-15",
+  "updated": "2026-12-12",
   "answer": "Home maintenance in EvenUS is a checklist of the jobs a home needs now and then, such as testing smoke alarms, changing filters and clearing gutters. It follows your kind of home, whether you own or rent, and your hemisphere. Each job you keep becomes an ordinary chore with its month and an owner, so it turns up when it comes around and stays quiet the rest of the year.",
   "what": {
     "h2": "What does Home maintenance do?",
@@ -27,7 +27,7 @@
       },
       {
         "name": "Add the jobs you want",
-        "text": "Tap “Add” on a job. Under “Who looks after it?” choose one of you or “Either of you”, adjust the minutes, the month and how often if you like, add a rough cost if you want, and tap “Add to chores”."
+        "text": "Tap “Add” on a job. Answer “Who looks after it?” with a person or “Either of you”. Change the minutes, the month and the frequency if needed, add an approximate cost if you like, and tap “Add to chores”."
       },
       {
         "name": "Add anything missing",
@@ -40,8 +40,8 @@
     ]
   },
   "partner": {
-    "h2": "What does your partner see?",
-    "html": "<p><strong>Your partner sees the same checklist and the same chores.</strong> A job set to “Either of you” can be done by either of you, and whoever taps Done is the one it is logged for, with the real time they put in. A job given to one person shows as theirs. Reminders go to the person who owns the job, never from one partner to the other. Removing a job archives the chore, and anything already logged stays.</p>"
+    "h2": "What does your partner see on the maintenance list?",
+    "html": "<p><strong>The checklist and its chores are identical on both phones.</strong> A job set to “Either of you” can be done by either of you, and whoever taps Done is the one it is logged for, with the real time they put in. A job given to one person shows as theirs. Reminders reach whoever owns the job; they are never a message from one partner to the other. Removing a job archives the chore, and anything already logged stays.</p>"
   },
   "tips": {
     "h2": "Tips for keeping on top of house jobs",
@@ -49,7 +49,8 @@
       "Each job becomes an ordinary chore with its month. It turns up when it comes around and stays quiet the rest of the year.",
       "Turn on “Snowy winters” if your winters freeze, to add the pipe and snow jobs.",
       "Give each job one owner where you can. “Either of you” is fine for quick jobs, but bigger ones tend to happen when someone holds them.",
-      "Use “Rough cost each time” for jobs that need a professional, like a chimney sweep. A yearly cost can also go in <a href=\"/features/regular-bills/\">Regular bills</a>."
+      "Use “Rough cost each time” for jobs that need a professional, like a chimney sweep. A yearly cost can also go in <a href=\"/features/regular-bills/\">Regular bills</a>.",
+      "Do the seasonal jobs together once, such as the autumn gutter check, and note the real minutes so next year's estimate is honest."
     ]
   },
   "country": {
@@ -59,7 +60,7 @@
   "extra": [
     {
       "h2": "Why does each job become a chore instead of a to-do?",
-      "html": "<p>A to-do list keeps every job in view all year, which mostly teaches you to ignore it. Making each job a chore with its month means the gutters appear in their month and not before. When it is done, the real time you put in counts in your housework and in the <a href=\"/features/fairness-score/\">household balance</a>. Noticing what needs fixing is the Home upkeep area in <a href=\"/features/mental-load-map/\">Who keeps track of what</a>.</p>"
+      "html": "<p>A to-do list keeps every job in view all year, which mostly teaches you to ignore it. Making each job a chore with its month means the gutters appear in their month and not before. When it is done, the real time you put in counts in your housework and in the <a href=\"/features/fairness-score/\">household balance</a>. Spotting what needs fixing falls under the Home upkeep area of <a href=\"/features/mental-load-map/\">Who keeps track of what</a>.</p>"
     }
   ],
   "faqs": [
@@ -69,7 +70,7 @@
     },
     {
       "q": "Can I add my own maintenance jobs?",
-      "a": "Yes. Tap Add your own, describe what needs doing, choose who looks after it, how often and which month, and save it. It becomes a chore just like the built-in jobs."
+      "a": "Yes. Use Add your own: say what needs doing, who looks after it, how often and in which month, then save. It becomes a chore just like the built-in jobs."
     },
     {
       "q": "Does the cost of a job become a shared expense?",
@@ -78,11 +79,15 @@
     {
       "q": "Can my partner and I share maintenance jobs?",
       "a": "Yes. Set a job to Either of you and whichever of you does it taps Done and puts in the time. You both see the same checklist and the same chores."
+    },
+    {
+      "q": "Is a landlord check only for renters?",
+      "a": "Yes. Renters get a landlord check on their list, while owners see jobs such as the water heater instead, so each household is only shown the checks that can apply to its own home."
     }
   ],
   "relatedPosts": [
-    "the-one-who-books-everything",
     "invisible-labor-checklist",
-    "how-to-add-chores"
+    "ultimate-mental-load-checklist-partners",
+    "the-digital-co-ceo"
   ]
 }

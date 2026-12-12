@@ -3,11 +3,11 @@
   "h1": "Parental leave: your leave dates, so the week is counted as it really is",
   "seoTitle": "Parental Leave and Sharing the Load With a New Baby",
   "description": "Add your parental leave dates and how much you still work, and EvenUS counts paid work and baby care as they really are, not as a usual working week.",
-  "updated": "2026-10-15",
+  "updated": "2026-12-12",
   "answer": "Parental leave in EvenUS is where each partner adds their own leave: the first and last day, how much they are still working and how much pay continues. During those dates, EvenUS counts paid work as what you actually do and counts the children’s care where each of you is at home, so a week at home with a baby is never read as a free week.",
   "what": {
     "h2": "What does Parental leave do?",
-    "html": "<p><strong>It stops EvenUS reading a week of leave as either a full working week or a week of spare time.</strong> Without it, the app would assume you still work your usual paid hours, and once those hours were removed it could look as if the parent at home had forty hours to themselves.</p><p>With your leave added, paid work and the travel that goes with it count at the share you are still working, across the days of leave. The background care estimate is counted where people are at home, in proportion to the hours each of you is not at work. With a baby under one, the waking hours you spend alone with them while your partner is at work count as care for you. Care either of you logs still counts for whoever did it.</p><p>This shapes the time side of the <a href=\"/features/fairness-score/\">household balance</a> and <a href=\"/features/time-of-your-own/\">Time of your own</a>, where a note names who is on leave that week. Leave is never described as time off.</p>"
+    "html": "<p><strong>It stops EvenUS reading a week of leave as either a full working week or a week of spare time.</strong> Without it, the app would assume you still work your usual paid hours, and once those hours were removed it could look as if the parent at home had forty hours to themselves.</p><p>With your leave added, paid work and the travel that goes with it count at the share you are still working, across the days of leave. The background care estimate is counted where people are at home, in proportion to the hours each of you is not at work. With a baby under one, the waking hours you spend alone with them while your partner is at work count as care for you. Care either of you logs still counts for whoever did it.</p><p>This feeds the time half of the <a href=\"/features/fairness-score/\">household balance</a> and <a href=\"/features/time-of-your-own/\">Time of your own</a>, where a note names who is on leave that week. Leave is never described as time off.</p>"
   },
   "who": {
     "h2": "Who is Parental leave for?",
@@ -15,7 +15,7 @@
   },
   "steps": {
     "h2": "How do you add parental leave in EvenUS?",
-    "intro": "Open Us, go to Household, then Parental leave, tap “Add my leave”, set the dates, how much you are still working and the pay continuing, and tap “Save”.",
+    "intro": "In Us, choose Household and then Parental leave. Tap “Add my leave”, fill in the dates, how much you will still work and the pay that continues, then tap “Save”.",
     "items": [
       {
         "name": "Open Parental leave",
@@ -36,8 +36,8 @@
     ]
   },
   "partner": {
-    "h2": "What does your partner see?",
-    "html": "<p><strong>Your partner sees your leave on the timeline: the dates, how much you are working and the pay continuing.</strong> Each of you adds your own leave, and only the person on leave changes their own dates.</p><p>Pay continuing is there so you both have the same picture of the months ahead. It is never used in the household balance.</p>"
+    "h2": "How does your partner see your leave?",
+    "html": "<p><strong>The timeline shows your partner your leave: its dates, your working level and the pay that carries on.</strong> Each of you adds your own leave, and only the person on leave changes their own dates.</p><p>Pay continuing is there so you both have the same picture of the months ahead. It is never used in the household balance.</p>"
   },
   "tips": {
     "h2": "Tips for leave with a new baby",
@@ -46,7 +46,8 @@
       "Pay continuing is shown on the timeline only. It never changes a score.",
       "Add your baby under <a href=\"/features/children/\">Children</a> with their date of birth. On-call hours apply only to a child under one.",
       "Planning a phased return? Add it as its own plan from the day you go back, after a plan at 0% for full leave. The timeline shows both.",
-      "If you remove a plan, the weeks it covered go back to your usual hours. Edit the dates instead if they only moved."
+      "If you remove a plan, the weeks it covered go back to your usual hours. Edit the dates instead if they only moved.",
+      "Add leave as soon as the dates are known, even if rough, and edit them later; the timeline is more useful early than perfect."
     ]
   },
   "extra": [
@@ -71,6 +72,10 @@
     {
       "q": "Can I record a phased return to work?",
       "a": "Yes. Pick 50% under Still working, or tap Other and type any share from 0 to 100, for the dates of your phased return. Add it as a separate plan after your full leave so the timeline shows each stage."
+    },
+    {
+      "q": "Can both of us add leave at the same time?",
+      "a": "Yes. Each of you adds your own, and the timeline shows both, so overlapping weeks are visible at a glance."
     }
   ],
   "relatedPosts": [

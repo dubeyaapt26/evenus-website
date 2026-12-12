@@ -3,15 +3,15 @@
   "h1": "Siri and Shortcuts: add to EvenUS by voice on iPhone",
   "seoTitle": "Siri Shortcuts for Chores and Expenses: EvenUS",
   "description": "Say Hey Siri, tell EvenUS, then the details, and EvenUS opens with it filled in for you to check. Reminders and chores by voice too, on iOS 16 or later.",
-  "updated": "2026-10-15",
+  "updated": "2026-12-12",
   "answer": "Siri and Shortcuts let you add things to EvenUS by voice on iPhone. Say “Hey Siri, tell EvenUS”, and when Siri asks, say the details, like “I paid 30 for groceries”. EvenUS opens with the draft filled in for you to check and save. You can also add a reminder or open your chores the same way. It works on iOS 16 or later with no setup.",
   "what": {
     "h2": "What can Siri do in EvenUS?",
-    "html": "<p><strong>Siri opens EvenUS with what you said already filled in, so adding an expense, a chore or a reminder takes a sentence instead of a form.</strong></p><p>There are three things to ask for. “Tell EvenUS” takes any line <a href=\"/features/quick-add/\">Tell EvenUS</a> understands, such as an expense, a chore you did or a shopping item. “Add a reminder in EvenUS” turns what you say into a <a href=\"/features/household-reminders/\">reminder</a>. “Show my chores in EvenUS” opens Chores.</p><p>Siri never saves anything itself. Every request opens the app at a draft you check, with any guessed details flagged, and nothing is recorded until you tap Save.</p>"
+    "html": "<p><strong>Siri is the hands-free way in: you talk, and EvenUS opens with your words already worked into a draft.</strong> That is useful when both hands are busy and typing is out.</p><p>Three requests are built in. “Tell EvenUS” accepts any line the <a href=\"/features/quick-add/\">Tell EvenUS</a> field would, so an expense, a chore you finished or a shopping item all work. “Add a reminder in EvenUS” takes what and when, and prepares a <a href=\"/features/household-reminders/\">reminder</a>. “Show my chores in EvenUS” simply opens the Chores tab.</p><p>Siri is only the messenger. It never writes anything into EvenUS, and each request ends at a draft that waits for your Save.</p>"
   },
   "who": {
-    "h2": "Who is Siri for in EvenUS?",
-    "html": "<p>For iPhone users who would rather say it than type it: at the till, in the kitchen, in the car with the phone in its holder. There is nothing to set up. The phrases work as soon as EvenUS is installed on an iPhone with iOS 16 or later, and the same actions appear in the Shortcuts app for anyone who likes building their own.</p>"
+    "h2": "Who should use Siri with EvenUS?",
+    "html": "<p>Drivers with the phone in a holder, cooks with flour on their fingers, parents carrying a toddler and a bag at the register. If saying it beats typing it, Siri is the route. There is no setup: the phrases are ready once EvenUS is on an iPhone running iOS 16 or later, and the same actions show up in the Shortcuts app for people who like to build their own.</p>"
   },
   "steps": {
     "h2": "How do you use Siri with EvenUS?",
@@ -27,11 +27,11 @@
       },
       {
         "name": "Check it and save",
-        "text": "EvenUS opens with it filled in. Check the amount, the payer and anything flagged as a guess, then tap Save."
+        "text": "EvenUS opens with it filled in. Look over the amount, the payer and anything marked as a guess, then tap Save."
       },
       {
         "name": "Add a reminder the same way",
-        "text": "Say “Hey Siri, add a reminder in EvenUS”, then what and when, like “book the dentist on Friday”. Check the reminder that opens and save it."
+        "text": "Say “Hey Siri, add a reminder in EvenUS”, then what and when, like “book the dentist on Friday”. Review the reminder that opens and save it."
       },
       {
         "name": "Open your chores",
@@ -40,53 +40,58 @@
     ]
   },
   "partner": {
-    "h2": "What does your partner see?",
-    "html": "<p><strong>Whatever you save, like anything added by hand.</strong> An expense you dictated and saved appears on their phone exactly as if you had typed it, with no mark that Siri was involved.</p><p>Because Siri itself saves nothing, a misheard sentence never reaches your partner. If Siri writes “13” where you said “30”, you see it on the draft and fix it before tapping Save. Opening your chores with Siri only opens your own phone’s Chores tab; it sends your partner nothing.</p>"
+    "h2": "Does your partner hear about what you dictated?",
+    "html": "<p><strong>Only once you save it.</strong> A $42 pharmacy run that you dictated in the car and saved at the next red light shows up for Sam like any other expense, with no sign that Siri was involved.</p><p>Since Siri writes nothing on its own, a mishearing stays on your screen. If “13” was heard when you said “30”, the draft shows it and you correct it before Save. The chores request only opens your own Chores tab and tells your partner nothing.</p>"
   },
   "tips": {
-    "h2": "Tips for using Siri with EvenUS",
+    "h2": "Tips for talking to EvenUS through Siri",
     "items": [
-      "Say the details as a second turn, after Siri asks. Said in one sentence, “Hey Siri, tell EvenUS I paid 30 for groceries” does not reach EvenUS, because Siri cannot carry free text in the opening phrase.",
-      "In the Shortcuts app the same actions take text, so you can build Dictate Text → Tell EvenUS, or put it on the Action button on iPhones that have one.",
+      "Give the details as a second turn, once Siri asks. Said in a single sentence, “Hey Siri, tell EvenUS I paid 30 for groceries” will not reach EvenUS, because Siri can’t carry free text in the opening phrase.",
+      "In the Shortcuts app the same actions accept text, so you can assemble Dictate Text → Tell EvenUS, or place it on the Action button.",
       "“Add to EvenUS”, “Log something in EvenUS” and “What are my chores in EvenUS” work too. Siri also understands “Even us”.",
-      "On iPhone with iOS 17 or later, a Wallet automation can also offer each <a href=\"/features/apple-pay-capture/\">Apple Pay payment</a> for you to add to shared."
+      "Speak in whole phrases, such as “paid 55 for the vet yesterday”, because the draft is only as good as the words Siri writes down.",
+      "Paying with Apple Pay? A separate iOS 17 route can offer each payment for you to add: see <a href=\"/features/apple-pay-capture/\">Apple Pay capture</a>."
     ]
   },
   "country": {
-    "h2": "Which iPhones and languages does it work with?",
-    "html": "<p>Siri and Shortcuts in EvenUS need an iPhone with iOS 16 or later. There is nothing to switch on. On Android, the equivalent is long-pressing the app icon, covered in <a href=\"/features/android-shortcuts/\">Android shortcuts</a>.</p><p>In India, Siri runs in English (India), so start with the English phrases. EvenUS reads the words that follow in English or Hinglish, as Siri writes them down, so “grocery ke liye 300 diye” works as well as “paid 300 for groceries”.</p>"
+    "h2": "Which phones and regions does Siri work with?",
+    "html": "<p>An iPhone with iOS 16 or later, and nothing to switch on. Android phones use a different route, the long-press menu on the app icon, described under <a href=\"/features/android-shortcuts/\">Android shortcuts</a>.</p><p>In India, Siri runs in English (India), so start with the English phrases. EvenUS reads the words that follow in English or Hinglish, as Siri writes them down, so “grocery ke liye 300 diye” works as well as “paid 300 for groceries”.</p>"
   },
   "extra": [
     {
-      "h2": "Why can’t you say it all in one sentence?",
-      "html": "<p>Apple only lets the opening phrase of an app’s Siri shortcut contain fixed words, not anything free-form you might say. So “Hey Siri, tell EvenUS” is what starts the action, and Siri then asks for the details as a second turn. It feels like a pause at first, but it means the words reach EvenUS whole. If you would rather say it in one go, the Shortcuts app lets you build your own Dictate Text → Tell EvenUS shortcut with whatever name you like.</p>"
+      "h2": "Why does Siri ask for the details separately?",
+      "html": "<p>Siri only lets the opening phrase of an app’s shortcut contain fixed words, not anything free-form. “Hey Siri, tell EvenUS” starts the action, and Siri then asks for the content as its own question. It feels like a pause at first, yet it means your sentence reaches EvenUS whole. If you would rather say everything in one go, the Shortcuts app lets you build a Dictate Text → Tell EvenUS shortcut under any name you like.</p>"
+    },
+    {
+      "h2": "A hands-free example from start to finish",
+      "html": "<p>You have just filled the car with gas and the phone is in its holder. “Hey Siri, tell EvenUS.” Siri asks what you would like to tell EvenUS, and you say “I paid 48 for gas”. When you park, EvenUS is open on a draft with 48 as the amount and you as the payer, with anything guessed marked. One tap on Save, and it counts. If Siri heard it wrong, you fix the amount first, so nothing wrong ever gets saved.</p>"
     }
   ],
   "faqs": [
     {
       "q": "Can I add an expense to EvenUS with Siri?",
-      "a": "Yes. Say “Hey Siri, tell EvenUS”, and when Siri asks, say something like “I paid 30 for groceries”. EvenUS opens with the expense filled in for you to check, and nothing is saved until you tap Save."
+      "a": "Yes. Say “Hey Siri, tell EvenUS”, and when Siri asks, say something like “I paid 30 for groceries”. EvenUS opens with the expense drafted, and it counts only after you tap Save."
     },
     {
-      "q": "Does Siri save things to EvenUS without asking me?",
-      "a": "No. Siri only opens EvenUS with a draft. Nothing is recorded, and nothing reaches your partner, until you check the draft and tap Save yourself, so a misheard word can always be fixed first."
+      "q": "Does Siri record things in EvenUS by itself?",
+      "a": "No. Siri opens EvenUS at a draft, and nothing is recorded or shown to your partner until you review it and tap Save, so a misheard word can always be fixed."
     },
     {
-      "q": "Do I need to set up Siri shortcuts for EvenUS?",
-      "a": "No. The phrases work as soon as EvenUS is installed on an iPhone with iOS 16 or later. You only need the Shortcuts app if you want to build your own, such as Dictate Text then Tell EvenUS."
+      "q": "Do I have to set up Siri shortcuts for EvenUS first?",
+      "a": "No. The phrases work once EvenUS is installed on an iPhone with iOS 16 or later. The Shortcuts app is for building your own variation, such as Dictate Text then Tell EvenUS."
     },
     {
       "q": "Is Tell EvenUS an AI assistant?",
-      "a": "No. Tell EvenUS reads your words with fixed rules that run on your phone, offline, with no AI model. Siri turns your speech into text, and EvenUS shows you what it understood before anything is saved."
+      "a": "No. Siri converts your voice to text, and EvenUS reads that text with fixed rules on your phone, offline, with no AI model. You see what it understood before saving."
     },
     {
-      "q": "Does EvenUS work with Siri on Android or Google Assistant?",
+      "q": "Does this exist for Android or Google Assistant?",
       "a": "Siri is iPhone only. On Android, long-press the EvenUS icon for Tell EvenUS, Add expense, Add reminder or My chores, and Google Assistant can open EvenUS by voice."
     }
   ],
   "relatedPosts": [
+    "the-one-who-books-everything",
     "how-to-add-chores",
-    "tracking-shared-expenses",
-    "the-one-who-books-everything"
+    "best-chore-tracking-apps"
   ]
 }

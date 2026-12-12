@@ -3,7 +3,7 @@
   "h1": "Private check-in: two questions about how the week felt, for you alone",
   "seoTitle": "Private Weekly Check-In for Couples | EvenUS",
   "description": "Two sliders a week: how fair the week felt and how it went overall. Only you ever see your answers, and your partner cannot read them, by design.",
-  "updated": "2026-10-15",
+  "updated": "2026-12-12",
   "answer": "The private check-in in EvenUS is two quick questions you answer once a week: how fair the week felt to you, and how your week was overall. You answer with two sliders that show no numbers. Only you ever see your answers. Your partner cannot read them, and the server's security rules enforce that, not only the app.",
   "what": {
     "h2": "What does the private check-in do?",
@@ -36,7 +36,7 @@
     ]
   },
   "partner": {
-    "h2": "What does your partner see?",
+    "h2": "Can your partner read your check-in?",
     "html": "<p><strong>Nothing.</strong> Your partner can never read your answers, and that is enforced by the server's rules, not only by the app hiding them. There is no indicator telling them whether you checked in this week, and your answers aren't in your partner's <a href=\"/features/data-export/\">data export</a> either. Your own export includes them, for you alone.</p><p>If you leave the household, your check-ins leave with you rather than staying with the household's history. More on how EvenUS handles private records is on the <a href=\"/privacy/\">privacy page</a>.</p>"
   },
   "tips": {
@@ -77,7 +77,7 @@
     },
     {
       "q": "Is the private check-in part of EvenUS Pro?",
-      "a": "Yes. It is included in the 7-day free week and then part of EvenUS Pro. Anything you have already recorded stays readable and exportable with or without a subscription."
+      "a": "Yes. You can use it during the free week; afterward it needs EvenUS Pro. Whatever you have already recorded can still be read and exported either way."
     }
   ],
   "relatedPosts": [

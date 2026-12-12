@@ -3,7 +3,7 @@
   "h1": "Childcare: the cost and the drop-offs, shared and counted",
   "seoTitle": "Split Childcare Costs and School Drop-offs as a Couple",
   "description": "Add daycare, a nanny or a camp once in EvenUS: the cost becomes a shared regular bill, and drop-off and pick-up become chores for whoever does them.",
-  "updated": "2026-10-15",
+  "updated": "2026-12-12",
   "answer": "Childcare in EvenUS is where a couple sets up daycare, a nanny, a babysitter, an after-school club or a camp once. Its cost becomes a regular bill, shared the way each child’s costs are, and drop-off and pick-up become chores on the days the children go. Whoever does a run gets the credit, whatever their relationship to the child.",
   "what": {
     "h2": "What does Childcare do?",
@@ -15,11 +15,11 @@
   },
   "steps": {
     "h2": "How do you set up childcare in EvenUS?",
-    "intro": "Open Us, go to Household, then Childcare, tap “Add childcare”, fill in the provider, cost and days, choose who usually does drop-off and pick-up, and tap “Save”.",
+    "intro": "From Us, move to Household and Childcare, tap “Add childcare”, enter the provider, the cost and the days, say who normally handles drop-off and pick-up, and press “Save”.",
     "items": [
       {
         "name": "Add your children first",
-        "text": "Childcare is linked to the children you have added. If you have not added them yet, tap “Add children” on the Childcare screen."
+        "text": "This feature needs a child on file first. If you have not added them yet, tap “Add children” on the Childcare screen."
       },
       {
         "name": "Open Childcare",
@@ -40,8 +40,8 @@
     ]
   },
   "partner": {
-    "h2": "What does your partner see?",
-    "html": "<p><strong>Your partner sees the childcare, its regular bill, and the drop-off and pick-up chores on Chores.</strong> The runs show who usually does each one, and either of you can check a run off when you do it.</p><p>After the last day, or when you tap “Stop this childcare”, its regular bill and its drop-off and pick-up chores stop. Past expenses and logs stay, so the weeks you used it still count as they were.</p>"
+    "h2": "What do both parents see for childcare?",
+    "html": "<p><strong>Both phones show the childcare entry, its regular bill, and the drop-off and pick-up chores on Chores.</strong> Each run names its usual driver, and whichever of you actually does it can tick it off.</p><p>After the last day, or when you tap “Stop this childcare”, its regular bill and its drop-off and pick-up chores stop. Everything already spent or logged is kept, which means earlier weeks are not rewritten.</p>"
   },
   "tips": {
     "h2": "Tips for sharing childcare",
@@ -50,7 +50,8 @@
       "Whoever does a drop-off or pick-up gets the credit, whatever their relationship to the child. Check it off when you do it, even if it was not yours.",
       "Choose Not a chore for a run that does not need anyone, such as a nanny who comes to the house.",
       "A summer camp with a known end? Pick its last day when you add it, and nothing needs stopping by hand.",
-      "Childcare is picked out in the <a href=\"/features/tax-year-summary/\">tax year summary</a>, which helps if your country offers childcare relief."
+      "Childcare is picked out in the <a href=\"/features/tax-year-summary/\">tax year summary</a>, which helps if your country offers childcare relief.",
+      "If the provider's invoice changes in September, edit the childcare entry rather than adding a new one, so the regular bill and the runs stay linked."
     ]
   },
   "extra": [
@@ -70,17 +71,21 @@
     },
     {
       "q": "What happens when childcare ends?",
-      "a": "If you picked a last day, the bill and the drop-off and pick-up chores stop on their own after it. Otherwise tap Stop this childcare. Either way, past expenses and logs stay, so the weeks you used it keep their numbers."
+      "a": "If you picked a last day, the bill and the drop-off and pick-up chores stop on their own after it. Otherwise tap Stop this childcare. Either way, spending and logged runs remain, so those weeks keep their figures."
     },
     {
       "q": "Can a step-parent get credit for pick-ups?",
       "a": "Yes. Whoever does a drop-off or pick-up gets the credit, whatever their relationship to the child. Family shape can change who pays for a child, never how the work is counted."
+    },
+    {
+      "q": "Is childcare the same as adding a child?",
+      "a": "No. Adding a child records who they are and how their costs are shared; childcare then adds a provider, a bill and the drop-off and pick-up runs on top of that."
     }
   ],
   "relatedPosts": [
     "new-parents-guide",
     "how-to-balance-the-mental-load-when-both-partners-work-full-time",
     "step-parenting-fair-chore-and-finance-division-without-drama",
-    "how-to-add-chores"
+    "using-the-live-calculator"
   ]
 }

@@ -3,7 +3,7 @@
   "h1": "Android shortcuts: long-press EvenUS to add things in one tap",
   "seoTitle": "Android App Shortcuts for EvenUS: Long-Press to Add",
   "description": "Long-press the EvenUS icon on Android to jump straight to Tell EvenUS, Add expense, Add reminder or My chores. Nothing is saved until you tap Save.",
-  "updated": "2026-10-14",
+  "updated": "2026-12-12",
   "answer": "Android shortcuts in EvenUS are the options you see when you long-press the app icon: Tell EvenUS, Add expense, Add reminder and My chores. Each one opens the right screen directly, one tap sooner than opening the app and finding it. Shortcuts only open EvenUS; nothing is saved until you check what opened and tap Save.",
   "what": {
     "h2": "What do the EvenUS Android shortcuts do?",
@@ -50,18 +50,22 @@
   },
   "country": {
     "h2": "Do they work on every Android phone, and with Google Assistant?",
-    "html": "<p>Long-press shortcuts are an Android feature, so they need Android and a launcher that supports app shortcuts, which most do. On iPhone, the equivalent is <a href=\"/features/siri-shortcuts/\">Siri and Shortcuts</a>.</p><p>Voice is more limited. Where Google Assistant is the phone’s assistant, “Hey Google, open my chores in EvenUS” and “Hey Google, create groceries 30 in EvenUS” can work too, once EvenUS is installed from Google Play. On phones where Gemini has replaced Assistant, these may not be available. The shortcut labels come in English, Hindi, Spanish, French, German and Brazilian Portuguese.</p>"
+    "html": "<p>Long-press shortcuts are an Android feature, so they need Android and a launcher that supports app shortcuts, which most do. On iPhone, the equivalent is <a href=\"/features/siri-shortcuts/\">Siri and Shortcuts</a>.</p><p>Voice is more limited. Where Google Assistant is the phone’s assistant, “Hey Google, open my chores in EvenUS” and “Hey Google, create groceries 30 in EvenUS” can work too, once EvenUS is installed from Google Play. On phones where Gemini has replaced Assistant, these may not be available. The labels are translated and follow the phone’s language.</p>"
   },
   "extra": [
     {
       "h2": "Why don’t the shortcuts save anything straight away?",
-      "html": "<p>A shortcut is a way in, not a decision. If one tap could record an expense, a pocket tap or a child playing with the phone could put a cost in front of your partner that neither of you meant. So every shortcut opens a screen where you see the details first. Add expense opens the usual form with the day, you as the payer and your usual split already filled in, so most of the time checking it is a glance before Save.</p>"
+      "html": "<p>A shortcut is a way in, not a decision. If one tap could record an expense, a pocket tap or a child playing with the phone could put a cost in front of your partner that neither of you meant. So every shortcut opens a screen in the app first, and the words or amounts land in a confirmation sheet where you review them before Save.</p>"
+    },
+    {
+      "h2": "Which shortcut for which moment?",
+      "html": "<p>Tell EvenUS is the all-rounder: one line covers an expense, a chore or a shopping item. Add expense suits the bigger entries where you want to set the amount and details yourself. Add reminder is for the thought that arrives at the wrong time, such as a school form due Friday. My chores is for the glance, when you only want to know what is yours today. If you use one of the four far more than the rest, drag it to the home screen and the others stay a long-press away.</p>"
     }
   ],
   "faqs": [
     {
       "q": "How do I add an expense quickly on Android?",
-      "a": "Long-press the EvenUS icon and tap Add expense. The new expense form opens with the day, you as the payer and your usual split filled in, so you type the amount and what it was for, then tap Save."
+      "a": "Long-press the EvenUS icon and tap Add expense. The expense screen opens, you enter the amount and what it was for, check it, and tap Save."
     },
     {
       "q": "Can EvenUS shortcuts save something without me checking it?",
@@ -81,8 +85,8 @@
     }
   ],
   "relatedPosts": [
-    "how-to-add-chores",
-    "tracking-shared-expenses",
-    "why-paper-to-do-lists-are-ruining-your-household-efficiency"
+    "why-paper-to-do-lists-are-ruining-your-household-efficiency",
+    "how-to-turn-on-gentle-reminders",
+    "tracking-shared-expenses"
   ]
 }

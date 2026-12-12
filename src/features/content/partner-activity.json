@@ -1,9 +1,9 @@
 {
   "id": "partner-activity",
-  "h1": "When your partner adds something: a daily summary, every entry or nothing",
-  "seoTitle": "Partner Notifications: Daily Summary or Every Entry",
+  "h1": "When your partner adds something: one summary, each entry, or silence",
+  "seoTitle": "Notifications When Your Partner Logs Something",
   "description": "Choose how you hear about what your partner adds in EvenUS: one evening summary, a notice for every entry, or nothing at all. Your choice stays private.",
-  "updated": "2026-11-03",
+  "updated": "2026-12-12",
   "answer": "When your partner adds something is the EvenUS setting for how you hear about what your partner records in the shared household. You pick Daily summary, one line at 8 pm on days something was added, Every entry, a notice as it happens, or Off. Each of you chooses for yourself, neither can see the other's choice, and nothing is ever sent about something that was not done.",
   "what": {
     "h2": "What does When your partner adds something do?",
@@ -32,7 +32,7 @@
     ]
   },
   "partner": {
-    "h2": "What does your partner see?",
+    "h2": "What does your partner learn about your notification choice?",
     "html": "<p><strong>Nothing about your choice.</strong> Neither of you can see the other's setting, so choosing Off is never a statement, and choosing Every entry is never a sign of checking up.</p><p>The notices themselves are about what was added, never about the person. There is no notification about anything someone did not do, and that is not a setting: the notification does not exist. A reminder meant for you is never announced with a name on it, because <a href=\"/features/household-reminders/\">reminders</a> never say who set them. You hear about it from the reminder itself, when it is due.</p>"
   },
   "tips": {
@@ -48,8 +48,8 @@
   },
   "extra": [
     {
-      "h2": "What is kept off your lock screen?",
-      "html": "<p>A lock screen is not a private place, so the notices hold back anything that would say more than your partner chose to share. If your partner has <a href=\"/features/personal-spending-privacy/\">Hide my personal spending detail</a> on, their personal expenses appear only as \"a personal expense\", with no title and no amount. A payment between you reads \"recorded a payment to you\", with no figure.</p><p>Quiet hours apply too. With Every entry, anything added after 9:30 pm waits until 8 am, and arrives together as one notice, such as \"Sam added 3 things\" with the first two named.</p>"
+      "h2": "What is kept out of the notice text?",
+      "html": "<p>Phones get glanced at by other people, so a notice never says more than your partner chose to share. When your partner has turned on <a href=\"/features/personal-spending-privacy/\">Hide my personal spending detail</a>, a purchase of theirs reads simply \"a personal expense\" in a notice; the title and the amount are withheld. A payment between you reads \"recorded a payment to you\", with no figure.</p><p>Quiet hours apply too. With Every entry, anything added after 9:30 pm waits until 8 am, and arrives together as one notice, such as \"Sam added 3 things\" with the first two named.</p>"
     },
     {
       "h2": "Can you say thanks for something your partner added?",
@@ -70,12 +70,12 @@
       "a": "With Every entry, things added close together arrive as one notice, such as \"Sam added 3 things\", with the first two named underneath. This keeps a quick round of entries from becoming a string of buzzes."
     },
     {
-      "q": "Does the daily summary arrive on Sundays?",
-      "a": "No. Sunday evening already has the weekly recap, and that is the one Sunday notice. The daily summary stands down that day and returns on Monday evening."
+      "q": "Do I get the evening recap on a Sunday?",
+      "a": "No. Sunday evening already has the weekly recap, and that is the one Sunday notice. The recap pauses that day and resumes Monday evening."
     },
     {
       "q": "Do these notifications need EvenUS Pro?",
-      "a": "No. When your partner adds something keeps working after the 7-day free week, with or without a subscription, along with adding expenses and checking off chores."
+      "a": "No. This setting stays available beyond the free days, paid or not, just like adding expenses and checking off chores."
     },
     {
       "q": "Does my partner get a notification when I react to their entry?",
@@ -84,8 +84,8 @@
   ],
   "relatedPosts": [
     "gentle-reminders",
-    "digital-minimalism-for-couples",
     "outsourcing-the-argument",
-    "financial-transparency"
+    "financial-transparency",
+    "using-the-live-calculator"
   ]
 }

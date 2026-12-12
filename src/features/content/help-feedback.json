@@ -3,7 +3,7 @@
   "h1": "Help and feedback: ask a question, report a problem or suggest a feature",
   "seoTitle": "Contact EvenUS Support: Help and Feedback in the App",
   "description": "Ask a question, say what is not working or suggest a feature from inside EvenUS. What is sent with your message, and what is never sent.",
-  "updated": "2026-10-15",
+  "updated": "2026-12-12",
   "answer": "Help and feedback is the screen in EvenUS for writing to the EvenUS team from inside the app. Choose Contact us to ask a question or report a problem, or Request a feature to suggest an idea. Your message goes with the app version and phone model only, never anything about your household or partner, and you can ask for an email reply.",
   "what": {
     "h2": "What does Help and feedback do?",
@@ -50,7 +50,8 @@
       "You can send five messages a day. After that, email support@evenus.app directly.",
       "Email us directly opens your mail app, addressed to support@evenus.app. It is handy for attaching a screenshot, which the in-app form does not take.",
       "Billing questions are quicker if you check <a href=\"/features/subscription/\">Subscription</a> first: it shows the renewal date, which store the purchase went through and a button to restore it.",
-      "If the week seems to start or the Sunday summary to arrive at the wrong hour, check the <a href=\"/features/household-settings/\">household time zone</a> in Us → Household → Your household first. Weeks start at 00:00 on Monday in that zone; either of you can change it, and a change takes over when the week you are in ends."
+      "If the week seems to start or the Sunday summary to arrive at the wrong hour, check the <a href=\"/features/household-settings/\">household time zone</a> in Us → Household → Your household first. Weeks start at 00:00 on Monday in that zone; either of you can change it, and a change takes over when the week you are in ends.",
+      "Mention what you were doing when something went wrong, such as “scanning a receipt in the car”, because the short technical line shows the phone but not the situation."
     ]
   },
   "extra": [
@@ -80,6 +81,6 @@
   "relatedPosts": [
     "complete-step-by-step",
     "your-first-30-days-with-evenus",
-    "how-to-add-chores"
+    "7-signs-carrying-mental-load"
   ]
 }

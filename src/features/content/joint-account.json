@@ -3,7 +3,7 @@
   "h1": "Joint account: spending counts as paid by whoever put that money in",
   "seoTitle": "Joint Account Tracking for Couples in EvenUS",
   "description": "Pay shared bills from a joint account? Record each top-up and EvenUS counts every payment from it as paid by whoever put that money in, oldest first.",
-  "updated": "2026-10-15",
+  "updated": "2026-12-12",
   "answer": "Joint account in EvenUS is for couples who pay shared bills from an account they both top up. Each of you records your own top-ups, and any expense paid from the account counts as paid by whoever put that money in, oldest money first. Your household balance and the Even up figure then treat joint spending fairly, without either of you working it out by hand.",
   "what": {
     "h2": "What does Joint account do?",
@@ -27,7 +27,7 @@
       },
       {
         "name": "Record your top-ups",
-        "text": "Each time you top it up, tap “I put money in” and record your own amount. Under “When did it go in?” pick the day, any day in the last 29 days, so a top-up you forgot to log still lands on the right date."
+        "text": "Each time you add money, tap “I put money in”, enter your own amount and choose the day under “When did it go in?”. Any day up to 29 days back is accepted, so a forgotten top-up still lands where it belongs."
       },
       {
         "name": "Pay expenses from it",
@@ -36,8 +36,8 @@
     ]
   },
   "partner": {
-    "h2": "What does your partner see?",
-    "html": "<p><strong>You both see what is in the account, this month’s spending from it and each top-up with who put it in.</strong> The screen describes the account, never a person. If it has paid out more than went in, it suggests a top-up that would bring it back level, split by your target, in plain numbers.</p><p>Each of you records, and can take back, only your own top-ups. Taking one back is there for mistakes, like a top-up entered twice.</p>"
+    "h2": "What shows on the other phone?",
+    "html": "<p><strong>Both phones list the balance, this month’s outgoings and every top-up with the name of whoever made it.</strong> The wording is about the account and never about a person. If it has paid out more than went in, it suggests a top-up that would bring it back level, split by your target, in plain numbers.</p><p>Each of you records, and can take back, only your own top-ups. Taking one back is there for mistakes, like a top-up entered twice.</p>"
   },
   "tips": {
     "h2": "Tips for running a joint account in EvenUS",
@@ -45,23 +45,24 @@
       "Set up “Your recurring transfer” with the amount and the day of the month, and EvenUS offers to record it each month. You still tap “Record it”, so nothing is entered that did not happen.",
       "Spending beyond what is in the account counts the way you aim to fund it, until the next top-up covers it.",
       "Log a top-up within 29 days of making it. The day you pick decides which money counts as oldest.",
-      "Write down which bills come out of the joint account in a <a href=\"/features/money-agreement/\">Money agreement</a>."
+      "Write down which bills come out of the joint account in a <a href=\"/features/money-agreement/\">Money agreement</a>.",
+      "A good first check: after a month, compare the top-ups list with your actual bank statement. If they match, the oldest-first counting will match too."
     ]
   },
   "extra": [
     {
       "h2": "Why oldest money first?",
-      "html": "<p>Because it matches how a shared account is really used. Say Sam puts in 600 on the 1st and Alex puts in 400 on the 15th. A $100 grocery run on the 20th counts as paid by Sam, because Sam’s money was in the account first. Once Sam’s 600 has been spent, the next payments count as Alex’s. Each part adds up to the expense exactly.</p><p>Top-ups themselves are not spending: moving money into a shared account has not bought anything yet.</p>"
+      "html": "<p>Because it matches how a shared account is really used. Imagine Rowan adds 600 on the 1st and Kai adds 400 on the 15th. A $100 grocery run on the 20th counts as paid by Rowan, since Rowan’s money got there first. After Rowan’s 600 is used up, later payments count as Kai’s. Each part adds up to the expense exactly.</p><p>Top-ups themselves are not spending: moving money into a shared account has not bought anything yet.</p>"
     },
     {
       "h2": "What happens when someone joins or leaves the household?",
-      "html": "<p>What was already spent stays as it was. A shortfall from before someone joined or left stays with the people who ran it up, and a later top-up never quietly repays it. Someone who was there can choose to put a top-up towards it by switching on “Use this top-up to cover the earlier shortfall”. It covers their own part first, and the rest shows under Before the household changed on Money, never in what the two of you even up now.</p>"
+      "html": "<p>What was already spent stays as it was. A shortfall from before someone joined or left stays with the people who ran it up, and a later top-up never quietly repays it. Someone who was there can choose to put a top-up toward it by switching on “Use this top-up to cover the earlier shortfall”. It covers their own part first, and the rest shows under Before the household changed on Money, never in what the two of you even up now.</p>"
     }
   ],
   "faqs": [
     {
       "q": "Does EvenUS connect to our joint bank account?",
-      "a": "No. EvenUS never connects to a bank. You record each top-up yourself, with the day it went in, or tap Record it when your recurring transfer comes around."
+      "a": "No link to any bank exists. Top-ups are typed in by you with the day the money arrived, or confirmed with “Record it” when a regular transfer comes due."
     },
     {
       "q": "Who counts as paying for something bought from the joint account?",

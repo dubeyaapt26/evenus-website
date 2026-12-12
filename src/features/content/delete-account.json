@@ -3,8 +3,8 @@
   "h1": "Delete your account: remove your login and private data straight away",
   "seoTitle": "How to Delete Your EvenUS Account and Data",
   "description": "Delete your EvenUS account in the app, with no waiting period or partner approval. What is deleted straight away, what stays for the household and why.",
-  "updated": "2026-10-15",
-  "answer": "Delete your account is where you remove your login and your private data from EvenUS, from inside the app. It happens straight away, with no thirty-day holding period, and nobody is asked to approve it. Your check-in answers, mental-load answers, income, commitments, notes and login are deleted. If someone else is in the household, the shared expenses, chores and bills stay for them, with your name taken off.",
+  "updated": "2026-12-12",
+  "answer": "Delete your account is where you remove your login and your private data from EvenUS, from inside the app. It takes effect immediately, there is no thirty-day cooling-off window, and no one has to sign off on it. Your check-in answers, mental-load answers, income, commitments, notes and login are deleted. If someone else is in the household, the shared expenses, chores and bills stay for them, with your name taken off.",
   "what": {
     "h2": "What does Delete your account do?",
     "html": "<p><strong>It ends your EvenUS account and removes your private data, in one step you can take on your own.</strong> The screen first lists what is deleted straight away and, if someone else is in the household, what is kept for them and why.</p><p>Deleted straight away: your check-in answers, all of them; your mental-load answers; your income, commitments and notes; your login, name and email; and any <a href=\"/features/previous-household/\">Previous household</a> kept for you. Kept, when someone else is there: the shared expenses you both logged, and the household’s chores and bills, because they are your partner’s records too. Your name comes off them, and they show you as a former member.</p><p>If you are the only one in the household, it is deleted with your account: every expense, chore, bill, reminder and stored week in it. Nobody else keeps a copy, so export one first if you might want it. The full policy, including asking by email, is on the <a href=\"/delete-account/\">delete your account</a> page.</p>"
@@ -19,7 +19,7 @@
     "items": [
       {
         "name": "Open the screen",
-        "text": "Open the Us tab and tap Delete your account at the bottom. No household yet? Tap Delete account at the bottom of the welcome or setup screen, or of Check your email while you confirm your address."
+        "text": "Scroll to the bottom of the Us tab and tap Delete your account. No household yet? Tap Delete account at the bottom of the welcome or setup screen, or of Check your email while you confirm your address."
       },
       {
         "name": "Read what happens",
@@ -40,15 +40,16 @@
     ]
   },
   "partner": {
-    "h2": "What does your partner see after you delete your account?",
-    "html": "<p><strong>They are not asked to approve it, and the shared history stays for them.</strong> They are told once, by a notification, an email to their verified address and a card in the app, that you deleted your account, with your name and no reason. You get a short confirmation email, which also says how to cancel a store subscription.</p><p>The shared expenses, chores, bills and <a href=\"/features/activity-log/\">Activity</a> entries remain, with your name taken off. Your <a href=\"/features/private-checkin/\">private check-ins</a> were never readable to them, and afterwards they no longer exist.</p><p>If you paid for EvenUS Pro, your partner keeps it only until your paid period ends or someone new joins, whichever comes first. <a href=\"/features/when-someone-leaves/\">When someone leaves</a> explains what they can do next.</p>"
+    "h2": "What happens on your partner's side after you delete your account?",
+    "html": "<p><strong>They have no say in the matter, and the shared history remains theirs.</strong> They are told once, by a notification, an email to their verified address and a card in the app, that you deleted your account, with your name and no reason. You get a short confirmation email, which also says how to cancel a store subscription.</p><p>The shared expenses, chores, bills and <a href=\"/features/activity-log/\">Activity</a> entries remain, with your name taken off. Your <a href=\"/features/private-checkin/\">private check-ins</a> were never readable to them, and afterwards they no longer exist.</p><p>If you paid for EvenUS Pro, your partner keeps Pro through the end of what you already paid for, or until a new partner arrives, whichever is sooner. <a href=\"/features/when-someone-leaves/\">When someone leaves</a> explains what they can do next.</p>"
   },
   "tips": {
     "h2": "Tips before you delete your account",
     "items": [
       "Export first if there is any chance you will want the records later. <a href=\"/features/data-export/\">Export your data</a> includes your own private records and any Previous household kept for you, and deletion cannot be undone.",
       "Cancel a subscription in the App Store or Google Play before you delete. One subscription covers both of you, so canceling also ends Pro for your partner when the paid period ends.",
-      "If you can no longer open the app, email <a href=\"mailto:support@evenus.app\">support@evenus.app</a> from the address you signed up with and ask for your account to be deleted."
+      "If you can no longer open the app, email <a href=\"mailto:support@evenus.app\">support@evenus.app</a> from the address you signed up with and ask for your account to be deleted.",
+      "Deleting is final, so make sure you have exported anything you want first. Only the delete button on that screen ends the account; leaving a household or closing the app does not."
     ]
   },
   "extra": [
@@ -60,7 +61,7 @@
   "faqs": [
     {
       "q": "Does deleting my account cancel my EvenUS Pro subscription?",
-      "a": "No. A subscription lives with the App Store or Google Play, and only they can stop a renewal. Cancel it in your store subscriptions first. The delete screen has a button that opens them for you."
+      "a": "No. A subscription lives with the App Store or Google Play, and only they can stop a renewal. Cancel it first in the App Store or Google Play. The delete screen has a button that opens them for you."
     },
     {
       "q": "Is there a waiting period before my EvenUS account is deleted?",
@@ -73,11 +74,15 @@
     {
       "q": "What happens to the household if I am the only one in it?",
       "a": "It is deleted with your account: its expenses, chores, bills, reminders and stored weeks. Nothing is kept for anyone, so tap Export my data first if you might want a copy."
+    },
+    {
+      "q": "Can I get my data back after deleting my account?",
+      "a": "No. There is no reactivation window, so export a copy first from the same screen if you may want one later."
     }
   ],
   "relatedPosts": [
     "financial-transparency",
-    "digital-minimalism-for-couples",
-    "household-equity-after-a-job-loss"
+    "household-equity-after-a-job-loss",
+    "maple-alternatives"
   ]
 }

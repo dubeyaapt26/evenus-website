@@ -3,45 +3,45 @@
   "h1": "Reminders: birthdays, plans and to-dos for you, your partner or both",
   "seoTitle": "Shared Reminders for Couples: Birthdays and To-Dos",
   "description": "Set birthdays, anniversaries, events and to-dos for you, your partner or both. Whoever it is for gets the notice, and it never says who added it.",
-  "updated": "2026-10-15",
+  "updated": "2026-12-12",
   "answer": "Reminders in EvenUS hold the household's dates and small jobs: birthdays, anniversaries, events and to-dos. Either of you adds one and chooses who it is for: you, your partner or both of you. Every reminder is on both partners’ lists, but only the person it is for gets a notification, and the notice never says who set it. Each of you can mute a reminder just for yourself.",
   "what": {
     "h2": "What do Reminders do in EvenUS?",
-    "html": "<p><strong>They let the app carry the remembering, so neither of you has to hold the household's dates in your head.</strong> That remembering is a large part of <a href=\"/blog/what-is-the-mental-load/\">the mental load</a>.</p><p>A reminder is a shared object, not a message from a person. A notification reads \"Mom's birthday is in a week\", never \"Alex reminded you\".</p><p>Each type starts with sensible settings. Birthdays and anniversaries repeat every year and remind both of you a week before and on the day. An event reminds both of you an hour before. A to-do is for you, on the day. You can change any of these before saving.</p>"
+    "html": "<p><strong>They hand the remembering to the app, so the household’s dates stop living in one person’s head.</strong> Keeping track of them all is a big slice of <a href=\"/blog/what-is-the-mental-load/\">the mental load</a>.</p><p>A reminder is a shared object, not a message from a person. A notification reads \"Mom's birthday is in a week\", never \"Alex reminded you\".</p><p>Each type starts with sensible settings. Birthdays and anniversaries repeat every year and remind both of you a week before and on the day. An event reminds both of you an hour before. A to-do is for you, on the day. You can change any of these before saving.</p>"
   },
   "who": {
     "h2": "Who are Reminders for?",
-    "html": "<p>Couples who share the remembering, or would like to. If one of you is the household's diary, moving a few dates into EvenUS puts that work somewhere you can both see it. For passports, visas and insurance, the Document type gives longer notice: see <a href=\"/features/document-renewals/\">Document renewals</a>.</p>"
+    "html": "<p>Couples who share the remembering, or would like to. If one of you is the household's planner, moving a few dates into EvenUS puts that work somewhere you can both see it. For passports, visas and insurance, the Document type gives longer notice: see <a href=\"/features/document-renewals/\">Document renewals</a>.</p>"
   },
   "steps": {
-    "h2": "How do you set up a reminder in EvenUS?",
-    "intro": "Open Reminders and dates from the Us tab, tap “Add a reminder”, fill it in, then tap “Add reminder”.",
+    "h2": "How do you create a reminder?",
+    "intro": "Start in Reminders and dates on the Us tab, tap “Add a reminder”, complete the form and finish with “Add reminder”.",
     "items": [
       {
         "name": "Open your reminders",
-        "text": "Open Us, then Household → Reminders and dates. You can also start from Coming up on the This week tab, which shows the next seven days."
+        "text": "Navigate to Us, then Household → Reminders and dates. You can also start from Coming up on the This week tab, which shows the next seven days."
       },
       {
         "name": "Pick the type",
-        "text": "Tap “Add a reminder” and pick Birthday, Anniversary, Event or To-do, then give it a name such as \"Mom's birthday\" or \"Book the furnace tune-up\"."
+        "text": "Pick Birthday, Anniversary, Event or To-do after tapping “Add a reminder”, and name it, for example \"Mom's birthday\" or \"Book the furnace tune-up\"."
       },
       {
         "name": "Set the date and who it is for",
-        "text": "Set the date, today or later for a one-off, and either leave it as All day or add a time. Under For, choose Me, Both of us or your partner. If it is for your partner alone, the screen says so before you save."
+        "text": "Pick a date, today or later for a one-off, and decide between All day or a set time. In For, select Me, Both of us or your partner. If it is for your partner alone, the screen says so before you save."
       },
       {
         "name": "Choose the repeat and the notice",
-        "text": "Under Repeats pick Once, Every week, Every month or Every year. Under Remind pick one or more of On the day, An hour before, A day before or A week before."
+        "text": "Under Repeats pick Once, Every week, Every month or Every year. In Remind, tick any mix of On the day, An hour before, A day before or A week before."
       },
       {
         "name": "Save it",
-        "text": "Tap “Add reminder”. It appears under Today, This week or Later, labeled with who it is for."
+        "text": "Tap “Add reminder”. It then sits under Today, This week or Later, tagged with the person it is for."
       }
     ]
   },
   "partner": {
-    "h2": "What does your partner see?",
-    "html": "<p><strong>Every reminder in the household is on your partner’s list too, with no name on who set it.</strong> Both of you can see each reminder and who it is for, but only the people a reminder is for get its notice.</p><p>When a reminder is for your partner alone, the form tells you before you save: only they get it, it will not say who set it, and they can mute it for themselves. Muting is private in both directions. Deleting is shared: either of you can delete a reminder, and the app asks first, because it goes for both of you. A note shows inside the app, and in a calendar file if one is exported, never in a notification.</p>"
+    "h2": "Who is told about a reminder you set?",
+    "html": "<p><strong>The full list is shared, and no reminder carries the name of the person who set it.</strong> Everyone in the household can read each entry and see who it targets, yet the alert itself reaches only the people named in For.</p><p>Choose your partner alone in For and the form warns you before saving: the alert is theirs only, anonymous, and mutable on their side. Muting is private in both directions. Deleting is shared: either of you can delete a reminder, and the app asks first, because it goes for both of you. Notes are visible inside the app and in an exported calendar file, but never inside a notification.</p>"
   },
   "tips": {
     "h2": "Tips for reminders that help rather than nag",
@@ -49,7 +49,7 @@
       "Press and hold a reminder, or tap its … button, for Edit, “Add to calendar”, “Mute for me” and Delete. “Mute for me” shows on reminders that include you, and a to-do also has Done.",
       "Nothing here is ever late. An open to-do from an earlier day stays on the list under Today. Once a one-off reminder's day has gone, it moves to Past reminders, where you can open, change or delete it.",
       "While you are <a href=\"/features/away-mode/\">Away</a>, reminder notices pause for you. The reminders stay on the list.",
-      "Type a date straight into <a href=\"/features/quick-add/\">Tell EvenUS</a>, like \"Mom's birthday on 14 November\", and check the draft before saving.",
+      "Type a date straight into <a href=\"/features/quick-add/\">Tell EvenUS</a>, like \"Mom's birthday on November 14\", and check the draft before saving.",
       "Want birthdays in the calendar you already use? See <a href=\"/features/calendar-export/\">Add to calendar</a>."
     ]
   },
@@ -62,7 +62,7 @@
   "faqs": [
     {
       "q": "Can I set a reminder for my partner in EvenUS?",
-      "a": "Yes. Choose your partner under For, and only they get the notification, though the reminder sits on both lists. It never says who set it, and your partner can mute it for themselves."
+      "a": "Yes. Choose your partner under For, and only they get the notification, though the reminder sits on both lists. No name is attached, and your partner can silence it on their own phone."
     },
     {
       "q": "Does my partner know if I mute a reminder?",
@@ -70,7 +70,7 @@
     },
     {
       "q": "What time do all-day reminders arrive?",
-      "a": "At 9:00 am in your household's time zone. A birthday set to remind a week before and on the day sends one notice a week ahead and another on the morning itself."
+      "a": "At 9:00 am, household time zone. A birthday set to remind a week before and on the day sends one notice a week ahead and another on the morning itself."
     },
     {
       "q": "What happens to a reminder once its day has passed?",
@@ -78,13 +78,13 @@
     },
     {
       "q": "Do reminders need EvenUS Pro?",
-      "a": "No. Reminders keep working after the 7-day free week, with or without a subscription. EvenUS Pro covers the computed views, not the everyday tools."
+      "a": "No. None of this stops when the free week ends. EvenUS Pro covers the computed views, not the everyday tools."
     }
   ],
   "relatedPosts": [
     "the-one-who-books-everything",
-    "what-is-the-mental-load",
     "gentle-reminders",
-    "how-to-track-mental-load"
+    "how-to-track-mental-load",
+    "how-to-turn-on-gentle-reminders"
   ]
 }
