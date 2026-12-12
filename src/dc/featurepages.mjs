@@ -215,7 +215,7 @@ export function buildFeatures(ctx) {
   const authorBox = `<aside class="fx-author" aria-label="About the author">
         <div style="font-size:12.5px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:#5E645F">Written by</div>
         <div style="font-size:18px;font-weight:700;letter-spacing:-.02em;margin-top:8px"><a href="${url('/about/')}" rel="author" style="color:#1B1F1D">Aapt Dubey</a></div>
-        <p>Founder of EvenUS. Every step on this page follows the app’s own screens; if something does not match what you see, write to <a href="mailto:support@evenus.app" style="color:#2E6A5C;text-decoration:underline">support@evenus.app</a>.</p>
+        <p>Founder of EvenUS. Every step on this page follows the app’s own screens; if something does not match what you see, write to <a href="mailto:support@evenus.app" style="color:#2E6A5C;text-decoration:underline">support@evenus.app</a>. <a href="${url('/about/#editorial-standards')}" style="color:#2E6A5C;text-decoration:underline">How these guides are checked</a>.</p>
       </aside>`;
 
   const page = (inner) => `<div style="min-height:100vh;background:#F7F5EF;overflow-x:hidden">

@@ -920,7 +920,7 @@ for (const [file, path, title, description, transform] of PAGES) {
   const AUTHOR_BOX = `<aside aria-label="About the author" style="max-width:780px;margin-top:48px;padding:26px 28px;background:#fff;border:1px solid #EDE8DC;border-radius:22px">
         <div style="font-size:12.5px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:#8A8F89">About the author</div>
         <div style="font-size:18px;font-weight:700;letter-spacing:-.02em;margin-top:10px"><a href="${url('/about/')}" rel="author" style="color:#1B1F1D">Aapt Dubey</a></div>
-        <p style="margin:8px 0 0;font-size:15px;line-height:1.6;color:#5E645F">Founder of EvenUS. MBA in Marketing and Banking, married for more than ten years, based in India. Aapt started EvenUS to put numbers on the thing couples usually argue about: who is carrying the money, the time and the mental load at home.</p>
+        <p style="margin:8px 0 0;font-size:15px;line-height:1.6;color:#5E645F">Founder of EvenUS. MBA in Marketing and Banking, married for more than ten years, based in India. Aapt started EvenUS to put numbers on the thing couples usually argue about: who is carrying the money, the time and the mental load at home. <a href="${url('/about/#editorial-standards')}" style="color:#2E6A5C">How articles are written and checked</a>.</p>
       </aside>`;
 
   for (const p of posts) {
@@ -1205,6 +1205,28 @@ ${footer}
     'Reviews': 'How EvenUS compares to chore apps, shared-budget apps and a spreadsheet, and where each of them stops being useful.',
   };
 
+  // A short, hand-written guide per hub: where to start and how the pieces
+  // fit together. Without it a hub is only a list of other pages' excerpts,
+  // which is thin, near-duplicate text (11–15% unique before this was added).
+  const L = (slug, text) => `<a href="${url(`/blog/${slug}/`)}">${text}</a>`;
+  const TOPIC_GUIDE = {
+    'Mental load': () => `<p><strong>If the phrase is new to you, start with ${L('what-is-the-mental-load', 'what the mental load is')}, then check yourself against ${L('7-signs-carrying-mental-load', 'the seven signs')}.</strong> The mental load is the planning and remembering behind a home: noticing the milk is low, knowing when the dentist is due, deciding what happens on Saturday. It is the part of housework nobody sees, which is why it so often goes uncounted.</p>
+<p>Once you can name it, the next problem is saying it out loud without starting a fight. ${L('how-to-explain-the-mental-load-to-a-partner', 'How to explain the mental load to your partner')} covers the conversation itself, and ${L('mental-load-in-relationships', 'mental load in relationships')} covers why it builds up and how couples hand whole areas over, not single tasks.</p>
+<p>If you want numbers rather than impressions, ${L('mental-load-tracker', 'the mental load tracker guide')} explains how to measure invisible work for a couple of weeks, and the free <a href="${url('/mental-load-quiz/')}">mental load quiz</a> lets each of you answer separately and compare. For the difference between this and feelings work, read ${L('emotional-labor-vs-mental-load-differences', 'emotional labor vs mental load')}.</p>`,
+    'Money': () => `<p><strong>Most couples arrive here with one question: how do we split bills when we earn different amounts?</strong> Start with ${L('how-to-split-finances-when-incomes-differ', 'how to split bills when you earn different amounts')}, which compares the main methods with worked examples, then use ${L('income-proportional-bill-splitting', 'the income-proportional formula')} if you want the math step by step.</p>
+<p>If you are still choosing between equal and proportional, ${L('why-50-50-splitting-is-usually-unfair-in-2026-and-what-actually-works', 'why 50/50 is usually unfair')} sets out the case, and ${L('rent-splitting-method', 'splitting rent 50/50 vs proportional')} applies it to the biggest bill most couples share. For the accounts themselves, ${L('yours-mine-and-ours-bank-accounts', 'joint vs separate bank accounts')} walks through the yours, mine and ours setup.</p>
+<p>Money arguments are rarely about arithmetic. ${L('how-to-talk-about-money-without-fighting', 'How to talk about money without fighting')} gives a structure for the conversation, and ${L('income-disparity-in-relationships', 'when one partner earns more')} deals with the power side that numbers do not settle. The free <a href="${url('/calculator/')}">balance calculator</a> runs the same split with your own figures, with no account.</p>`,
+    'Using EvenUS': () => `<p><strong>New to the app? ${L('complete-step-by-step', 'Set it up with your partner step by step')}, then read ${L('your-first-30-days-with-evenus', 'your first 30 days')} so you know what to expect each week.</strong> Setup takes a few minutes each, and the first week is mostly about recording what already happens rather than changing anything.</p>
+<p>To understand the numbers, ${L('how-the-evenus-fairness-score-really-works-effort-money-mental-load-explained', 'how the fairness score works')} explains what goes into it and what is deliberately left out, and ${L('weekly-fairness-report', 'how to read your weekly fairness report')} goes through the Sunday summary line by line. ${L('live-household-balance', 'The live household balance')} covers the running view between reports.</p>
+<p>For day-to-day use, ${L('how-to-add-chores', 'how to add chores, bills and tasks')} explains each field, and ${L('how-to-turn-on-gentle-reminders', 'gentle reminders')} shows how a reminder can belong to a task instead of to a person. Every guide here follows the app's own screens; the <a href="${url('/features/')}">features section</a> has one page per feature.</p>`,
+    'Life changes': () => `<p><strong>An arrangement that worked last year can quietly stop working when life changes, and the person who notices first usually ends up doing the replanning.</strong> These guides cover the moments when a couple's split of time, money and planning needs to be agreed again on purpose.</p>
+<p>For a new baby, start with ${L('new-parents-guide', 'the new parents guide')} and ${L('pregnancy-postpartum', 'the postpartum mental load')}. For work changes, ${L('household-equity-after-a-job-loss', 'splitting chores after a job loss, promotion or move')} shows how to rebalance without keeping score. Health is its own case: ${L('household-management-when-one-partner-has-a-chronic-illness', 'running a home when a partner has a chronic illness')} and ${L('adhd-autism-in-couples', 'ADHD and autism in couples')} focus on capacity rather than equal shares.</p>
+<p>Families change shape too. ${L('step-parenting-fair-chore-and-finance-division-without-drama', 'Blended families')}, ${L('caring-for-ageing-parents', 'caring for aging parents')}, ${L('empty-nesters', 'empty nesters')} and ${L('retirement-planning-for-couples', 'retirement')} each look at who picks up the new work. When everything lands at once, ${L('managing-mental-load-overload', 'mental load overload triage')} helps you decide what to drop first.</p>`,
+    'Reviews': () => `<p><strong>These comparisons are written by the team that makes EvenUS, so read them knowing that.</strong> We name who each app suits, quote prices and US App Store ratings with the date we checked them, and do not declare a winner, because the right app depends on whether your problem is money, chores or the planning behind both.</p>
+<p>For chores, start with ${L('best-chore-tracking-apps', 'the best chore tracking apps for couples')}, then the head-to-heads such as ${L('tody-vs-sweepy', 'Tody vs Sweepy')}. For shared money, ${L('splitwise-alternatives-for-couples', 'Splitwise alternatives for couples')} and ${L('monarch-vs-ynab', 'Monarch vs YNAB')} cover expense splitting and budgeting. If you use the Fair Play cards, ${L('the-fair-play-system-vs-digital-apps', 'Fair Play vs digital apps')} looks at what a card system does well and where an app helps.</p>
+<p>Prices and features change, so every page says when it was last checked. If something is out of date, write to support@evenus.app and we will correct it.</p>`,
+  };
+
   for (const cat of cats) {
     const slug = catSlug(cat);
     const path = `/blog/topic/${slug}/`;
@@ -1243,7 +1265,15 @@ ${routes(stripPrototypeHandlers(header))}
     </div>
   </section>
 
+  ${TOPIC_GUIDE[cat] ? `<section aria-labelledby="start-${slug}" style="max-width:1180px;margin:0 auto;padding:clamp(36px,4vw,56px) 28px 0">
+    <div class="prose" style="max-width:760px;font-size:16.5px;line-height:1.68;color:#4B504B;text-wrap:pretty">
+      <h2 id="start-${slug}" style="margin:0 0 14px;font-size:clamp(22px,2.4vw,28px);letter-spacing:-.025em;color:#1B1F1D">Where to start</h2>
+      ${TOPIC_GUIDE[cat]()}
+    </div>
+  </section>` : ''}
+
   <section style="max-width:1180px;margin:0 auto;padding:clamp(36px,4vw,56px) 28px clamp(64px,8vw,110px)">
+    <h2 style="margin:0 0 8px;font-size:12.5px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:#686D68">Every piece on ${esc(cat.toLowerCase())}</h2>
     <div style="display:flex;flex-direction:column">
 ${rows}
     </div>
@@ -1395,8 +1425,17 @@ ${routes(stripPrototypeHandlers(header))}
         <h2 style="${H2}">What EvenUS deliberately does not do</h2>
         <p style="${P}">It does not connect to a bank. It never shows one partner a score for the other person. Weekly check-in answers are private. It has no streaks, badges, leaderboards or features for nudging your partner. Those are decisions, not gaps: a fairness app that becomes a scorekeeping app makes the problem worse.</p>
 
-        <h2 style="${H2}">How the writing on this site is made</h2>
-        <p style="${P}">Articles are written or reviewed by Aapt Dubey. They are general information about relationships and household money, not financial, legal or therapeutic advice; the <a href="${url('/disclaimer/')}">disclaimer</a> says when EvenUS is the wrong tool. Research named in an article links to the original paper or book. Similar older articles have been merged so that each question has one answer. If you spot something wrong, write to <a href="mailto:support@evenus.app">support@evenus.app</a> and it will be corrected.</p>
+        <h2 id="editorial-standards" style="${H2}">How the writing on this site is made</h2>
+        <p style="${P}">Articles are written or reviewed by Aapt Dubey. They are general information about relationships and household money, not financial, legal or therapeutic advice; the <a href="${url('/disclaimer/')}">disclaimer</a> says when EvenUS is the wrong tool.</p>
+        <ul style="margin:0 0 18px;padding-left:20px;font-size:16px;line-height:1.7;color:#4B504B">
+          <li><b>Sources.</b> Research named in an article links to the original paper, book or official survey, not to a summary of it.</li>
+          <li><b>Worked examples.</b> The splits, percentages and dollar figures in the money guides' worked examples are recalculated with a script whenever they are written or changed.</li>
+          <li><b>App comparisons.</b> Prices, features and US App Store ratings are taken from each app's own store listing and website, with the date they were checked. No app has paid to be included or placed, and we earn nothing if you choose one of them.</li>
+          <li><b>Feature guides.</b> Each step follows the app's own screens and is re-checked when the app changes.</li>
+          <li><b>Dates.</b> Each article shows the date it was last updated. Older articles that answered the same question have been merged, so each question has one answer.</li>
+          <li><b>Illustrations.</b> Article images are illustrations, not photos of real couples. Feature pages use real screenshots of the app.</li>
+          <li><b>Corrections.</b> If you spot something wrong, write to <a href="mailto:support@evenus.app">support@evenus.app</a> and it will be corrected.</li>
+        </ul>
 
         <h2 style="${H2}">Start with these</h2>
         <ul style="margin:0 0 18px;padding-left:20px">
