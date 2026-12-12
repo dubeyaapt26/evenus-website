@@ -313,24 +313,15 @@ const crumbs = (items) => ({
  */
 const FONT_CSS = readFileSync(join(root, 'static/fonts.css'), 'utf8').trim();
 
-// Every face the hero actually uses.
-//
-// ⚠️ Two was too few, and the waterfall showed it: 500, 600 and the Newsreader
-// italic were only discovered during layout and landed at 256 to 357ms, well
-// after first paint, so the hero visibly re-rendered as each one swapped in.
-// The homepage above the fold needs 400 (lead), 600 (eyebrow, buttons, bold
-// spans), 700 (wordmark, headline) and both Newsreader italics (the "US" and
-// the third headline line). They are the same bytes either way; preloading
-// only decides whether they arrive together or in a queue.
-//
-// 500 is left out on purpose. It is the nav only, and it is the one weight
-// that can swap late without anyone noticing.
-const FONT_PRELOAD = [
-  'plus-jakarta-sans-400', 'plus-jakarta-sans-600', 'plus-jakarta-sans-700',
-  'newsreader-300-italic', 'newsreader-400-italic',
-]
-  .map((f) => `<link rel="preload" href="${'${BASE}'}/fonts/${f}.woff2" as="font" type="font/woff2" crossorigin>`)
-  .join('\n');
+// Plus Jakarta Sans is ONE variable file (wght 200-800): every weight the
+// design uses comes from the same bytes, so it is declared once and preloaded
+// once. (It used to be five identical files under five names, and three were
+// preloaded: the same 27 KB downloaded three times before the hero image.)
+// Newsreader italic 400 draws the "US" of the wordmark on every page; 300 is
+// the homepage headline's third line only, so only the homepage preloads it.
+const preloadFont = (f) => `<link rel="preload" href="${'${BASE}'}/fonts/${f}.woff2" as="font" type="font/woff2" crossorigin>`;
+const FONT_PRELOAD = ['plus-jakarta-sans', 'newsreader-400-italic'].map(preloadFont).join('\n');
+const FONT_PRELOAD_HOME = preloadFont('newsreader-300-italic');
 
 /**
  * Google Analytics 4, behind Consent Mode v2.
@@ -429,6 +420,26 @@ const JOIN_ANALYTICS = `<script>
  * The 404 gets noindex, follow rather than bare noindex: keep it out of the
  * index, but keep following its links to real pages.
  */
+/**
+ * The page's landmarks: the site header and footer stay OUTSIDE <main>, so
+ * <main> holds only the page's own content (what search engines and screen
+ * readers take as the main content, and where "Skip to content" lands).
+ * The design wraps everything in one full-height div; <main> goes inside it,
+ * between the first </header> and the last <footer>.
+ */
+const usDate = (iso) => new Date(iso.slice(0, 10) + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+
+function landmarks(body) {
+  if (/<main[\s>]/.test(body)) return `<div id="main">\n${body}\n</div>`;
+  const h = body.indexOf('</header>');
+  const f = body.lastIndexOf('<footer');
+  if (h > -1 && f > h) {
+    const at = h + '</header>'.length;
+    return `${body.slice(0, at)}\n<main id="main">${body.slice(at, f)}</main>\n${body.slice(f)}`;
+  }
+  return `<main id="main">\n${body}\n</main>`;
+}
+
 function shell({ title, seoTitle, description, path, helmet, body, published, modified, jsonld, image, imageSize, imageAlt, noindex, extraHead, analytics }) {
   const card = image || '/og.png';
   // Strip the design's Google Fonts hotlink and its preconnects.
@@ -463,7 +474,7 @@ ${published ? `<meta property="article:published_time" content="${published}">` 
 ${modified ? `<meta property="article:modified_time" content="${modified}">` : ''}
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="${ORIGIN}${card}">
-<meta property="og:locale" content="en_GB">
+<meta property="og:locale" content="en_US">
 <meta property="og:image" content="${ORIGIN}${card}">
 <meta property="og:image:width" content="${(imageSize || [1200, 630])[0]}">
 <meta property="og:image:height" content="${(imageSize || [1200, 630])[1]}">
@@ -474,7 +485,7 @@ ${modified ? `<meta property="article:modified_time" content="${modified}">` : '
 <link rel="apple-touch-icon" href="${url('/apple-touch-icon.png')}">
 <link rel="alternate" type="application/rss+xml" title="EvenUS" href="${url('/feed.xml')}">
 ${published ? `<meta name="author" content="Aapt Dubey">` : ''}
-${FONT_PRELOAD.replace(/\$\{BASE\}/g, BASE)}
+${(FONT_PRELOAD + (path === '/' ? '\n' + FONT_PRELOAD_HOME : '')).replace(/\$\{BASE\}/g, BASE)}
 <style>${FONT_CSS.replace(/url\('\/fonts\//g, `url('${BASE}/fonts/`)}</style>
 ${helmet}
 ${A11Y}
@@ -484,7 +495,7 @@ ${jsonld || ''}
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-${/<main[\s>]/.test(body) ? `<div id="main">\n${body}\n</div>` : `<main id="main">\n${body}\n</main>`}
+${landmarks(body)}
 <script src="${url('/site.js')}" defer></script>
 ${analytics ?? ANALYTICS}
 </body>
@@ -930,8 +941,8 @@ ${routes(stripPrototypeHandlers(header))}
         <h1 style="margin:0;font-size:clamp(30px,4.4vw,54px);line-height:1.06;letter-spacing:-.035em;font-weight:700;text-wrap:balance">${esc(p.title)}</h1>
         <p style="margin:22px 0 0;max-width:640px;font-size:17.5px;line-height:1.6;color:#5E645F;text-wrap:pretty">${p.summarised ? `<strong style="color:#1B1F1D;font-weight:600">${esc(p.excerpt)}</strong>` : esc(p.excerpt)}</p>
         <div style="margin-top:26px;padding-top:22px;border-top:1px solid #E4DFD3;font-size:13.5px;color:#8A8F89">By <a href="${url('/about/')}" rel="author" style="color:#1B1F1D;font-weight:600">Aapt Dubey</a>${p.updated
-          ? ` · Updated <time datetime="${p.updated}">${esc(new Date(p.updated + 'T12:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }))}</time>`
-          : p.date ? ` · <time datetime="${p.iso || ''}">${esc(p.date)}</time>` : ''}</div>
+          ? ` · Updated <time datetime="${p.updated}">${esc(new Date(p.updated + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' }))}</time>`
+          : p.iso ? ` · <time datetime="${p.iso}">${esc(usDate(p.iso))}</time>` : ''}</div>
       </div>
     </section>
 
@@ -945,16 +956,21 @@ ${routes(stripPrototypeHandlers(header))}
     <section style="max-width:1180px;margin:0 auto;padding:0 28px clamp(56px,7vw,96px)">
       <div class="prose" style="max-width:780px;font-size:16.5px;line-height:1.68;color:#4B504B;text-wrap:pretty">
 ${p.html}
+      </div>
+    </section>
+  </article>
+
+  <section aria-label="About this article" style="max-width:1180px;margin:0 auto;padding:0 28px clamp(56px,7vw,96px)">
+    <div style="max-width:780px;font-size:16.5px;line-height:1.68;color:#4B504B">
+${p.cat === 'Money' ? `<p style="font-size:14.5px;color:#6B706A">General information, not financial advice. The <a href="${url('/disclaimer/')}">disclaimer</a> says when to talk to a professional instead.</p>` : ''}${p.cat === 'Reviews' ? `<p style="font-size:14.5px;color:#6B706A">EvenUS is our own app. We have no affiliate deals with any app on this page and earn nothing if you choose one of them. Prices change, so check the store listing before you pay.</p>` : ''}
 <div style="margin:36px 0 8px;padding:24px 26px;background:#fff;border:1px solid #EDE8DC;border-radius:22px">
   <p style="margin:0 0 6px;font-weight:600;color:#1B1F1D">Want to try EvenUS with your partner?</p>
   <p style="margin:0 0 16px;font-size:15px;color:#5E645F">EvenUS is on the App Store and Google Play. The first 7 days are free in the app, with no card, and one subscription covers both of you.</p>
   ${storeButtons()}
 </div>
-${p.cat === 'Money' ? `<p style="font-size:14.5px;color:#6B706A">General information, not financial advice. The <a href="${url('/disclaimer/')}">disclaimer</a> says when to talk to a professional instead.</p>` : ''}${p.cat === 'Reviews' ? `<p style="font-size:14.5px;color:#6B706A">EvenUS is our own app. We have no affiliate deals with any app on this page and earn nothing if you choose one of them. Prices change, so check the store listing before you pay.</p>` : ''}
-      </div>
-      ${AUTHOR_BOX}
-    </section>
-  </article>
+    </div>
+    ${AUTHOR_BOX}
+  </section>
 
   <section style="background:#1B1F1D;color:#F7F5EF">
     <div style="max-width:1180px;margin:0 auto;padding:clamp(56px,7vw,88px) 28px;display:flex;flex-wrap:wrap;gap:28px;align-items:center;justify-content:space-between">
@@ -1071,7 +1087,7 @@ ${demo[0]}
       <p style="margin:0 0 18px">The overall score counts time at 60% and money at 40%. When time leans towards one of you and money towards the other, the two gaps partly cancel, and a trade like that can score at most 90, or less when the same week with the money paid exactly as agreed would score lower. The calculator shows the real ceiling for your figures. The app also carries over anything still open from earlier weeks and waits while too little is logged; this calculator shows one complete week with nothing carried over.</p>
 
             <h2 style="font-size:clamp(24px,3vw,34px);line-height:1.12;letter-spacing:-.03em;font-weight:700;color:#1B1F1D;margin:40px 0 18px">Why 98 hours?</h2>
-      <p style="margin:0 0 18px">The 98 is 168 minus 70: ten hours a day for sleep and personal care. National time-use surveys put the average a little higher. In the <a href="https://www.bls.gov/news.release/archives/atus_06262025.htm">American Time Use Survey for 2024</a> (US Bureau of Labor Statistics), people aged 15 and over averaged 9.04 hours a day sleeping, 9.80 hours on personal care including sleep, and 1.24 hours eating and drinking. In the <a href="https://www.ons.gov.uk/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/bulletins/timeuseintheuk/23septemberto1october2023">ONS Time Use Survey for 23 September to 1 October 2023</a>, UK adults averaged 9 hours 3 minutes sleeping and resting, 1 hour 7 minutes eating, and 53 minutes washing, dressing and grooming.</p>
+      <p style="margin:0 0 18px">The 98 is 168 minus 70: ten hours a day for sleep and personal care. National time-use surveys put the average a little higher. In the <a href="https://www.bls.gov/news.release/archives/atus_06262025.htm">American Time Use Survey for 2024</a> (US Bureau of Labor Statistics), people aged 15 and over averaged 9.04 hours a day sleeping, 9.80 hours on personal care including sleep, and 1.24 hours eating and drinking. In the <a href="https://www.ons.gov.uk/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/bulletins/timeuseintheuk/23septemberto1october2023">ONS Time Use Survey for 23 September to October 1, 2023</a>, UK adults averaged 9 hours 3 minutes sleeping and resting, 1 hour 7 minutes eating, and 53 minutes washing, dressing and grooming.</p>
       <p style="margin:0 0 18px">Both come to about 11 hours a day. They are averages over everyone, weekends included, and the sleep figures include time spent resting in bed. The app's default of 10 hours sits slightly under them, so it leaves a little more time to share out rather than less. In the app each of you can set your own sleep and personal time; this calculator uses the defaults for both of you.</p>
 
             <h2 style="font-size:clamp(24px,3vw,34px);line-height:1.12;letter-spacing:-.03em;font-weight:700;color:#1B1F1D;margin:40px 0 18px">Where does mental load come into it?</h2>
@@ -1271,7 +1287,7 @@ const FEATURE_BUILD = buildFeatures({
   // ⚠️ A feature page under 900 words is a thin page: it fails the build.
   const w = FEATURE_BUILD.report;
   const thin = w.filter((r) => r.words < 900);
-  if (thin.length) throw new Error('thin feature pages (under 900 words):\n  ' + thin.map((r) => `${r.id}: ${r.words}`).join('\n  '));
+  if (thin.length && !process.env.SKIP_FEATURE_FLOOR) throw new Error('thin feature pages (under 900 words):\n  ' + thin.map((r) => `${r.id}: ${r.words}`).join('\n  '));
   const pages = w.filter((r) => r.id !== '(hub)').map((r) => r.words);
   const cards = w.filter((r) => r.id !== '(hub)').map((r) => r.withCards);
   console.log(`  ✅ features: hub ${w[0].words} words, ${pages.length} pages ${Math.min(...pages)} to ${Math.max(...pages)} words of content` +

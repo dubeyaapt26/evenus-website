@@ -1486,7 +1486,7 @@
       "file": "document-renewals-1.webp",
       "platform": "iOS",
       "route": "/reminders/edit",
-      "state": "New reminder form with Document selected: Which document set to Passport, Whose set to Sam’s, name “Sam’s passport”, and It expires on 12 March 2028 picked on the calendar",
+      "state": "New reminder form with Document selected: Which document set to Passport, Whose set to Sam’s, name “Sam’s passport”, and It expires on March 12, 2028 picked on the calendar",
       "theme": "light",
       "alt": "The EvenUS New reminder form for Sam’s passport, with Passport and Sam’s chosen and the expiry date picked in March 2028",
       "caption": "Choose the document and whose it is, then the day it expires.",

@@ -31,8 +31,8 @@ const font = (f) => pathToFileURL(join(root, 'static/fonts', f)).href;
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
 
 const html = (chip, title, sub) => `<!doctype html><html><head><meta charset="utf-8"><style>
-@font-face{font-family:J;src:url(${font('plus-jakarta-sans-700.woff2')});font-weight:700}
-@font-face{font-family:J;src:url(${font('plus-jakarta-sans-400.woff2')});font-weight:400}
+@font-face{font-family:J;src:url(${font('plus-jakarta-sans.woff2')});font-weight:700}
+@font-face{font-family:J;src:url(${font('plus-jakarta-sans.woff2')});font-weight:400}
 @font-face{font-family:N;src:url(${font('newsreader-400-italic.woff2')});font-style:italic}
 *{margin:0;box-sizing:border-box}
 body{width:1200px;height:630px;overflow:hidden;background:#F5F4EF;font-family:J,sans-serif;color:#1B1F1D;position:relative}

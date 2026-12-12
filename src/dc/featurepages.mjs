@@ -145,7 +145,7 @@ export function buildFeatures(ctx) {
   const chrome = renderDC(design, 'Blog.dc.html', { cats: [], posts: [] });
   const header = routes(stripPrototypeHandlers(renderDC(design, 'SiteHeader.dc.html', {}, { active: 'features' }).body));
   const footer = routes(stripPrototypeHandlers(/<footer[\s\S]*?<\/footer>/.exec(chrome.body)[0]));
-  const fmtDate = (iso) => new Date(iso + 'T12:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+  const fmtDate = (iso) => new Date(iso + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
   const strip = (h) => String(h).replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
 
   // --- Screenshots -----------------------------------------------------------
@@ -172,9 +172,12 @@ export function buildFeatures(ctx) {
     return { image: '/og.png', size: [1200, 630] };
   };
 
+  // One short paragraph each, the full pricing lives once on the hub
+  // (#pricing): repeating it on 69 pages was the site's largest block of
+  // shared text.
   const proNote = (f) => f.pro
-    ? `<p><strong>${esc(f.title)} is part of EvenUS Pro.</strong> Every household starts with a 7-day free week inside the app, with no card needed and nothing charged when it ends. After that, EvenUS Pro is $9.99 a month or $79.99 a year, and one subscription covers both of you, whoever pays. Subscribing during the free week ends the free days, and billing starts that day.</p><p>Without a subscription, nothing you have recorded is locked away: you can still read it all, add expenses, check chores off, export your data and delete your account.</p>`
-    : `<p><strong>${esc(f.title)} keeps working after the 7-day free week, whether or not you subscribe.</strong> The computed views, such as the <a href="${url('/features/fairness-score/')}">household balance</a> and <a href="${url('/features/weekly-idea/')}">this week’s idea</a>, are part of EvenUS Pro: $9.99 a month or $79.99 a year, with one subscription covering both partners. The free week needs no card, and nothing is charged when it ends.</p>`;
+    ? `<p><strong>${esc(f.title)} is part of EvenUS Pro</strong>, after a 7-day free week with no card. Pro is $9.99 a month or $79.99 a year, and one subscription covers both of you. Nothing you have recorded is ever locked away. <a href="${url('/features/#pricing')}">What is free and what is Pro</a>.</p>`
+    : `<p><strong>Yes. ${esc(f.title)} keeps working after the 7-day free week, whether or not you subscribe.</strong> <a href="${url('/features/#pricing')}">What is free and what is Pro</a>.</p>`;
 
   const relatedFeatures = (f) => {
     const ids = [...new Set([...(f.related || []), ...catalog.groups.find((g) => g.id === f.group).features])]
@@ -212,7 +215,7 @@ export function buildFeatures(ctx) {
   const authorBox = `<aside class="fx-author" aria-label="About the author">
         <div style="font-size:12.5px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:#5E645F">Written by</div>
         <div style="font-size:18px;font-weight:700;letter-spacing:-.02em;margin-top:8px"><a href="${url('/about/')}" rel="author" style="color:#1B1F1D">Aapt Dubey</a></div>
-        <p>Founder of EvenUS. MBA in Marketing and Banking, married for more than ten years, based in India. Every step on this page follows the app’s own screens; if something here does not match what you see, write to <a href="mailto:support@evenus.app" style="color:#2E6A5C;text-decoration:underline">support@evenus.app</a>.</p>
+        <p>Founder of EvenUS. Every step on this page follows the app’s own screens; if something does not match what you see, write to <a href="mailto:support@evenus.app" style="color:#2E6A5C;text-decoration:underline">support@evenus.app</a>.</p>
       </aside>`;
 
   const page = (inner) => `<div style="min-height:100vh;background:#F7F5EF;overflow-x:hidden">
@@ -289,6 +292,10 @@ ${footer}
         ${c.faqs.map((q) => `<h3>${esc(q.q)}</h3>\n        <p>${esc(q.a)}</p>`).join('\n        ')}
       </div>
       </div>
+    </section>
+  </article>
+
+    <section class="fx-wrap" aria-label="About this page">
       ${authorBox}
     </section>
 
@@ -306,14 +313,13 @@ ${footer}
       <div class="fx-grid">
         ${relPosts.map(postCard).join('\n        ')}
       </div>
-    </section>
-  </article>`;
+    </section>`;
 
     const body = page(`${article}\n  ${cta}`);
     // Words of the page's own content: everything in the article except the
     // two card grids at the end, which are navigation to other pages.
     const count = (h) => h.replace(/<[^>]+>/g, ' ').split(/\s+/).filter((w) => /[A-Za-z0-9$₹€£]/.test(w)).length;
-    const own = article.replace(/<section class="fx-wrap fx-section"[\s\S]*?<\/section>/g, '');
+    const own = article.slice(0, article.indexOf('</article>'));
     const words = count(own);
     report.push({ id: f.id, words, withCards: count(article) });
 

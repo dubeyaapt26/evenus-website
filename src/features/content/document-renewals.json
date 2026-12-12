@@ -49,7 +49,7 @@
       "Leave the document number out. EvenUS never stores it, and it turns away a name or note that looks like one. The expiry date is all a reminder needs.",
       "Notice comes 90, 30 and 7 days ahead by default, and you can add one for the day itself.",
       "After you renew, open the reminder and change It expires on to the new date. Once an expiry date has passed, the reminder moves to Past reminders, where you can still open, change or delete it.",
-      "Add documents quickly with <a href=\"/features/quick-add/\">Tell EvenUS</a>: type \"passport expires 12 March 2028\" and check the draft before saving.",
+      "Add documents quickly with <a href=\"/features/quick-add/\">Tell EvenUS</a>: type \"passport expires March 12, 2028\" and check the draft before saving.",
       "For something that renews on a cycle and costs money, <a href=\"/features/subscriptions/\">Subscriptions</a> is the better home."
     ]
   },
