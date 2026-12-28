@@ -13,7 +13,7 @@
 // Google badge artwork is embedded or downloaded.
 // ---------------------------------------------------------------------------
 
-export const APP_STORE_URL = 'https://apps.apple.com/us/app/id6818567743';
+export const APP_STORE_URL = 'https://apps.apple.com/us/app/evenus-couples-chore-tracker/id6818567743';
 export const PLAY_STORE_URL = 'https://play.google.com/store/apps/details?id=evenus.app';
 export const STORE_URLS = [APP_STORE_URL, PLAY_STORE_URL];
 

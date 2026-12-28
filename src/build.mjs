@@ -192,7 +192,7 @@ const AUTHOR = {
     'Mental load', 'Division of household labor', 'Couples finances',
     'Income-proportional bill splitting', 'Household budgeting', 'Marketing', 'Banking',
   ],
-  sameAs: ['https://www.linkedin.com/in/aaptdubey/'],
+  sameAs: ['https://www.linkedin.com/in/aaptdubey'],
 };
 
 const ORG = {
@@ -1424,7 +1424,7 @@ ${routes(stripPrototypeHandlers(header))}
           <li>MBA in Marketing and Banking</li>
           <li>Married for more than ten years</li>
           <li>Based in India</li>
-          <li><a href="https://www.linkedin.com/in/aaptdubey/" rel="me noopener" target="_blank">Aapt Dubey on LinkedIn</a></li>
+          <li><a href="https://www.linkedin.com/in/aaptdubey" rel="me noopener" target="_blank">Aapt Dubey on LinkedIn</a></li>
         </ul>
         <p style="${P}">An MBA in marketing and banking is a training in how money moves and how people decide about it. A decade of marriage is a training in something harder: how two people who love each other can still disagree about who did the dishes, who remembered the dentist and whose salary pays the rent.</p>
         <p style="${P}">Most of those disagreements are not about the task. They are about whether the whole arrangement feels fair, and nobody can see the whole arrangement, because half of it happens in someone's head. EvenUS exists to make that visible with numbers both partners agree on, so the conversation is about a shared picture rather than two memories.</p>
