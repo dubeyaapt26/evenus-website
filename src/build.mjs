@@ -197,6 +197,8 @@ const AUTHOR = {
 
 const ORG = {
   '@type': 'Organization',
+  legalName: 'Kelvana Ventures',
+  address: { '@type': 'PostalAddress', streetAddress: 'C-1604, Assotech Blith, Sector 99', addressLocality: 'Gurgaon', addressRegion: 'Haryana', postalCode: '122505', addressCountry: 'IN' },
   '@id': `${ORIGIN}/#organization`,
   name: 'EvenUS',
   url: ORIGIN,
@@ -828,8 +830,8 @@ const PAGES = [
 // lastmod. Bump it with the content, never on every build.
 const PAGE_SEO = {
   '/support/': ['Help and Support for the EvenUS Couples App', '2026-10-15'],
-  '/privacy/': ['Privacy Policy for the EvenUS Couples App', '2026-10-17'],
-  '/terms/': ['Terms of Use for the EvenUS Couples App', '2026-10-15'],
+  '/privacy/': ['Privacy Policy for the EvenUS Couples App', '2026-12-31'],
+  '/terms/': ['Terms of Use for the EvenUS Couples App', '2026-12-31'],
   '/disclaimer/': ['Disclaimer: EvenUS Is Not Financial Advice', '2026-08-31'],
   '/delete-account/': ['Delete Your EvenUS Account: Steps and What Is Removed', '2026-10-15'],
 };
